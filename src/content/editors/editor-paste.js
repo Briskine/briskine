@@ -23,10 +23,17 @@
  * Google Slides
  * https://docs.google.com/presentation/
  *
+ * Also tried on any other contenteditable.
+ * Synthetic paste events don't change the document,
+ * so if the page doesn't cancel the event, nothing was inserted.
+ * https://w3c.github.io/clipboard-apis/#clipboard-event-paste
  */
 
 import { getActiveElement } from '../utils/active-element.js'
 import createDataTransferEvent from '../utils/data-transfer-event.js'
+import observeMutation from '../utils/observe-mutation.js'
+import { getSelectionRange } from '../utils/selection.js'
+import { isContentEditable } from './editor-contenteditable.js'
 import { isQuill1 } from './editor-quill1.js'
 
 export function isPasteEditor (element) {
@@ -50,9 +57,21 @@ export function isPasteEditor (element) {
   )
 }
 
+// the paste event target is the element containing the start of the selection.
+// https://w3c.github.io/clipboard-apis/#fire-a-clipboard-event
+function getPasteTarget (element) {
+  const node = getSelectionRange(element)?.startContainer
+  const target = node?.nodeType === Node.TEXT_NODE ? node.parentElement : node
+  if (target && element.contains(target)) {
+    return target
+  }
+
+  return element
+}
+
 export async function insertPasteTemplate ({ html, text }) {
   const element = getActiveElement()
-  if (!isPasteEditor(element)) {
+  if (!isContentEditable(element)) {
     return false
   }
 
@@ -62,11 +81,23 @@ export async function insertPasteTemplate ({ html, text }) {
     dataKey: 'clipboardData',
     props: {
       bubbles: true,
+      cancelable: true,
+      composed: true,
     },
     text,
     html,
   })
-  element.dispatchEvent(e)
+  // editors can insert asynchronously, eg. squire reads the data with getAsString.
+  // wait for the insert, so we can find the cursors in the template.
+  const mutation = observeMutation(element)
+  getPasteTarget(element).dispatchEvent(e)
+
+  if (!e.defaultPrevented) {
+    mutation.stop()
+    return false
+  }
+
+  await mutation.done
 
   return true
 }

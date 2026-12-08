@@ -27,9 +27,10 @@ import { insertSiteTemplate } from './editors/editor-site.js'
 const editors = [
   // order matters
   insertSiteTemplate,
+  // quill1 starts its own paste on our synthetic paste event
+  insertQuill1Template,
   insertPasteTemplate,
   insertBeforeInputTemplate,
-  insertQuill1Template,
   insertContentEditableTemplate,
   insertTextfieldTemplate,
 ]

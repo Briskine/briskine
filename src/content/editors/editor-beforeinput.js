@@ -19,6 +19,7 @@ import { getActiveElement } from '../utils/active-element.js'
 import { isContentEditable } from './editor-contenteditable.js'
 import { getSelectionRange } from '../utils/selection.js'
 import createDataTransferEvent from '../utils/data-transfer-event.js'
+import observeMutation from '../utils/observe-mutation.js'
 import debug from '../../debug.js'
 
 export function isBeforeInputEditor (element) {
@@ -38,6 +39,7 @@ export async function insertBeforeInputTemplate ({ html, text }) {
   const eventProps = {
     bubbles: true,
     cancelable: true,
+    composed: true,
     inputType: 'insertReplacementText',
   }
 
@@ -49,26 +51,7 @@ export async function insertBeforeInputTemplate ({ html, text }) {
     eventProps.targetRanges = [new StaticRange(range)]
   }
 
-  let resolve, reject
-  const promise = new Promise((res, rej) => [resolve, reject] = [res, rej])
-
-  const observer = new MutationObserver(() => {
-    observer.disconnect()
-    clearTimeout(timeout)
-    resolve()
-  })
-
-  // timeout for inserting the template
-  const timeout = setTimeout(() => {
-    observer.disconnect()
-    reject(new Error('beforeinput editor did not insert the template'))
-  }, 1000)
-
-  observer.observe(element, {
-    childList: true,
-    characterData: true,
-    subtree: true,
-  })
+  const mutation = observeMutation(element)
 
   try {
     e = createDataTransferEvent({
@@ -92,12 +75,11 @@ export async function insertBeforeInputTemplate ({ html, text }) {
   }
 
   if (!e.defaultPrevented) {
-    observer.disconnect()
-    clearTimeout(timeout)
+    mutation.stop()
     return false
   }
 
-  await promise
+  await mutation.done
 
   return true
 }

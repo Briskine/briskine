@@ -1,4 +1,4 @@
-import { expect, describe, it, beforeAll, beforeEach, afterAll } from 'vitest'
+import { expect, describe, it, beforeAll, beforeEach, afterAll, afterEach } from 'vitest'
 import { server } from 'vitest/browser'
 
 import {insertPasteTemplate} from './editor-paste.js'
@@ -120,6 +120,74 @@ async function setupCkEditor () {
 }
 
 describe('editor Paste', function () {
+  describe('probe', function () {
+    let editor
+
+    beforeEach(() => {
+      editor = document.createElement('div')
+      editor.contentEditable = 'true'
+      editor.innerHTML = '<p>hello <b>kr</b></p>'
+      document.body.appendChild(editor)
+      editor.focus()
+      const textNode = editor.querySelector('b').firstChild
+      window.getSelection().setBaseAndExtent(textNode, 0, textNode, 2)
+    })
+
+    afterEach(() => {
+      editor.remove()
+    })
+
+    it('should skip editors that do not handle paste', async () => {
+      const result = await insertPasteTemplate({
+        html: '<div>Hello</div>',
+        text: 'Hello',
+      })
+
+      expect(result).to.equal(false)
+      expect(editor.innerHTML).to.equal('<p>hello <b>kr</b></p>')
+    })
+
+    it('should wait for editors that insert asynchronously', async () => {
+      editor.addEventListener('paste', (e) => {
+        e.preventDefault()
+        e.clipboardData.items[0].getAsString((text) => {
+          editor.textContent = text
+        })
+      })
+
+      const result = await insertPasteTemplate({
+        html: '<div>Hello</div>',
+        text: 'Hello',
+      })
+
+      expect(result).to.equal(true)
+      expect(editor.textContent).to.equal('Hello')
+    })
+
+    it('should dispatch a paste event like the browser does', async () => {
+      let event
+      const target = editor.querySelector('b')
+      editor.addEventListener('paste', (e) => {
+        e.preventDefault()
+        event = e
+        editor.textContent = e.clipboardData.getData('text/plain')
+      })
+
+      const result = await insertPasteTemplate({
+        html: '<div>Hello</div>',
+        text: 'Hello',
+      })
+
+      expect(result).to.equal(true)
+      expect(event.target).to.equal(target)
+      expect(event.bubbles).to.equal(true)
+      expect(event.cancelable).to.equal(true)
+      expect(event.composed).to.equal(true)
+      expect(event.clipboardData.getData('text/html')).to.equal('<div>Hello</div>')
+      expect(event.clipboardData.getData('text/plain')).to.equal('Hello')
+    })
+  })
+
   describe('prosemirror', function () {
     let editor
     let destroyProseMirror

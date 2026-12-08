@@ -11,7 +11,9 @@ test.describe('Draft.js', () => {
 
   test('should insert template with keyboard shortcut', async ({page}) => {
     const textbox = page.getByRole('textbox')
-    await textbox.fill('kr')
+    // fill leaves draft.js in composition mode on firefox,
+    // where it doesn't render changes.
+    await textbox.pressSequentially('kr')
     await textbox.press('Tab')
     await expect(textbox).toHaveText('Kind regards,\n.', {useInnerText: true})
   })
