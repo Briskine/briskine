@@ -1,9 +1,9 @@
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/predicate/isArray.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/predicate/isArray.mjs
 function isArray(value) {
   return Array.isArray(value);
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/predicate/isPlainObject.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/predicate/isPlainObject.mjs
 function isPlainObject(object) {
   if (typeof object !== "object") return false;
   if (object == null) return false;
@@ -19,27 +19,27 @@ function isPlainObject(object) {
   return Object.getPrototypeOf(object) === proto;
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/util/eq.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/util/eq.mjs
 function eq(value, other) {
   return value === other || Number.isNaN(value) && Number.isNaN(other);
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/function/noop.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/function/noop.mjs
 function noop() {
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/_internal/getSymbols.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/_internal/getSymbols.mjs
 function getSymbols(object) {
   return Object.getOwnPropertySymbols(object).filter((symbol) => Object.prototype.propertyIsEnumerable.call(object, symbol));
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/_internal/getTag.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/_internal/getTag.mjs
 function getTag(value) {
   if (value == null) return value === void 0 ? "[object Undefined]" : "[object Null]";
   return Object.prototype.toString.call(value);
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/_internal/tags.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/_internal/tags.mjs
 var regexpTag = "[object RegExp]";
 var stringTag = "[object String]";
 var numberTag = "[object Number]";
@@ -67,17 +67,17 @@ var bigInt64ArrayTag = "[object BigInt64Array]";
 var float32ArrayTag = "[object Float32Array]";
 var float64ArrayTag = "[object Float64Array]";
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/_internal/globalThis.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/_internal/globalThis.mjs
 var globalThis_ = typeof globalThis === "object" && globalThis || typeof window === "object" && window || typeof self === "object" && self || typeof global === "object" && global || /* @__PURE__ */ (function() {
   return this;
 })();
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/predicate/isBuffer.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/predicate/isBuffer.mjs
 function isBuffer(x) {
   return typeof globalThis_.Buffer !== "undefined" && globalThis_.Buffer.isBuffer(x);
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/predicate/isPlainObject.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/predicate/isPlainObject.mjs
 function isPlainObject2(value) {
   if (!value || typeof value !== "object") return false;
   const proto = Object.getPrototypeOf(value);
@@ -85,7 +85,7 @@ function isPlainObject2(value) {
   return Object.prototype.toString.call(value) === "[object Object]";
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/predicate/isEqualWith.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/predicate/isEqualWith.mjs
 function isEqualWith(a, b, areValuesEqual) {
   return isEqualWithImpl(a, b, void 0, void 0, void 0, void 0, areValuesEqual);
 }
@@ -202,27 +202,27 @@ function areObjectsEqual(a, b, stack, areValuesEqual) {
   }
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/predicate/isEqual.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/predicate/isEqual.mjs
 function isEqual(a, b) {
   return isEqualWith(a, b, noop);
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/predicate/isLength.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/predicate/isLength.mjs
 function isLength(value) {
   return Number.isSafeInteger(value) && value >= 0;
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/predicate/isArrayLike.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/predicate/isArrayLike.mjs
 function isArrayLike(value) {
   return value != null && typeof value !== "function" && isLength(value.length);
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/predicate/isSymbol.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/predicate/isSymbol.mjs
 function isSymbol(value) {
   return typeof value === "symbol" || value instanceof Symbol;
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/util/toString.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/util/toString.mjs
 function toString(value) {
   if (value == null) return "";
   return baseToString(value);
@@ -236,14 +236,14 @@ function baseToString(value) {
   return result;
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/_internal/toKey.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/_internal/toKey.mjs
 function toKey(value) {
   if (typeof value === "string" || typeof value === "symbol") return value;
   if (Object.is(value?.valueOf?.(), -0)) return "-0";
   return String(value);
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/util/toPath.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/util/toPath.mjs
 function toPath(deepKey) {
   if (Array.isArray(deepKey)) return deepKey.map(toKey);
   if (typeof deepKey === "symbol") return [deepKey];
@@ -297,12 +297,12 @@ function toPath(deepKey) {
   return result;
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/_internal/isUnsafeProperty.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/_internal/isUnsafeProperty.mjs
 function isUnsafeProperty(key) {
   return key === "__proto__";
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/_internal/isDeepKey.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/_internal/isDeepKey.mjs
 var regexIsDeepProp = /\.|(\[(?:[^[\]]*|(["'])(?:(?!\2)[^\\]|\\.)*?\2)\])/;
 function isDeepKey(key) {
   switch (typeof key) {
@@ -317,7 +317,7 @@ function isDeepKey(key) {
   }
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/object/get.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/object/get.mjs
 function get(object, path, defaultValue) {
   if (object == null) return defaultValue;
   switch (typeof path) {
@@ -358,24 +358,24 @@ function getWithPath(object, path, defaultValue) {
   return current;
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/object/property.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/object/property.mjs
 function property(path) {
   return function(object) {
     return get(object, path);
   };
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/predicate/isObject.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/predicate/isObject.mjs
 function isObject(value) {
   return value !== null && (typeof value === "object" || typeof value === "function");
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/predicate/isPrimitive.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/predicate/isPrimitive.mjs
 function isPrimitive(value) {
   return value == null || typeof value !== "object" && typeof value !== "function";
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/predicate/isMatchWith.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/predicate/isMatchWith.mjs
 function isMatchWith(target, source, compare) {
   if (typeof compare !== "function") return isMatchWith(target, source, () => void 0);
   return isMatchWithInternal(target, source, function doesMatch(objValue, srcValue, key, object, source2, stack) {
@@ -464,17 +464,17 @@ function isSetMatch(target, source, compare, stack) {
   return isArrayMatch([...target], [...source], compare, stack);
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/predicate/isMatch.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/predicate/isMatch.mjs
 function isMatch(target, source) {
   return isMatchWith(target, source, () => void 0);
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/predicate/isTypedArray.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/predicate/isTypedArray.mjs
 function isTypedArray(x) {
   return ArrayBuffer.isView(x) && !(x instanceof DataView);
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/object/cloneDeepWith.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/object/cloneDeepWith.mjs
 function cloneDeepWith(obj, cloneValue) {
   return cloneDeepWithImpl(obj, void 0, obj, /* @__PURE__ */ new Map(), cloneValue);
 }
@@ -610,12 +610,12 @@ function isCloneableObject(object) {
   }
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/object/cloneDeep.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/object/cloneDeep.mjs
 function cloneDeep(obj) {
   return cloneDeepWithImpl(obj, void 0, obj, /* @__PURE__ */ new Map(), void 0);
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/predicate/matches.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/predicate/matches.mjs
 function matches(source) {
   source = cloneDeep(source);
   return (target) => {
@@ -623,7 +623,7 @@ function matches(source) {
   };
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/object/cloneDeepWith.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/object/cloneDeepWith.mjs
 function cloneDeepWith2(obj, customizer) {
   return cloneDeepWith(obj, (value, key, object, stack) => {
     const cloned = customizer?.(value, key, object, stack);
@@ -656,17 +656,17 @@ function cloneDeepWith2(obj, customizer) {
   });
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/object/cloneDeep.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/object/cloneDeep.mjs
 function cloneDeep2(obj) {
   return cloneDeepWith2(obj);
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/predicate/isArguments.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/predicate/isArguments.mjs
 function isArguments(value) {
   return value !== null && typeof value === "object" && getTag(value) === "[object Arguments]";
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/_internal/isIndex.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/_internal/isIndex.mjs
 var IS_UNSIGNED_INTEGER = /^(?:0|[1-9]\d*)$/;
 function isIndex(value, length = Number.MAX_SAFE_INTEGER) {
   switch (typeof value) {
@@ -679,7 +679,7 @@ function isIndex(value, length = Number.MAX_SAFE_INTEGER) {
   }
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/object/has.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/object/has.mjs
 function has(object, path) {
   let resolvedPath;
   if (Array.isArray(path)) resolvedPath = path;
@@ -697,7 +697,7 @@ function has(object, path) {
   return true;
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/predicate/matchesProperty.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/predicate/matchesProperty.mjs
 function matchesProperty(property2, source) {
   switch (typeof property2) {
     case "object":
@@ -716,12 +716,12 @@ function matchesProperty(property2, source) {
   };
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/function/identity.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/function/identity.mjs
 function identity(x) {
   return x;
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/util/iteratee.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/util/iteratee.mjs
 function iteratee(value) {
   if (value == null) return identity;
   switch (typeof value) {
@@ -735,23 +735,23 @@ function iteratee(value) {
   }
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/predicate/isObjectLike.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/predicate/isObjectLike.mjs
 function isObjectLike(value) {
   return typeof value === "object" && value !== null;
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/predicate/isArrayLikeObject.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/predicate/isArrayLikeObject.mjs
 function isArrayLikeObject(value) {
   return isObjectLike(value) && isArrayLike(value);
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/util/toNumber.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/util/toNumber.mjs
 function toNumber(value) {
   if (isSymbol(value)) return NaN;
   return Number(value);
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/util/toFinite.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/util/toFinite.mjs
 function toFinite(value) {
   if (!value) return value === 0 ? value : 0;
   value = toNumber(value);
@@ -759,19 +759,19 @@ function toFinite(value) {
   return value === value ? value : 0;
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/util/toInteger.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/util/toInteger.mjs
 function toInteger(value) {
   const finite = toFinite(value);
   const remainder = finite % 1;
   return remainder ? finite - remainder : finite;
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/predicate/isString.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/predicate/isString.mjs
 function isString(value) {
   return typeof value === "string" || value instanceof String;
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/_internal/isKey.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/_internal/isKey.mjs
 var regexIsDeepProp2 = /\.|\[(?:[^[\]]*|(["'])(?:(?!\1)[^\\]|\\.)*?\1)\]/;
 var regexIsPlainProp = /^\w*$/;
 function isKey(value, object) {
@@ -780,12 +780,12 @@ function isKey(value, object) {
   return typeof value === "string" && (regexIsPlainProp.test(value) || !regexIsDeepProp2.test(value)) || object != null && Object.hasOwn(object, value);
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/predicate/isTypedArray.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/predicate/isTypedArray.mjs
 function isTypedArray2(x) {
   return isTypedArray(x);
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/util/times.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/util/times.mjs
 function times(n, getValue) {
   n = toInteger(n);
   if (n < 1 || !Number.isSafeInteger(n)) return [];
@@ -794,24 +794,24 @@ function times(n, getValue) {
   return result;
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/_internal/isPrototype.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/_internal/isPrototype.mjs
 function isPrototype(value) {
   const constructor = value?.constructor;
   return value === (typeof constructor === "function" ? constructor.prototype : Object.prototype);
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/_internal/assignValue.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/_internal/assignValue.mjs
 var assignValue = (object, key, value) => {
   const objValue = object[key];
   if (!(Object.hasOwn(object, key) && eq(objValue, value)) || value === void 0 && !(key in object)) object[key] = value;
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/_internal/isUnsafeToWriteProperty.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/_internal/isUnsafeToWriteProperty.mjs
 function isUnsafeToWriteProperty(key) {
   return key === "__proto__" || key === "constructor" || key === "prototype";
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/object/updateWith.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/object/updateWith.mjs
 function updateWith(obj, path, updater, customizer) {
   if (obj == null && !isObject(obj)) return obj;
   let resolvedPath;
@@ -836,12 +836,12 @@ function updateWith(obj, path, updater, customizer) {
   return obj;
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/object/set.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/object/set.mjs
 function set(obj, path, value) {
   return updateWith(obj, path, () => value, () => void 0);
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/function/debounce.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/function/debounce.mjs
 function debounce(func, debounceMs, { signal, edges } = {}) {
   let pendingThis = void 0;
   let pendingArgs = null;
@@ -895,7 +895,7 @@ function debounce(func, debounceMs, { signal, edges } = {}) {
   return debounced;
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/function/debounce.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/function/debounce.mjs
 function debounce2(func, debounceMs = 0, options = {}) {
   if (typeof options !== "object") options = {};
   const { leading = false, trailing = true, maxWait } = options;
@@ -931,7 +931,7 @@ function debounce2(func, debounceMs = 0, options = {}) {
   return debounced;
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/function/throttle.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/function/throttle.mjs
 function throttle(func, throttleMs = 0, options = {}) {
   const { leading = true, trailing = true } = options;
   return debounce2(func, throttleMs, {
@@ -941,7 +941,7 @@ function throttle(func, throttleMs = 0, options = {}) {
   });
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/object/keysIn.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/object/keysIn.mjs
 function keysIn(object) {
   if (object == null) return [];
   switch (typeof object) {
@@ -979,7 +979,7 @@ function arrayLikeKeysIn(object) {
   return [...indices.filter((index) => Object.hasOwn(object, index)), ...inheritedKeys];
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/object/assignIn.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/object/assignIn.mjs
 function assignIn(object, ...sources) {
   for (let i = 0; i < sources.length; i++) assignInImpl(object, sources[i]);
   return object;
@@ -992,7 +992,7 @@ function assignInImpl(object, source) {
   }
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/object/clone.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/object/clone.mjs
 function clone(obj) {
   if (isPrimitive(obj)) return obj;
   const tag = getTag(obj);
@@ -1116,7 +1116,7 @@ function copyPrototype(target, source) {
   }
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/object/mapValues.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/object/mapValues.mjs
 function mapValues(object, getNewValue) {
   const result = {};
   const keys = Object.keys(object);
@@ -1128,13 +1128,13 @@ function mapValues(object, getNewValue) {
   return result;
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/object/mapValues.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/object/mapValues.mjs
 function mapValues2(object, getNewValue = identity) {
   if (object == null) return {};
   return mapValues(object, iteratee(getNewValue));
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/object/clone.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/object/clone.mjs
 function clone2(obj) {
   if (isPrimitive(obj)) return obj;
   if (Array.isArray(obj) || isTypedArray(obj) || obj instanceof ArrayBuffer || typeof SharedArrayBuffer !== "undefined" && obj instanceof SharedArrayBuffer) return obj.slice(0);
@@ -1164,7 +1164,7 @@ function clone2(obj) {
   return obj;
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/object/mergeWith.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/object/mergeWith.mjs
 function mergeWith(object, ...otherArgs) {
   const sources = otherArgs.slice(0, -1);
   const merge2 = otherArgs[otherArgs.length - 1];
@@ -1217,22 +1217,22 @@ function mergeWithDeep(target, source, merge2, stack) {
   return target;
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/object/merge.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/object/merge.mjs
 function merge(object, ...sources) {
   return mergeWith(object, ...sources, noop);
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/predicate/isFunction.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/predicate/isFunction.mjs
 function isFunction(value) {
   return typeof value === "function";
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/predicate/isElement.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/predicate/isElement.mjs
 function isElement(value) {
   return isObjectLike(value) && value.nodeType === 1 && !isPlainObject(value);
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/function/after.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/function/after.mjs
 function after(n, func) {
   if (!Number.isInteger(n) || n < 0) throw new Error(`n must be a non-negative integer.`);
   let counter = 0;
@@ -1241,7 +1241,7 @@ function after(n, func) {
   };
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/es-toolkit/dist/compat/predicate/isEqualWith.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/predicate/isEqualWith.mjs
 function isEqualWith2(a, b, areValuesEqual) {
   if (typeof areValuesEqual !== "function") areValuesEqual = () => void 0;
   return isEqualWith(a, b, (...args) => {
@@ -1252,7 +1252,17 @@ function isEqualWith2(a, b, areValuesEqual) {
   });
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@ckeditor/ckeditor5-utils/dist/index.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/string/escapeRegExp.mjs
+function escapeRegExp(str) {
+  return str.replace(/[\\^$.*+?()[\]{}|]/g, "\\$&");
+}
+
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/es-toolkit/dist/compat/string/escapeRegExp.mjs
+function escapeRegExp2(str) {
+  return escapeRegExp(toString(str));
+}
+
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@ckeditor/ckeditor5-utils/dist/index.js
 var globalVar;
 try {
   globalVar = {
@@ -1595,8 +1605,8 @@ function formatConsoleArguments(errorName, data) {
     documentationMessage
   ] : [errorName, documentationMessage];
 }
-var version = "49.1.0";
-var releaseDate = new Date(2026, 10, 4);
+var version = "49.2.0";
+var releaseDate = new Date(2026, 11, 2);
 if (globalThis.CKEDITOR_VERSION)
   throw new CKEditorError("ckeditor-duplicated-modules", null);
 else globalThis.CKEDITOR_VERSION = version;
@@ -2499,14 +2509,15 @@ function isElement$2(value) {
 function getPositionedAncestor(element) {
   if (!element || !element.isConnected) return null;
   const offsetParent = element.offsetParent;
-  if (!offsetParent) return null;
+  if (!offsetParent && isFixedOrNotRendered(element)) return null;
   const slot = findSlotCloserThan(element, offsetParent);
   if (!slot) {
+    if (!offsetParent) return null;
     if (offsetParent === offsetParent.ownerDocument.body && !isContainingBlock(offsetParent)) return null;
     return offsetParent;
   }
   let candidate = slot;
-  while (candidate.localName === "slot" && !isContainingBlock(candidate)) candidate = getLayoutParentElement(candidate);
+  while (isDisplayContents(candidate)) candidate = getLayoutParentElement(candidate);
   if (isContainingBlock(candidate)) return candidate;
   return getPositionedAncestor(candidate);
 }
@@ -2518,11 +2529,16 @@ function findSlotCloserThan(node, offsetParent) {
   }
   return null;
 }
+function isFixedOrNotRendered(element) {
+  return !element.getClientRects().length || element.ownerDocument.defaultView.getComputedStyle(element).position === "fixed";
+}
+function isDisplayContents(element) {
+  return element.ownerDocument.defaultView.getComputedStyle(element).display === "contents";
+}
 var CONTAINING_BLOCK_CONTAIN = /\b(?:layout|paint|strict|content)\b/;
 var CONTAINING_BLOCK_WILL_CHANGE = /\b(?:transform|perspective|filter|contain)\b/;
 function isContainingBlock(element) {
   const styles = element.ownerDocument.defaultView.getComputedStyle(element);
-  if (styles.display === "contents") return false;
   if (styles.position !== "static") return true;
   return isNonInitial(styles.transform, "none") || isNonInitial(styles.translate, "none") || isNonInitial(styles.rotate, "none") || isNonInitial(styles.scale, "none") || isNonInitial(styles.perspective, "none") || isNonInitial(styles.filter, "none") || isNonInitial(styles.backdropFilter, "none") || isNonInitial(styles.contentVisibility, "visible") || CONTAINING_BLOCK_CONTAIN.test(styles.contain) || CONTAINING_BLOCK_WILL_CHANGE.test(styles.willChange);
 }
@@ -3673,7 +3689,7 @@ function getVisualViewportOffset() {
     top: Math.max(Math.round(visualViewport.offsetTop), 0)
   };
 }
-function scrollViewportToShowTarget({ target, viewportOffset = 0, ancestorOffset = 0, alignToTop, forceScroll }) {
+function scrollViewportToShowTarget({ target, viewportOffset = 0, ancestorOffset = 0, getAncestorScrollPadding, alignToTop, forceScroll }) {
   const targetWindow = getWindow(target);
   let currentWindow = targetWindow;
   let currentFrame = null;
@@ -3689,6 +3705,7 @@ function scrollViewportToShowTarget({ target, viewportOffset = 0, ancestorOffset
       },
       alignToTop,
       ancestorOffset,
+      getAncestorScrollPadding,
       forceScroll
     });
     let targetRect = getRectRelativeToWindow(target, currentWindow);
@@ -3735,7 +3752,7 @@ function scrollWindowToShowRect({ window: window2, rect, alignToTop, forceScroll
   }
   if (scrollX != initialScrollX || scrollY !== initialScrollY) window2.scrollTo(scrollX, scrollY);
 }
-function scrollAncestorsToShowRect({ parent, getRect, alignToTop, forceScroll, ancestorOffset = 0, limiterElement }) {
+function scrollAncestorsToShowRect({ parent, getRect, alignToTop, forceScroll, ancestorOffset = 0, getAncestorScrollPadding, limiterElement }) {
   const parentWindow = getWindow(parent);
   const forceScrollToTop = alignToTop && forceScroll;
   let parentRect, targetRect, targetFitsInTarget;
@@ -3743,7 +3760,12 @@ function scrollAncestorsToShowRect({ parent, getRect, alignToTop, forceScroll, a
   let currentParent = parent;
   while (currentParent && currentParent != limiter) {
     targetRect = getRect();
-    parentRect = new Rect(currentParent).excludeScrollbarsAndBorders();
+    parentRect = excludeScrollPadding({
+      ancestorRect: new Rect(currentParent).excludeScrollbarsAndBorders(),
+      padding: getAncestorScrollPadding?.(currentParent),
+      targetRect,
+      ancestorOffset
+    });
     targetFitsInTarget = parentRect.contains(targetRect);
     if (forceScrollToTop) currentParent.scrollTop -= parentRect.top - targetRect.top + ancestorOffset;
     else if (!targetFitsInTarget) {
@@ -3759,6 +3781,21 @@ function scrollAncestorsToShowRect({ parent, getRect, alignToTop, forceScroll, a
     }
     currentParent = getLayoutParentElement(currentParent);
   }
+}
+function excludeScrollPadding({ ancestorRect, padding, targetRect, ancestorOffset }) {
+  if (!padding) return ancestorRect;
+  const { top = 0, bottom = 0, left = 0, right = 0 } = padding;
+  if (ancestorRect.height - top - bottom >= targetRect.height + 2 * ancestorOffset) {
+    ancestorRect.top += top;
+    ancestorRect.bottom -= bottom;
+    ancestorRect.height -= top + bottom;
+  }
+  if (ancestorRect.width - left - right >= targetRect.width + 2 * ancestorOffset) {
+    ancestorRect.left += left;
+    ancestorRect.right -= right;
+    ancestorRect.width -= left + right;
+  }
+  return ancestorRect;
 }
 function isBelow(firstRect, secondRect) {
   return firstRect.bottom > secondRect.bottom;
@@ -4905,7 +4942,7 @@ function isFeatureBlockedByLicenseKey(licensePayload, licenseFeatureCode) {
   return (licensePayload.removeFeatures || []).includes(licenseFeatureCode);
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@ckeditor/ckeditor5-engine/dist/index.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@ckeditor/ckeditor5-engine/dist/index.js
 var documentPlaceholders = /* @__PURE__ */ new WeakMap();
 var hasDisplayedPlaceholderDeprecationWarning = false;
 function enableViewPlaceholder({ view, element, text, isDirectHost = true, keepOnFocus = false }) {
@@ -6671,7 +6708,7 @@ function parseInlineStyles(stylesString) {
     if (quoteType === null) switch (char) {
       case ":":
         if (!propertyName) {
-          propertyName = stylesString.substr(propertyNameStart, i - propertyNameStart);
+          propertyName = stylesString.slice(propertyNameStart, i);
           propertyValueStart = i + 1;
         }
         break;
@@ -6680,7 +6717,7 @@ function parseInlineStyles(stylesString) {
         quoteType = char;
         break;
       case ";": {
-        const propertyValue = stylesString.substr(propertyValueStart, i - propertyValueStart);
+        const propertyValue = stylesString.slice(propertyValueStart, i);
         if (propertyName) stylesMap.set(propertyName.trim(), propertyValue.trim());
         propertyName = null;
         propertyNameStart = i + 1;
@@ -11408,8 +11445,8 @@ var BR_FILLER = (domDocument) => {
 };
 var INLINE_FILLER = "\u2060".repeat(7);
 function startsWithFiller(domNode) {
-  if (typeof domNode == "string") return domNode.substr(0, 7) === INLINE_FILLER;
-  return isText(domNode) && domNode.data.substr(0, 7) === INLINE_FILLER;
+  if (typeof domNode == "string") return domNode.slice(0, 7) === INLINE_FILLER;
+  return isText(domNode) && domNode.data.slice(0, 7) === INLINE_FILLER;
 }
 function isInlineFiller(domText) {
   return domText.data.length == 7 && startsWithFiller(domText);
@@ -11637,7 +11674,7 @@ var ViewRenderer = class extends ViewRendererBase {
     if (this.selection.rangeCount != 1 || !this.selection.isCollapsed) return false;
     const selectionPosition = this.selection.getFirstPosition();
     const position = this.domConverter.viewPositionToDom(selectionPosition);
-    if (position && isText(position.parent) && startsWithFiller(position.parent)) return true;
+    if (position && isText(position.parent) && startsWithFiller(position.parent) && (env.isAndroid || isInlineFiller(position.parent) || this._needsInlineFillerAtSelection())) return true;
     return false;
   }
   /**
@@ -11648,7 +11685,7 @@ var ViewRenderer = class extends ViewRendererBase {
     if (!startsWithFiller(domFillerNode))
       throw new CKEditorError("view-renderer-filler-was-lost", this);
     if (isInlineFiller(domFillerNode)) domFillerNode.remove();
-    else domFillerNode.data = domFillerNode.data.substr(7);
+    else domFillerNode.data = domFillerNode.data.slice(7);
     this._inlineFiller = null;
   }
   /**
@@ -12980,12 +13017,12 @@ var ViewDomConverter = class {
     if (this._isPreFormatted(node)) return data;
     if (data.charAt(0) == " ") {
       const prevNode = this._getTouchingInlineViewNode(node, false);
-      if (prevNode && prevNode.is("$textProxy") && this._nodeEndsWithSpace(prevNode) || !prevNode) data = "\xA0" + data.substr(1);
+      if (prevNode && prevNode.is("$textProxy") && this._nodeEndsWithSpace(prevNode) || !prevNode) data = "\xA0" + data.slice(1);
     }
     if (data.charAt(data.length - 1) == " ") {
       const nextNode = this._getTouchingInlineViewNode(node, true);
       const nextStartsWithSpace = nextNode && nextNode.is("$textProxy") && nextNode.data.charAt(0) == " ";
-      if (data.charAt(data.length - 2) == " " || !nextNode || nextStartsWithSpace) data = data.substr(0, data.length - 1) + "\xA0";
+      if (data.charAt(data.length - 2) == " " || !nextNode || nextStartsWithSpace) data = data.slice(0, -1) + "\xA0";
     }
     return data.replace(/ {2}/g, " \xA0");
   }
@@ -13090,7 +13127,7 @@ var ViewDomConverter = class {
     return this.renderingMode === "editing" && this.unsafeElements.includes(name);
   }
   /**
-  * Return a <span> element with a special attribute holding the name of the original element.
+  * Return a `<span>` element with a special attribute holding the name of the original element.
   * Optionally, copy all the attributes of the original element if that element is provided.
   *
   * @param elementName The name of view element.
@@ -13652,21 +13689,21 @@ var SelectionObserver = class extends Observer {
   */
   _fireSelectionChangeDoneDebounced;
   /**
-  * When called, starts clearing the {@link #_loopbackCounter} counter in time intervals. When the number of selection
-  * changes exceeds a certain limit within the interval of time, the observer will not fire `selectionChange` but warn about
-  * possible infinite selection loop.
-  */
-  _clearInfiniteLoopInterval;
-  /**
   * Unlocks the `isSelecting` state of the view document in case the selection observer did not record this fact
   * correctly (for whatever reason). It is a safeguard (paranoid check), that returns document to the normal state
   * after a certain period of time (debounced, postponed by each selectionchange event).
   */
   _documentIsSelectingInactivityTimeoutDebounced;
   /**
-  * Private property to check if the code does not enter infinite loop.
+  * The number of selection changes handled in the current one-second period.
+  * Used to check if the code does not enter an infinite loop.
   */
   _loopbackCounter = 0;
+  /**
+  * The time (`performance.now()`) at which the current one-second period of counting selection changes started.
+  * It starts at minus infinity, so that the first counted selection change starts a new period.
+  */
+  _loopbackPeriodStart = Number.NEGATIVE_INFINITY;
   /**
   * A set of DOM trees (editing roots' shadow roots, or documents) that have a pending selection change.
   * Pending selection change is recorded while selection change event is detected on non focused editable.
@@ -13686,7 +13723,6 @@ var SelectionObserver = class extends Observer {
     this._fireSelectionChangeDoneDebounced = debounce2((data) => {
       this.document.fire("selectionChangeDone", data);
     }, 200);
-    this._clearInfiniteLoopInterval = setInterval(() => this._clearInfiniteLoop(), 1e3);
     this._documentIsSelectingInactivityTimeoutDebounced = debounce2(() => this.document.isSelecting = false, 5e3);
     this.view.document.on("change:isFocused", (evt, name, isFocused) => {
       if (isFocused && this._pendingSelectionChange.size) {
@@ -13747,7 +13783,6 @@ var SelectionObserver = class extends Observer {
   */
   destroy() {
     super.destroy();
-    clearInterval(this._clearInfiniteLoopInterval);
     this._fireSelectionChangeDoneDebounced.cancel();
     this._documentIsSelectingInactivityTimeoutDebounced.cancel();
   }
@@ -13782,7 +13817,7 @@ var SelectionObserver = class extends Observer {
     }
     this._pendingSelectionChange.delete(domTarget);
     if (this.selection.isEqual(newViewSelection) && this.domConverter.isDomSelectionCorrect(domSelection)) return;
-    if (++this._loopbackCounter > 60) {
+    if (this._isInfiniteLoop()) {
       this._reportInfiniteLoop();
       return;
     }
@@ -13799,10 +13834,17 @@ var SelectionObserver = class extends Observer {
     }
   }
   /**
-  * Clears `SelectionObserver` internal properties connected with preventing infinite loop.
+  * Counts the handled selection change and checks whether there were too many of them in the current
+  * one-second period. A new period starts with the first selection change handled after the previous one ended,
+  * so nothing needs to run while the selection does not change.
   */
-  _clearInfiniteLoop() {
-    this._loopbackCounter = 0;
+  _isInfiniteLoop() {
+    const now = performance.now();
+    if (now - this._loopbackPeriodStart >= 1e3) {
+      this._loopbackPeriodStart = now;
+      this._loopbackCounter = 0;
+    }
+    return ++this._loopbackCounter > 60;
   }
 };
 function isSelectionWithinRootElements(selection) {
@@ -19395,7 +19437,7 @@ var LiveSelection = class extends ModelSelection {
   *getStoredAttributes() {
     const selectionParent = this.getFirstPosition().parent;
     if (this.isCollapsed && selectionParent.isEmpty) {
-      for (const key of selectionParent.getAttributeKeys()) if (key.startsWith(storePrefix)) yield [key.substr(10), selectionParent.getAttribute(key)];
+      for (const key of selectionParent.getAttributeKeys()) if (key.startsWith(storePrefix)) yield [key.slice(10), selectionParent.getAttribute(key)];
     }
   }
   /**
@@ -20593,7 +20635,7 @@ var DowncastHelpers = class extends ConversionHelpers {
   * 	model: 'comment',
   * 	view: markerName => ( {
   * 		group: 'comment',
-  * 		name: markerName.substr( 8 ) // Removes 'comment:' part.
+  * 		name: markerName.slice( 8 ) // Removes 'comment:' part.
   * 	} )
   * } );
   *
@@ -20602,7 +20644,7 @@ var DowncastHelpers = class extends ConversionHelpers {
   * 	model: 'comment',
   * 	view: markerName => ( {
   * 		group: 'comment',
-  * 		name: markerName.substr( 8 ) // Removes 'comment:' part.
+  * 		name: markerName.slice( 8 ) // Removes 'comment:' part.
   * 	} ),
   * 	converterPriority: 'high'
   * } );
@@ -21022,7 +21064,7 @@ function downcastMarkerToData(config) {
   let view = config.view;
   if (!view) view = (markerName) => ({
     group,
-    name: markerName.substr(config.model.length + 1)
+    name: markerName.slice(config.model.length + 1)
   });
   return (dispatcher) => {
     dispatcher.on(`addMarker:${group}`, insertMarkerData(view), { priority: config.converterPriority || "normal" });
@@ -21341,7 +21383,7 @@ var UpcastHelpers = class extends ConversionHelpers {
   * 		key: 'fontSize',
   * 		value: ( viewElement, conversionApi ) => {
   * 			const fontSize = viewElement.getStyle( 'font-size' );
-  * 			const value = fontSize.substr( 0, fontSize.length - 2 );
+  * 			const value = fontSize.slice( 0, -2 );
   *
   * 			if ( value <= 10 ) {
   * 				return 'small';
@@ -24486,8 +24528,8 @@ function _splitNodeAtPosition(position) {
     const offsetDiff = position.offset - textNode.startOffset;
     const index = textNode.index;
     element._removeChildren(index, 1);
-    const firstPart = new ModelText(textNode.data.substr(0, offsetDiff), textNode.getAttributes());
-    const secondPart = new ModelText(textNode.data.substr(offsetDiff), textNode.getAttributes());
+    const firstPart = new ModelText(textNode.data.slice(0, offsetDiff), textNode.getAttributes());
+    const secondPart = new ModelText(textNode.data.slice(offsetDiff), textNode.getAttributes());
     element._insertChild(index, [firstPart, secondPart]);
   }
 }
@@ -24854,11 +24896,10 @@ var SplitOperation = class SplitOperation2 extends Operation {
       throw new CKEditorError("split-operation-position-invalid", this);
     else if (!element.parent)
       throw new CKEditorError("split-operation-split-in-root", this);
-    else if (this.howMany !== Number.NEGATIVE_INFINITY && this.howMany != element.maxOffset - this.splitPosition.offset)
+    else if (this.howMany != element.maxOffset - this.splitPosition.offset)
       throw new CKEditorError("split-operation-how-many-invalid", this);
     else if (this.graveyardPosition && !this.graveyardPosition.nodeAfter)
       throw new CKEditorError("split-operation-graveyard-position-invalid", this);
-    this.howMany = this.splitPosition.parent.maxOffset - this.splitPosition.offset;
   }
   /**
   * @inheritDoc
@@ -25006,9 +25047,8 @@ var MergeOperation = class MergeOperation2 extends Operation {
       throw new CKEditorError("merge-operation-source-position-invalid", this);
     else if (!targetElement.parent)
       throw new CKEditorError("merge-operation-target-position-invalid", this);
-    else if (this.howMany !== Number.NEGATIVE_INFINITY && this.howMany != sourceElement.maxOffset)
+    else if (this.howMany != sourceElement.maxOffset)
       throw new CKEditorError("merge-operation-how-many-invalid", this);
-    this.howMany = this.sourcePosition.parent.maxOffset;
   }
   /**
   * @inheritDoc
@@ -27310,7 +27350,11 @@ var Differ = class Differ2 {
             if (incEnd > oldEnd) {
               inc.nodesToHandle = incEnd - oldEnd;
               inc.offset = oldEnd;
-            } else inc.nodesToHandle = 0;
+              inc.howMany = inc.nodesToHandle;
+            } else {
+              inc.nodesToHandle = 0;
+              inc.howMany = 0;
+            }
           }
         }
         if (old.type == "remove") {
@@ -31604,7 +31648,7 @@ var ViewUpcastWriter = class {
   }
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@ckeditor/ckeditor5-core/dist/index.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@ckeditor/ckeditor5-core/dist/index.js
 var PluginBase = /* @__PURE__ */ ObservableMixin();
 var Plugin = class extends PluginBase {
   /**
@@ -34065,7 +34109,7 @@ function rootAcceptsBlocks(editor, rootName) {
   return editor.model.schema.checkChild(root, "$block");
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@ckeditor/ckeditor5-icons/dist/index.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@ckeditor/ckeditor5-icons/dist/index.js
 var accessibility_default = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><path d="M10 6.628a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3M8.5 9.125a.3.3 0 0 0-.253-.296L5.11 8.327a.75.75 0 1 1 .388-1.449l4.04.716c.267.072.624.08.893.009l4.066-.724a.75.75 0 1 1 .388 1.45l-3.132.5a.3.3 0 0 0-.253.296v1.357a.3.3 0 0 0 .018.102l1.615 4.438a.75.75 0 0 1-1.41.513l-1.35-3.71a.3.3 0 0 0-.281-.197h-.209a.3.3 0 0 0-.282.198l-1.35 3.711a.75.75 0 0 1-1.41-.513l1.64-4.509a.3.3 0 0 0 .019-.103z"/><path d="M10 18.5a8.5 8.5 0 1 1 0-17 8.5 8.5 0 0 1 0 17m0 1.5c5.523 0 10-4.477 10-10S15.523 0 10 0 0 4.477 0 10s4.477 10 10 10" clip-rule="evenodd"/></svg>';
 var align_left_default = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><path d="M2 3.75c0 .414.336.75.75.75h14.5a.75.75 0 1 0 0-1.5H2.75a.75.75 0 0 0-.75.75m0 8c0 .414.336.75.75.75h14.5a.75.75 0 1 0 0-1.5H2.75a.75.75 0 0 0-.75.75m0 4c0 .414.336.75.75.75h9.929a.75.75 0 1 0 0-1.5H2.75a.75.75 0 0 0-.75.75m0-8c0 .414.336.75.75.75h9.929a.75.75 0 1 0 0-1.5H2.75a.75.75 0 0 0-.75.75"/></svg>';
 var bold_default = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><path d="M10.187 17H5.773q-.956 0-1.364-.415-.41-.416-.409-1.323V4.738q0-.926.419-1.332.418-.405 1.354-.406h4.68q1.035 0 1.793.124.76.124 1.36.478.512.296.906.75a3.26 3.26 0 0 1 .808 2.162q0 2.102-2.167 3.075 2.846.879 2.847 3.421a3.76 3.76 0 0 1-2.296 3.504 6 6 0 0 1-1.517.377q-.857.11-2 .11zm-.217-6.217H7v4.087h3.069q2.965 0 2.965-2.072 0-1.061-.768-1.537-.768-.478-2.296-.478M7 5.13v3.619h2.606q1.093 0 1.69-.2a1.6 1.6 0 0 0 .91-.765q.247-.4.247-.897 0-1.06-.778-1.409-.778-.348-2.375-.348z"/></svg>';
@@ -34091,7 +34135,7 @@ var text_default = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20">
 var three_vertical_dots_default = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><circle cx="9.5" cy="4.5" r="1.5"/><circle cx="9.5" cy="10.5" r="1.5"/><circle cx="9.5" cy="16.5" r="1.5"/></svg>';
 var undo_default = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><path d="m5.042 9.367 2.189 1.837a.75.75 0 0 1-.965 1.149l-3.788-3.18a.75.75 0 0 1-.21-.284.75.75 0 0 1 .17-.945L6.23 4.762a.75.75 0 1 1 .964 1.15L4.863 7.866h8.917A.8.8 0 0 1 14 7.9a4 4 0 1 1-1.477 7.718l.344-1.489a2.5 2.5 0 1 0 1.094-4.73l.008-.032z"/></svg>';
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/color-name/index.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/color-name/index.js
 var colors = {
   aliceblue: [240, 248, 255],
   antiquewhite: [250, 235, 215],
@@ -34245,7 +34289,7 @@ var colors = {
 for (const key in colors) Object.freeze(colors[key]);
 var color_name_default = Object.freeze(colors);
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/color-convert/conversions.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/color-convert/conversions.js
 var reverseKeywords = {};
 for (const key of Object.keys(color_name_default)) {
   reverseKeywords[color_name_default[key]] = key;
@@ -34993,7 +35037,7 @@ convert.rgb.gray = function(rgb) {
   return [value / 255 * 100];
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/color-convert/route.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/color-convert/route.js
 function buildGraph() {
   const graph = {};
   const models2 = Object.keys(conversions_default);
@@ -35059,7 +35103,7 @@ function route(fromModel) {
 }
 var route_default = route;
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/color-convert/index.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/color-convert/index.js
 var convert2 = {};
 var models = Object.keys(conversions_default);
 function wrapRaw(fn) {
@@ -35113,7 +35157,7 @@ for (const fromModel of models) {
   }
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@ckeditor/ckeditor5-ui/dist/index.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@ckeditor/ckeditor5-ui/dist/index.js
 var ViewCollection = class extends Collection {
   /**
   * A parent element within which child views are rendered and managed in DOM.
@@ -36341,6 +36385,7 @@ var View = class extends ViewBase {
     if (this.template && this.template._revertData) this.template.revert(this.element);
   }
 };
+var ANNOUNCEMENT_LIFETIME = 5e3;
 var AriaLiveAnnouncerPoliteness = {
   POLITE: "polite",
   ASSERTIVE: "assertive"
@@ -36420,9 +36465,9 @@ var AriaLiveAnnouncerRegionView = class extends View {
   */
   _domConverter;
   /**
-  * Interval used to remove additions. It prevents accumulation of added nodes in region.
+  * Pending timeouts that remove announcements from the region.
   */
-  _pruneAnnouncementsInterval;
+  _removalTimeouts = /* @__PURE__ */ new Set();
   constructor(editor, politeness) {
     super(editor.locale);
     this.setTemplate({
@@ -36436,17 +36481,8 @@ var AriaLiveAnnouncerRegionView = class extends View {
         attributes: { class: ["ck", "ck-aria-live-region-list"] }
       }]
     });
-    editor.on("destroy", () => {
-      if (this._pruneAnnouncementsInterval !== null) {
-        clearInterval(this._pruneAnnouncementsInterval);
-        this._pruneAnnouncementsInterval = null;
-      }
-    });
     this.politeness = politeness;
     this._domConverter = editor.data.htmlProcessor.domConverter;
-    this._pruneAnnouncementsInterval = setInterval(() => {
-      if (this.element && this._listElement.firstChild) this._listElement.firstChild.remove();
-    }, 5e3);
   }
   /**
   * Appends new announcement to region.
@@ -36457,6 +36493,19 @@ var AriaLiveAnnouncerRegionView = class extends View {
     if (isUnsafeHTML) this._domConverter.setContentOf(messageListItem, announcement);
     else messageListItem.innerText = announcement;
     this._listElement.appendChild(messageListItem);
+    const timeout = setTimeout(() => {
+      this._removalTimeouts.delete(timeout);
+      messageListItem.remove();
+    }, ANNOUNCEMENT_LIFETIME);
+    this._removalTimeouts.add(timeout);
+  }
+  /**
+  * @inheritDoc
+  */
+  destroy() {
+    for (const timeout of this._removalTimeouts) clearTimeout(timeout);
+    this._removalTimeouts.clear();
+    super.destroy();
   }
   /**
   * Return current announcements list HTML element.
@@ -38129,14 +38178,14 @@ var Dialog = class Dialog2 extends Plugin {
     Dialog2._visibleDialogPlugin = null;
   }
   /**
-  * Makes the <body> unscrollable (e.g. when the modal shows up).
+  * Makes the `<body>` unscrollable (e.g. when the modal shows up).
   */
   _lockBodyScroll() {
     adoptGlobalStyleSheet(document, SCROLL_LOCK_STYLES);
     document.documentElement.classList.add("ck-dialog-scroll-locked");
   }
   /**
-  * Makes the <body> scrollable again (e.g. once the modal hides).
+  * Makes the `<body>` scrollable again (e.g. once the modal hides).
   */
   _unlockBodyScroll() {
     document.documentElement.classList.remove("ck-dialog-scroll-locked");
@@ -38547,6 +38596,12 @@ var BalloonPanelView = class BalloonPanelView2 extends View {
   */
   _resizeObserver;
   /**
+  * An instance of intersection observer used to detect if target element is still visible when its size does not
+  * change, which is the case for content skipped by `content-visibility: hidden` (also a closed `<details>`
+  * or `hidden="until-found"`). Created and destroyed together with {@link #_resizeObserver}.
+  */
+  _intersectionObserver = null;
+  /**
   * Keeps the `scroll` listener of the currently pinned panel on `document` and on every event root of
   * the positioning target or the limiter. Stopped by {@link #_stopPinning}.
   *
@@ -38648,7 +38703,7 @@ var BalloonPanelView = class BalloonPanelView2 extends View {
   */
   attachTo(options) {
     const target = getDomElement(options.target);
-    if (target && !isVisible(target)) return false;
+    if (target && !isTargetVisible(target)) return false;
     this.show();
     const defaultPositions = BalloonPanelView2.defaultPositions;
     const positionOptions = Object.assign({}, {
@@ -38718,8 +38773,9 @@ var BalloonPanelView = class BalloonPanelView2 extends View {
     this.unpin();
     if (!this._startPinning(options)) return;
     this._pinWhenIsVisibleCallback = () => {
-      if (this.isVisible) this._startPinning(options);
-      else this._stopPinning();
+      if (this.isVisible) {
+        if (!this._startPinning(options)) this.unpin();
+      } else this._stopPinning();
     };
     this.listenTo(this, "change:isVisible", this._pinWhenIsVisibleCallback);
   }
@@ -38745,6 +38801,9 @@ var BalloonPanelView = class BalloonPanelView2 extends View {
     if (!this.attachTo(options)) return false;
     let targetElement = getDomElement(options.target);
     const limiterElement = options.limiter ? getDomElement(options.limiter) : globalVar.document.body;
+    const reattach = () => {
+      if (!this.attachTo(options)) this.unpin();
+    };
     this._scrollListener = new DomTargetsListener(() => [
       globalVar.document,
       ...getEventRoots(targetElement),
@@ -38757,19 +38816,19 @@ var BalloonPanelView = class BalloonPanelView2 extends View {
         const scrollTarget = domEvt.target;
         const isWithinScrollTarget = targetElement && containsNode(scrollTarget, targetElement);
         const isLimiterWithinScrollTarget = limiterElement && containsNode(scrollTarget, limiterElement);
-        if (isWithinScrollTarget || isLimiterWithinScrollTarget || !targetElement || !limiterElement) this.attachTo(options);
+        if (isWithinScrollTarget || isLimiterWithinScrollTarget || !targetElement || !limiterElement) reattach();
       }
     });
-    this.listenTo(globalVar.window, "resize", () => {
-      this.attachTo(options);
-    });
+    this.listenTo(globalVar.window, "resize", reattach);
     if (!this._resizeObserver) {
       if (targetElement && isText(targetElement)) targetElement = getParentElement(targetElement);
       if (targetElement) {
         const checkVisibility = () => {
-          if (!isVisible(targetElement)) this.unpin();
+          if (!isTargetVisible(targetElement)) this.unpin();
         };
         this._resizeObserver = new ResizeObserver2(targetElement, checkVisibility);
+        this._intersectionObserver = new globalVar.window.IntersectionObserver(checkVisibility);
+        this._intersectionObserver.observe(targetElement);
       }
     }
     return true;
@@ -38786,6 +38845,10 @@ var BalloonPanelView = class BalloonPanelView2 extends View {
     if (this._resizeObserver) {
       this._resizeObserver.destroy();
       this._resizeObserver = null;
+    }
+    if (this._intersectionObserver) {
+      this._intersectionObserver.disconnect();
+      this._intersectionObserver = null;
     }
   }
   /**
@@ -39476,6 +39539,11 @@ var BalloonPanelView = class BalloonPanelView2 extends View {
   */
   static defaultPositions = /* @__PURE__ */ BalloonPanelView2.generatePositions();
 };
+function isTargetVisible(target) {
+  if (!isVisible(target)) return false;
+  const element = isText(target) ? getParentElement(target) : target;
+  return typeof element.checkVisibility != "function" || element.checkVisibility();
+}
 function getDomElement(object) {
   if (isElement(object)) return object;
   if (isRange(object)) return object.commonAncestorContainer;
@@ -44719,7 +44787,12 @@ var StickyPanelView = class extends View {
     this._isStickyToTheBottomOfLimiter = false;
     this._stickyTopOffset = topOffset;
     this._stickyBottomOffset = null;
-    this._marginLeft = toPx$3(-globalVar.window.scrollX + getVisualViewportOffset().left);
+    const visualViewportOffset = getVisualViewportOffset();
+    const misplacement = this._contentPanelRect.top + visualViewportOffset.top - topOffset;
+    if (Math.abs(misplacement) >= 1) {
+      this._stickyTopOffset = topOffset - misplacement;
+      this._marginLeft = null;
+    } else this._marginLeft = toPx$3(-globalVar.window.scrollX + visualViewportOffset.left);
   }
   /**
   * Sticks the panel at the bottom of the limiter with a given CSS `bottom` offset.
@@ -45289,7 +45362,7 @@ var MenuBarView = class extends View {
   }
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@ckeditor/ckeditor5-typing/dist/index.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@ckeditor/ckeditor5-typing/dist/index.js
 var TypingChangeBuffer = class {
   /**
   * The model instance.
@@ -46299,13 +46372,240 @@ var TRANSFORMATIONS = {
       null,
       "\u2019"
     ]
+  },
+  slightlySmilingFace: {
+    from: buildEmoticonRegExp(":)"),
+    to: [
+      null,
+      "\u{1F642}",
+      null
+    ]
+  },
+  slightlyFrowningFace: {
+    from: buildEmoticonRegExp(":("),
+    to: [
+      null,
+      "\u{1F641}",
+      null
+    ]
+  },
+  grinning: {
+    from: buildEmoticonRegExp(":D"),
+    to: [
+      null,
+      "\u{1F600}",
+      null
+    ]
+  },
+  openMouth: {
+    from: buildEmoticonRegExp(":O"),
+    to: [
+      null,
+      "\u{1F62E}",
+      null
+    ]
+  },
+  wink: {
+    from: buildEmoticonRegExp(";)"),
+    to: [
+      null,
+      "\u{1F609}",
+      null
+    ]
+  },
+  stuckOutTongue: {
+    from: buildEmoticonRegExp(":P"),
+    to: [
+      null,
+      "\u{1F61B}",
+      null
+    ]
+  },
+  confused: {
+    from: buildEmoticonRegExp(":/"),
+    to: [
+      null,
+      "\u{1F615}",
+      null
+    ]
+  },
+  confusedBackslash: {
+    from: buildEmoticonRegExp(":\\"),
+    to: [
+      null,
+      "\u{1F615}",
+      null
+    ]
+  },
+  neutralFace: {
+    from: buildEmoticonRegExp(":|"),
+    to: [
+      null,
+      "\u{1F610}",
+      null
+    ]
+  },
+  sunglasses: {
+    from: buildEmoticonRegExp("8)"),
+    to: [
+      null,
+      "\u{1F60E}",
+      null
+    ]
+  },
+  kissing: {
+    from: buildEmoticonRegExp(":*"),
+    to: [
+      null,
+      "\u{1F617}",
+      null
+    ]
+  },
+  cry: {
+    from: buildEmoticonRegExp(":'("),
+    to: [
+      null,
+      "\u{1F622}",
+      null
+    ]
+  },
+  crySemicolon: {
+    from: buildEmoticonRegExp(";("),
+    to: [
+      null,
+      "\u{1F622}",
+      null
+    ]
+  },
+  joy: {
+    from: buildEmoticonRegExp(":')"),
+    to: [
+      null,
+      "\u{1F602}",
+      null
+    ]
+  },
+  laughing: {
+    from: buildEmoticonRegExp("XD"),
+    to: [
+      null,
+      "\u{1F606}",
+      null
+    ]
+  },
+  stuckOutTongueWinkingEye: {
+    from: buildEmoticonRegExp("XP"),
+    to: [
+      null,
+      "\u{1F61C}",
+      null
+    ]
+  },
+  sob: {
+    from: buildEmoticonRegExp("T_T"),
+    to: [
+      null,
+      "\u{1F62D}",
+      null
+    ]
+  },
+  expressionless: {
+    from: buildEmoticonRegExp("-_-"),
+    to: [
+      null,
+      "\u{1F611}",
+      null
+    ]
+  },
+  dizzyFace: {
+    from: buildEmoticonRegExp("x_x"),
+    to: [
+      null,
+      "\u{1F635}",
+      null
+    ]
+  },
+  smileCat: {
+    from: buildEmoticonRegExp(":3"),
+    to: [
+      null,
+      "\u{1F638}",
+      null
+    ]
+  },
+  heart: {
+    from: buildEmoticonRegExp("<3"),
+    to: [
+      null,
+      "\u2764\uFE0F",
+      null
+    ]
+  },
+  brokenHeart: {
+    from: buildEmoticonRegExp("</3"),
+    to: [
+      null,
+      "\u{1F494}",
+      null
+    ]
+  },
+  angry: {
+    from: buildEmoticonRegExp(">:("),
+    to: [
+      null,
+      "\u{1F620}",
+      null
+    ]
+  },
+  anguished: {
+    from: buildEmoticonRegExp("D:"),
+    to: [
+      null,
+      "\u{1F627}",
+      null
+    ]
+  },
+  zanyFace: {
+    from: buildEmoticonRegExp(":^D"),
+    to: [
+      null,
+      "\u{1F92A}",
+      null
+    ]
+  },
+  victoryHand: {
+    from: buildEmoticonRegExp(":v"),
+    to: [
+      null,
+      "\u270C\uFE0F",
+      null
+    ]
+  },
+  grin: {
+    from: buildEmoticonRegExp("=D"),
+    to: [
+      null,
+      "\u{1F601}",
+      null
+    ]
+  },
+  tiredFace: {
+    from: buildEmoticonRegExp("8("),
+    to: [
+      null,
+      "\u{1F62B}",
+      null
+    ]
   }
 };
 function buildQuotesRegExp(quoteCharacter) {
   return new RegExp(`(^|\\s)(${quoteCharacter})([^${quoteCharacter}]*)(${quoteCharacter})$`);
 }
+function buildEmoticonRegExp(emoticon) {
+  return new RegExp(`(^|\\s)(${escapeRegExp2(emoticon)})([.,:;!?\u2026]* )$`);
+}
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@ckeditor/ckeditor5-basic-styles/dist/index.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@ckeditor/ckeditor5-basic-styles/dist/index.js
 var AttributeCommand = class extends Command {
   /**
   * The attribute that will be set by the command.
@@ -46595,7 +46895,7 @@ var Italic = class extends Plugin {
   }
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@ckeditor/ckeditor5-enter/dist/index.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@ckeditor/ckeditor5-enter/dist/index.js
 function* getCopyOnEnterAttributes(schema, allAttributes) {
   for (const attribute of allAttributes) if (attribute && schema.getAttributeProperties(attribute[0]).copyOnEnter) yield attribute;
 }
@@ -46863,7 +47163,7 @@ function hasSameAttribute(node, key, value) {
   return node?.getAttribute(key) === value;
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@ckeditor/ckeditor5-widget/dist/index.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@ckeditor/ckeditor5-widget/dist/index.js
 var WidgetHighlightStackBase = /* @__PURE__ */ EmitterMixin();
 var WidgetHighlightStack = class extends WidgetHighlightStackBase {
   _stack = [];
@@ -48149,7 +48449,7 @@ function findNextTextBlock(position, schema) {
   return null;
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@ckeditor/ckeditor5-clipboard/dist/index.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@ckeditor/ckeditor5-clipboard/dist/index.js
 function plainTextToHtml(text) {
   text = text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/\r?\n\r?\n/g, "</p><p>").replace(/\r?\n/g, "<br>").replace(/\t/g, "&nbsp;&nbsp;&nbsp;&nbsp;").replace(/^\s/, "&nbsp;").replace(/\s$/, "&nbsp;").replace(/\s\s/g, " &nbsp;");
   if (text.includes("</p><p>") || text.includes("<br>")) text = `<p>${text}</p>`;
@@ -48929,7 +49229,6 @@ var DragDropTarget = class extends Plugin {
     if (!viewElementParent) return;
     const domElementParent = editing.view.domConverter.mapViewToDom(viewElementParent);
     const domScrollableRect = this._getScrollableRect(viewElementParent);
-    const { scrollX, scrollY } = globalVar.window;
     const rectBefore = domElementBefore ? new Rect(domElementBefore) : null;
     const rectAfter = domElementAfter ? new Rect(domElementAfter) : null;
     const rectParent = new Rect(domElementParent).excludeScrollbarsAndBorders();
@@ -48940,12 +49239,13 @@ var DragDropTarget = class extends Plugin {
     if (domScrollableRect.top < top && top < domScrollableRect.bottom) {
       const left = rectParent.left + parseFloat(parentStyle.paddingLeft);
       const right = rectParent.right - parseFloat(parentStyle.paddingRight);
-      const leftClamped = Math.max(left + scrollX, domScrollableRect.left);
-      const rightClamped = Math.min(right + scrollX, domScrollableRect.right);
+      const leftClamped = Math.max(left, domScrollableRect.left);
+      const rightClamped = Math.min(right, domScrollableRect.right);
+      const lineRect = new Rect(this.editor.ui.view.body.bodyCollectionContainer).moveTo(leftClamped, top).toAbsoluteRect();
       this._dropTargetLineView.set({
         isVisible: true,
-        left: leftClamped,
-        top: top + scrollY,
+        left: lineRect.left,
+        top: lineRect.top,
         width: rightClamped - leftClamped
       });
     } else this._dropTargetLineView.isVisible = false;
@@ -49271,6 +49571,9 @@ var DragDrop = class extends Plugin {
     this.listenTo(viewDocument, "dragend", (evt, data) => {
       this._finalizeDragging(!data.dataTransfer.isCanceled && data.dataTransfer.dropEffect == "move");
     }, { priority: "low" });
+    this.listenTo(viewDocument, "beforeinput", (evt, data) => {
+      if (data.inputType == "deleteByDrag") data.preventDefault();
+    });
     this._domEmitter.listenTo(globalVar.document, "dragend", () => {
       this._blockMode = false;
     }, { useCapture: true });
@@ -49607,7 +49910,7 @@ var Clipboard = class extends Plugin {
   }
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@ckeditor/ckeditor5-undo/dist/index.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@ckeditor/ckeditor5-undo/dist/index.js
 var UndoRedoBaseCommand = class extends Command {
   /**
   * Stack of items stored by the command. These are pairs of:
@@ -49941,7 +50244,7 @@ var Undo = class extends Plugin {
   }
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@ckeditor/ckeditor5-image/dist/index.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@ckeditor/ckeditor5-image/dist/index.js
 function createInlineImageViewElement(writer) {
   return writer.createContainerElement("span", { class: "image-inline" }, writer.createEmptyElement("img"));
 }
@@ -51253,6 +51556,10 @@ var ImageInsertFormView = class extends View {
   */
   children;
   /**
+  * Indicates whether all integrations are buttons, so they can be navigated like a list using the arrow keys.
+  */
+  _hasOnlyButtons;
+  /**
   * Creates a view for the dropdown panel of {@link module:image/imageinsert/imageinsertui~ImageInsertUI}.
   *
   * @param locale The localization services instance.
@@ -51264,11 +51571,15 @@ var ImageInsertFormView = class extends View {
     this.keystrokes = new KeystrokeHandler();
     this._focusables = new ViewCollection();
     this.children = this.createCollection();
+    this._hasOnlyButtons = integrations.every((view) => view instanceof ButtonView);
     this._focusCycler = new FocusCycler({
       focusables: this._focusables,
       focusTracker: this.focusTracker,
       keystrokeHandler: this.keystrokes,
-      actions: {
+      actions: this._hasOnlyButtons ? {
+        focusPrevious: "arrowup",
+        focusNext: "arrowdown"
+      } : {
         focusPrevious: "shift + tab",
         focusNext: "tab"
       }
@@ -51295,11 +51606,13 @@ var ImageInsertFormView = class extends View {
     submitHandler({ view: this });
     for (const view of this._focusables) this.focusTracker.add(view.element);
     this.keystrokes.listenTo(this.element);
-    const stopPropagation = (data) => data.stopPropagation();
-    this.keystrokes.set("arrowright", stopPropagation);
-    this.keystrokes.set("arrowleft", stopPropagation);
-    this.keystrokes.set("arrowup", stopPropagation);
-    this.keystrokes.set("arrowdown", stopPropagation);
+    if (!this._hasOnlyButtons) {
+      const stopPropagation = (data) => data.stopPropagation();
+      this.keystrokes.set("arrowright", stopPropagation);
+      this.keystrokes.set("arrowleft", stopPropagation);
+      this.keystrokes.set("arrowup", stopPropagation);
+      this.keystrokes.set("arrowdown", stopPropagation);
+    }
   }
   /**
   * @inheritDoc
@@ -51373,6 +51686,10 @@ var ImageInsertUI = class extends Plugin {
   }
   /**
   * Registers the insert image dropdown integration.
+  *
+  * If all enabled integrations return only {@link module:ui/button/buttonview~ButtonView buttons} from `formViewCreator()`,
+  * the dropdown panel is navigated using the arrow keys. Otherwise, the <kbd>Tab</kbd> key is used,
+  * so the arrow keys can move the caret in text fields.
   */
   registerIntegration({ name, observable, buttonViewCreator, formViewCreator, menuBarButtonViewCreator, requiresForm = false, override = false }) {
     if (this._integrations.has(name) && !override)
@@ -51651,7 +51968,7 @@ var Image = class extends Plugin {
   }
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@ckeditor/ckeditor5-editor-classic/dist/index.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@ckeditor/ckeditor5-editor-classic/dist/index.js
 var ClassicEditorUI = class extends EditorUI {
   /**
   * The main (top–most) view of the editor UI.
@@ -51790,7 +52107,7 @@ var ClassicEditorUI = class extends EditorUI {
   * Provides an integration between the sticky toolbar and {@link module:utils/dom/scroll~scrollViewportToShowTarget}.
   * It allows the UI-agnostic engine method to consider the geometry of the
   * {@link module:editor-classic/classiceditoruiview~ClassicEditorUIView#stickyPanel} that pins to the
-  * edge of the viewport and can obscure the user caret after scrolling the window.
+  * edge of the viewport or of a scrollable ancestor of the editor, and can obscure the user caret after scrolling.
   *
   * @param evt The `scrollToTheSelection` event info.
   * @param data The payload carried by the `scrollToTheSelection` event.
@@ -51800,7 +52117,17 @@ var ClassicEditorUI = class extends EditorUI {
     const stickyPanel = this.view.stickyPanel;
     if (stickyPanel.isSticky) {
       const stickyPanelHeight = new Rect(stickyPanel.element).height;
+      const editorElement = this.view.element;
+      const getAncestorScrollPadding = data.getAncestorScrollPadding;
       data.viewportOffset.top += stickyPanelHeight;
+      data.getAncestorScrollPadding = (ancestor) => {
+        const padding = getAncestorScrollPadding?.(ancestor) || null;
+        if (containsNode(ancestor, editorElement)) return {
+          ...padding,
+          top: (padding?.top || 0) + stickyPanelHeight
+        };
+        return padding;
+      };
     } else {
       const scrollViewportOnPanelGettingSticky = () => {
         this.editor.editing.view.scrollToTheSelection(originalArgs);
@@ -51941,7 +52268,7 @@ function isElement$14(value) {
   return isElement(value);
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@ckeditor/ckeditor5-mention/dist/index.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@ckeditor/ckeditor5-mention/dist/index.js
 var defaultHandledKeyCodes = [
   keyCodes.arrowup,
   keyCodes.arrowdown,
@@ -51949,7 +52276,7 @@ var defaultHandledKeyCodes = [
 ];
 var defaultCommitKeyCodes = [keyCodes.enter, keyCodes.tab];
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@ckeditor/ckeditor5-select-all/dist/index.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@ckeditor/ckeditor5-select-all/dist/index.js
 var SelectAllCommand = class extends Command {
   /**
   * @inheritDoc
@@ -52081,7 +52408,7 @@ var SelectAll = class extends Plugin {
   }
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@ckeditor/ckeditor5-essentials/dist/index.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@ckeditor/ckeditor5-essentials/dist/index.js
 var Essentials = class extends Plugin {
   /**
   * @inheritDoc
@@ -52111,7 +52438,7 @@ var Essentials = class extends Plugin {
   }
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@ckeditor/ckeditor5-paragraph/dist/index.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@ckeditor/ckeditor5-paragraph/dist/index.js
 var ParagraphCommand = class extends Command {
   constructor(editor) {
     super(editor);
@@ -52280,7 +52607,7 @@ var Paragraph = class Paragraph2 extends Plugin {
   ]);
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@ckeditor/ckeditor5-list/dist/index.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@ckeditor/ckeditor5-list/dist/index.js
 var LIST_STYLE_TO_LIST_TYPE = {};
 var LIST_STYLE_TO_TYPE_ATTRIBUTE = {};
 var TYPE_ATTRIBUTE_TO_LIST_STYLE = {};
@@ -52352,7 +52679,7 @@ for (const { listStyle, typeAttribute, listType } of LIST_STYLE_TYPES) {
   if (typeAttribute) TYPE_ATTRIBUTE_TO_LIST_STYLE[typeAttribute] = listStyle;
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@ckeditor/ckeditor5-table/dist/index.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@ckeditor/ckeditor5-table/dist/index.js
 var ALIGN_VALUES_REG_EXP$1 = /^(left|center|right)$/;
 var FLOAT_VALUES_REG_EXP = /^(left|none|right)$/;
 var DEFAULT_TABLE_ALIGNMENT_OPTIONS = {
@@ -53107,6 +53434,15 @@ export {
 @ckeditor/ckeditor5-table/dist/index.js:
 @ckeditor/ckeditor5-table/dist/index.js:
 @ckeditor/ckeditor5-table/dist/index.js:
+@ckeditor/ckeditor5-table/dist/index.js:
+@ckeditor/ckeditor5-table/dist/index.js:
+@ckeditor/ckeditor5-table/dist/index.js:
+@ckeditor/ckeditor5-table/dist/index.js:
+@ckeditor/ckeditor5-table/dist/index.js:
+@ckeditor/ckeditor5-table/dist/index.js:
+@ckeditor/ckeditor5-table/dist/index.js:
+@ckeditor/ckeditor5-table/dist/index.js:
+@ckeditor/ckeditor5-table/dist/index.js:
 @ckeditor/ckeditor5-word-count/dist/index.js:
 @ckeditor/ckeditor5-word-count/dist/index.js:
   (**
@@ -53134,6 +53470,7 @@ export {
 
 @ckeditor/ckeditor5-engine/dist/index.js:
 @ckeditor/ckeditor5-core/dist/index.js:
+@ckeditor/ckeditor5-ui/dist/index.js:
 @ckeditor/ckeditor5-upload/dist/index.js:
 @ckeditor/ckeditor5-adapter-ckfinder/dist/index.js:
 @ckeditor/ckeditor5-alignment/dist/index.js:
@@ -53230,7 +53567,6 @@ ckeditor5/dist/ckeditor5.js:
    * For licensing, see LICENSE.md or https://ckeditor.com/legal/ckeditor-licensing-options
    *)
 
-@ckeditor/ckeditor5-ui/dist/index.js:
 @ckeditor/ckeditor5-enter/dist/index.js:
   (**
    * @license Copyright (c) 2003-2026, CKSource Holding sp. z o.o. All rights reserved.
