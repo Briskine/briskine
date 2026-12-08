@@ -62,7 +62,7 @@ describe('editor site', () => {
     expect(editor.textContent).to.equal('hello')
   })
 
-  it('should leave quill 1 editors on linkedin to their own editor', async () => {
+  it('should insert plain text in quill 1 editors on linkedin', async () => {
     container = document.createElement('div')
     container.className = 'ql-container'
     container.innerHTML = '<div class="ql-editor" contenteditable="true"></div><div class="ql-clipboard"></div>'
@@ -70,25 +70,26 @@ describe('editor site', () => {
     editor = container.querySelector('.ql-editor')
     editor.focus()
 
-    expect(await insertSiteTemplate({text: 'hello'})).to.equal(false)
-    expect(editor.textContent).to.equal('')
+    expect(await insertSiteTemplate({
+      html: '<b>hello</b>',
+      text: 'hello',
+    })).to.equal(true)
+    expect(editor.innerHTML).to.not.contain('<b>')
+    expect(editor.textContent).to.equal('hello')
   })
 
   for (const className of ['ql-editor', 'ProseMirror']) {
-    it(`should leave ${className} editors on linkedin to the paste editor`, async () => {
+    it(`should insert plain text in ${className} editors on linkedin`, async () => {
       createEditor(className)
 
-      expect(await insertSiteTemplate({text: 'hello'})).to.equal(false)
-      expect(editor.textContent).to.equal('')
+      expect(await insertSiteTemplate({
+        html: '<b>hello</b>',
+        text: 'hello',
+      })).to.equal(true)
+      expect(editor.innerHTML).to.not.contain('<b>')
+      expect(editor.textContent).to.equal('hello')
     })
   }
-
-  it('should leave lexical editors on linkedin to the beforeinput editor', async () => {
-    createEditor().setAttribute('data-lexical-editor', 'true')
-
-    expect(await insertSiteTemplate({text: 'hello'})).to.equal(false)
-    expect(editor.textContent).to.equal('')
-  })
 
   it('should leave textareas on linkedin to the textfield editor', async () => {
     editor = document.createElement('textarea')

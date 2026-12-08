@@ -23,7 +23,7 @@
  * Google Slides
  * https://docs.google.com/presentation/
  *
- * Also tried on any other contenteditable.
+ * Tried on any contenteditable, the list is only for reference.
  * Synthetic paste events don't change the document,
  * so if the page doesn't cancel the event, nothing was inserted.
  * https://w3c.github.io/clipboard-apis/#clipboard-event-paste
@@ -34,28 +34,6 @@ import createDataTransferEvent from '../utils/data-transfer-event.js'
 import observeMutation from '../utils/observe-mutation.js'
 import { getSelectionRange } from '../utils/selection.js'
 import { isContentEditable } from './editor-contenteditable.js'
-import { isQuill1 } from './editor-quill1.js'
-
-export function isPasteEditor (element) {
-  return (
-    // prosemirror
-    element?.classList?.contains?.('ProseMirror')
-    // draft.js
-    || element?.querySelector?.('[data-contents]')
-    // ckeditor5
-    || element?.classList?.contains?.('ck-editor__editable')
-    // quill v2
-    || (
-      element?.classList?.contains?.('ql-editor')
-      && !isQuill1(element)
-    )
-
-    // google sheets
-    || element?.id === 'waffle-rich-text-editor'
-    // google docs/slides
-    || window?.frameElement?.classList?.contains?.('docs-texteventtarget-iframe')
-  )
-}
 
 // the paste event target is the element containing the start of the selection.
 // https://w3c.github.io/clipboard-apis/#fire-a-clipboard-event

@@ -10,7 +10,7 @@
  * Wordgard
  * https://wordgard.net/
  *
- * Also tried on any other contenteditable.
+ * Tried on any contenteditable, the list is only for reference.
  * Synthetic events have no default action,
  * so if the page doesn't cancel the event, nothing was inserted.
  */
@@ -21,13 +21,6 @@ import { getSelectionRange } from '../utils/selection.js'
 import createDataTransferEvent from '../utils/data-transfer-event.js'
 import observeMutation from '../utils/observe-mutation.js'
 import debug from '../../debug.js'
-
-export function isBeforeInputEditor (element) {
-  return (
-    element?.hasAttribute?.('data-lexical-editor')
-    || element?.hasAttribute?.('data-slate-editor')
-  )
-}
 
 export async function insertBeforeInputTemplate ({ html, text }) {
   const element = getActiveElement()

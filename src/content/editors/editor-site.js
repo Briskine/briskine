@@ -11,18 +11,11 @@ import { getActiveElement } from '../utils/active-element.js'
 import currentUrl from '../utils/current-url.js'
 import { insertExecCommandTemplate } from './editor-execcommand.js'
 import { isContentEditable } from './editor-contenteditable.js'
-import { isPasteEditor } from './editor-paste.js'
-import { isBeforeInputEditor } from './editor-beforeinput.js'
-import { isQuill1 } from './editor-quill1.js'
 
 function isLinkedInEditor (element) {
   return (
     currentUrl().host === 'www.linkedin.com'
     && isContentEditable(element)
-    // editors with their own editor keep it, eg. quill and prosemirror
-    && !isPasteEditor(element)
-    && !isBeforeInputEditor(element)
-    && !isQuill1(element)
   )
 }
 
@@ -58,7 +51,8 @@ export async function insertSiteTemplate ({ html, text }) {
     // focused/restored the selection.
     element.dispatchEvent(new Event('input', {bubbles: true}))
 
-    // plain text only
+    // plain text only, on all linkedin editors (messages, quill in recruiter,
+    // prosemirror in posts and comments).
     return insertExecCommandTemplate({ text })
   }
 
