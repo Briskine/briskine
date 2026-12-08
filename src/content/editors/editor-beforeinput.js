@@ -6,9 +6,14 @@
  * Lexical editor from Facebook
  * https://lexical.dev/
  * Used on WhatsApp Web, Facebook Messenger
+ *
+ * Also tried on any other contenteditable.
+ * Synthetic events have no default action,
+ * so if the page doesn't cancel the event, nothing was inserted.
  */
 
 import { getActiveElement } from '../utils/active-element.js'
+import { isContentEditable } from './editor-contenteditable.js'
 import createDataTransferEvent from '../utils/data-transfer-event.js'
 import debug from '../../debug.js'
 
@@ -21,13 +26,14 @@ export function isBeforeInputEditor (element) {
 
 export async function insertBeforeInputTemplate ({ html, text }) {
   const element = getActiveElement()
-  if (!isBeforeInputEditor(element)) {
+  if (!isContentEditable(element)) {
     return false
   }
 
   let e
   const eventProps = {
     bubbles: true,
+    cancelable: true,
     inputType: 'insertReplacementText',
   }
 
@@ -71,6 +77,12 @@ export async function insertBeforeInputTemplate ({ html, text }) {
       data: text,
     })
     element.dispatchEvent(e)
+  }
+
+  if (!e.defaultPrevented) {
+    observer.disconnect()
+    clearTimeout(timeout)
+    return false
   }
 
   await promise
