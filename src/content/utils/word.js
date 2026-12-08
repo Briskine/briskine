@@ -96,10 +96,15 @@ export function selectWord (element, word) {
 
   const range = getSelectionRange(element)
   try {
-    const [focusNode] = getSelectionFocus(element, range)
+    const [focusNode, focusOffset] = getSelectionFocus(element, range)
+    // getWord reads the word from the node before the caret,
+    // when the caret is placed between child nodes.
+    const wordNode = focusNode.nodeType === document.ELEMENT_NODE
+      ? focusNode.childNodes[focusOffset - 1]
+      : focusNode
 
-    range.setStart(focusNode, word.start)
-    range.setEnd(focusNode, word.end)
+    range.setStart(wordNode, word.start)
+    range.setEnd(wordNode, word.end)
 
     return setSelectionRange(element, range)
   } catch (err) {

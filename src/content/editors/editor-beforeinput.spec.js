@@ -1,4 +1,5 @@
 import { expect, describe, it, beforeEach, afterEach } from 'vitest'
+import { server } from 'vitest/browser'
 
 import { insertBeforeInputTemplate } from './editor-beforeinput.js'
 
@@ -33,6 +34,34 @@ describe('insertBeforeInputTemplate', () => {
     })
     expect(result).to.equal(true)
     expect(editor.textContent).to.equal('Hello')
+  })
+
+  it('should send the selection as the target range', async () => {
+    editor.textContent = 'hello kr'
+    const textNode = editor.firstChild
+    window.getSelection().setBaseAndExtent(textNode, 6, textNode, 8)
+
+    let targetRanges = []
+    editor.addEventListener('beforeinput', (e) => {
+      e.preventDefault()
+      targetRanges = e.getTargetRanges()
+      editor.textContent = 'hello Hello'
+    })
+
+    await insertBeforeInputTemplate({
+      html: '<div>Hello</div>',
+      text: 'Hello',
+    })
+    // webkit doesn't support targetRanges on synthetic events
+    if (server.browser === 'webkit') {
+      expect(targetRanges).to.have.length(0)
+      return
+    }
+
+    expect(targetRanges).to.have.length(1)
+    expect(targetRanges[0].startContainer).to.equal(textNode)
+    expect(targetRanges[0].startOffset).to.equal(6)
+    expect(targetRanges[0].endOffset).to.equal(8)
   })
 
   it('should skip editors that do not handle beforeinput', async () => {

@@ -7,6 +7,9 @@
  * https://lexical.dev/
  * Used on WhatsApp Web, Facebook Messenger
  *
+ * Wordgard
+ * https://wordgard.net/
+ *
  * Also tried on any other contenteditable.
  * Synthetic events have no default action,
  * so if the page doesn't cancel the event, nothing was inserted.
@@ -14,6 +17,7 @@
 
 import { getActiveElement } from '../utils/active-element.js'
 import { isContentEditable } from './editor-contenteditable.js'
+import { getSelectionRange } from '../utils/selection.js'
 import createDataTransferEvent from '../utils/data-transfer-event.js'
 import debug from '../../debug.js'
 
@@ -35,6 +39,14 @@ export async function insertBeforeInputTemplate ({ html, text }) {
     bubbles: true,
     cancelable: true,
     inputType: 'insertReplacementText',
+  }
+
+  // wordgard reads the insert position from the target range,
+  // which trusted insertReplacementText events always have.
+  // https://w3c.github.io/input-events/
+  const range = getSelectionRange(element)
+  if (range) {
+    eventProps.targetRanges = [new StaticRange(range)]
   }
 
   let resolve, reject

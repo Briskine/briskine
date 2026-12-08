@@ -105,6 +105,20 @@ describe('word', () => {
     expect(selection.focusOffset).to.equal(4)
   })
 
+  it('should select contenteditable word when the caret is after the text node', async () => {
+    editable.innerHTML = 'pre text'
+    const selection = window.getSelection()
+    selection.setBaseAndExtent(editable, 1, editable, 1)
+
+    const word = getWord(editable)
+    await selectWord(editable, word)
+
+    expect(selection.anchorNode).to.equal(editable.childNodes[0])
+    expect(selection.anchorOffset).to.equal(4)
+    expect(selection.focusNode).to.equal(editable.childNodes[0])
+    expect(selection.focusOffset).to.equal(8)
+  })
+
   it('should select contenteditable word, with preceding multi-line text, on the second line', async () => {
     editable.innerHTML = 'text<br>text pre<br>text'
     const selection = window.getSelection()
