@@ -12,7 +12,7 @@ import { getActiveElement } from '../utils/active-element.js'
 import createDataTransferEvent from '../utils/data-transfer-event.js'
 import debug from '../../debug.js'
 
-function isBeforeInputEditor (element) {
+export function isBeforeInputEditor (element) {
   return (
     element?.hasAttribute?.('data-lexical-editor')
     || element?.hasAttribute?.('data-slate-editor')
