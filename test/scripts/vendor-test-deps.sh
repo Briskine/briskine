@@ -12,7 +12,6 @@ echo "Installing packages..."
 npm install \
   --prefix "$TMPDIR_DEPS" \
   --no-save \
-  --silent \
   prosemirror-state@1.4.4 \
   prosemirror-view@1.44.1 \
   prosemirror-model@1.25.13 \

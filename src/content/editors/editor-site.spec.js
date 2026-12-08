@@ -8,6 +8,7 @@ import currentUrl from '../utils/current-url.js'
 import { insertSiteTemplate } from './editor-site.js'
 
 let editor = null
+let container = null
 
 function createEditor (className = '') {
   editor = document.createElement('div')
@@ -46,7 +47,9 @@ describe('editor site', () => {
   })
 
   afterEach(() => {
+    container?.remove()
     editor?.remove()
+    container = null
     editor = null
   })
 
@@ -60,7 +63,7 @@ describe('editor site', () => {
   })
 
   it('should leave quill 1 editors on linkedin to their own editor', async () => {
-    const container = document.createElement('div')
+    container = document.createElement('div')
     container.className = 'ql-container'
     container.innerHTML = '<div class="ql-editor" contenteditable="true"></div><div class="ql-clipboard"></div>'
     document.body.appendChild(container)
@@ -69,7 +72,6 @@ describe('editor site', () => {
 
     expect(await insertSiteTemplate({text: 'hello'})).to.equal(false)
     expect(editor.textContent).to.equal('')
-    container.remove()
   })
 
   for (const className of ['ql-editor', 'ProseMirror']) {
