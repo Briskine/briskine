@@ -8,16 +8,7 @@
  */
 
 import { getActiveElement } from '../utils/active-element.js'
-import currentUrl from '../utils/current-url.js'
 import { insertExecCommandTemplate } from './editor-execcommand.js'
-import { isContentEditable } from './editor-contenteditable.js'
-
-function isLinkedInEditor (element) {
-  return (
-    currentUrl().host === 'www.linkedin.com'
-    && isContentEditable(element)
-  )
-}
 
 function isJiraRichTextEditor (element) {
   return (
@@ -28,34 +19,6 @@ function isJiraRichTextEditor (element) {
 
 export async function insertSiteTemplate ({ html, text }) {
   const element = getActiveElement()
-  if (isLinkedInEditor(element)) {
-    // some linkedin editors keep their own copy of the text,
-    // and undo changes that don't come with a trusted input event,
-    // like the ones from the contenteditable editor.
-    //
-    // workaround for issues with inserting templates in the linkedin message editor.
-    // we can use the paste editor later if they fix their paste handler.
-    // currently, with the paste handler, after inserting the cursor is placed at the start,
-    // not at the end of the template.
-    // we need to use execCommand instead of contenteditable insert to preserve newlines,
-    // since the editor only supports plain-text.
-    // KNOWN BUGS (only on firefox):
-    // - when selecting the entire message content with ctrl+a,
-    //   then inserting a template, text will appear in the placeholder color,
-    //   because we remove the nested <p> node in the editor.
-    // - when inserting a template in a blank editor, with the dialog,
-    //   there will be an empty space char before the template,
-    //   because the editor keeps it there when it's empty.
-
-    // on firefox, the editor needs the extra input input event to notice we've
-    // focused/restored the selection.
-    element.dispatchEvent(new Event('input', {bubbles: true}))
-
-    // plain text only, on all linkedin editors (messages, quill in recruiter,
-    // prosemirror in posts and comments).
-    return insertExecCommandTemplate({ text })
-  }
-
   if (isJiraRichTextEditor(element)) {
     // when pasting formatted (html) content over an existing selection
     // (e.g., after we select the shortcut)

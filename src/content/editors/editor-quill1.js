@@ -1,5 +1,5 @@
 /* Quill1 rich text editor.
- * Used by LinkedIn on posts and comments, Gemini.
+ * Used by Gemini.
  * https://quilljs.com/
  */
 
