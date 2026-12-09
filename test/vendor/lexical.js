@@ -32,9 +32,9 @@ var __toESM = (mod30, isNodeMode, target) => (target = mod30 != null ? __create(
   mod30
 ));
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/react/cjs/react.development.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/react/cjs/react.development.js
 var require_react_development = __commonJS({
-  "../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/react/cjs/react.development.js"(exports, module) {
+  "../../../../../tmp/tmp.JoUVoOWWHu/node_modules/react/cjs/react.development.js"(exports, module) {
     "use strict";
     (function() {
       function defineDeprecationWarning(methodName, info) {
@@ -1029,9 +1029,9 @@ var require_react_development = __commonJS({
   }
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/react/index.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/react/index.js
 var require_react = __commonJS({
-  "../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/react/index.js"(exports, module) {
+  "../../../../../tmp/tmp.JoUVoOWWHu/node_modules/react/index.js"(exports, module) {
     "use strict";
     if (false) {
       module.exports = null;
@@ -1041,9 +1041,9 @@ var require_react = __commonJS({
   }
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/scheduler/cjs/scheduler.development.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/scheduler/cjs/scheduler.development.js
 var require_scheduler_development = __commonJS({
-  "../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/scheduler/cjs/scheduler.development.js"(exports) {
+  "../../../../../tmp/tmp.JoUVoOWWHu/node_modules/scheduler/cjs/scheduler.development.js"(exports) {
     "use strict";
     (function() {
       function performWorkUntilDeadline() {
@@ -1300,9 +1300,9 @@ var require_scheduler_development = __commonJS({
   }
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/scheduler/index.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/scheduler/index.js
 var require_scheduler = __commonJS({
-  "../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/scheduler/index.js"(exports, module) {
+  "../../../../../tmp/tmp.JoUVoOWWHu/node_modules/scheduler/index.js"(exports, module) {
     "use strict";
     if (false) {
       module.exports = null;
@@ -1312,9 +1312,9 @@ var require_scheduler = __commonJS({
   }
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/react-dom/cjs/react-dom.development.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/react-dom/cjs/react-dom.development.js
 var require_react_dom_development = __commonJS({
-  "../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/react-dom/cjs/react-dom.development.js"(exports) {
+  "../../../../../tmp/tmp.JoUVoOWWHu/node_modules/react-dom/cjs/react-dom.development.js"(exports) {
     "use strict";
     (function() {
       function noop2() {
@@ -1567,9 +1567,9 @@ var require_react_dom_development = __commonJS({
   }
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/react-dom/index.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/react-dom/index.js
 var require_react_dom = __commonJS({
-  "../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/react-dom/index.js"(exports, module) {
+  "../../../../../tmp/tmp.JoUVoOWWHu/node_modules/react-dom/index.js"(exports, module) {
     "use strict";
     if (false) {
       checkDCE();
@@ -1580,9 +1580,9 @@ var require_react_dom = __commonJS({
   }
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/react-dom/cjs/react-dom-client.development.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/react-dom/cjs/react-dom-client.development.js
 var require_react_dom_client_development = __commonJS({
-  "../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/react-dom/cjs/react-dom-client.development.js"(exports) {
+  "../../../../../tmp/tmp.JoUVoOWWHu/node_modules/react-dom/cjs/react-dom-client.development.js"(exports) {
     "use strict";
     (function() {
       function findHook(fiber, id) {
@@ -23541,9 +23541,9 @@ var require_react_dom_client_development = __commonJS({
   }
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/react-dom/client.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/react-dom/client.js
 var require_client = __commonJS({
-  "../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/react-dom/client.js"(exports, module) {
+  "../../../../../tmp/tmp.JoUVoOWWHu/node_modules/react-dom/client.js"(exports, module) {
     "use strict";
     if (false) {
       checkDCE();
@@ -23554,9 +23554,9 @@ var require_client = __commonJS({
   }
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/react/cjs/react-jsx-runtime.development.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/react/cjs/react-jsx-runtime.development.js
 var require_react_jsx_runtime_development = __commonJS({
-  "../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/react/cjs/react-jsx-runtime.development.js"(exports) {
+  "../../../../../tmp/tmp.JoUVoOWWHu/node_modules/react/cjs/react-jsx-runtime.development.js"(exports) {
     "use strict";
     (function() {
       function getComponentNameFromType(type) {
@@ -23825,9 +23825,9 @@ var require_react_jsx_runtime_development = __commonJS({
   }
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/react/jsx-runtime.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/react/jsx-runtime.js
 var require_jsx_runtime = __commonJS({
-  "../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/react/jsx-runtime.js"(exports, module) {
+  "../../../../../tmp/tmp.JoUVoOWWHu/node_modules/react/jsx-runtime.js"(exports, module) {
     "use strict";
     if (false) {
       module.exports = null;
@@ -23837,17 +23837,17 @@ var require_jsx_runtime = __commonJS({
   }
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/lexical-entry.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/lexical-entry.js
 var import_react6 = __toESM(require_react());
 var import_client = __toESM(require_client());
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/react/dist/LexicalComposer.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/react/dist/LexicalComposer.dev.js
 var LexicalComposer_dev_exports = {};
 __export(LexicalComposer_dev_exports, {
   LexicalComposer: () => LexicalComposer
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/react/dist/LexicalComposerContext.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/react/dist/LexicalComposerContext.dev.js
 var LexicalComposerContext_dev_exports = {};
 __export(LexicalComposerContext_dev_exports, {
   LexicalComposerContext: () => LexicalComposerContext,
@@ -23889,16 +23889,17 @@ function useLexicalComposerContext() {
   return composerContext;
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/react/dist/LexicalComposerContext.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/react/dist/LexicalComposerContext.js
 var mod = true ? LexicalComposerContext_dev_exports : LexicalComposerContext_prod_exports;
 var LexicalComposerContext2 = mod.LexicalComposerContext;
 var createLexicalComposerContext2 = mod.createLexicalComposerContext;
 var useLexicalComposerContext2 = mod.useLexicalComposerContext;
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/lexical/dist/Lexical.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/lexical/dist/Lexical.dev.js
 var Lexical_dev_exports = {};
 __export(Lexical_dev_exports, {
   $addUpdateTag: () => $addUpdateTag,
+  $appendAll: () => $appendAll,
   $applyNodeReplacement: () => $applyNodeReplacement,
   $assumeActiveEditor: () => $assumeActiveEditor,
   $caretFromPoint: () => $caretFromPoint,
@@ -23917,6 +23918,7 @@ __export(Lexical_dev_exports, {
   $createRangeSelectionFromDom: () => $createRangeSelectionFromDom,
   $createTabNode: () => $createTabNode,
   $createTextNode: () => $createTextNode,
+  $deepCopy: () => $deepCopy,
   $exportNodeJSON: () => $exportNodeJSON,
   $extendCaretToRange: () => $extendCaretToRange,
   $findMatchingParent: () => $findMatchingParent,
@@ -23970,6 +23972,7 @@ __export(Lexical_dev_exports, {
   $hasUpdateTag: () => $hasUpdateTag,
   $insertNodeToNearestRootAtCaret: () => $insertNodeToNearestRootAtCaret,
   $insertNodes: () => $insertNodes,
+  $isBlockContainer: () => $isBlockContainer,
   $isBlockElementNode: () => $isBlockElementNode,
   $isBlockFullySelected: () => $isBlockFullySelected,
   $isChildCaret: () => $isChildCaret,
@@ -24062,6 +24065,7 @@ __export(Lexical_dev_exports, {
   CUT_COMMAND: () => CUT_COMMAND,
   CUT_TAG: () => CUT_TAG,
   DEFAULT_EDITOR_DOM_CONFIG: () => DEFAULT_EDITOR_DOM_CONFIG,
+  DEFER_COMPOSITION_MERGE_TAG: () => DEFER_COMPOSITION_MERGE_TAG,
   DELETE_CHARACTER_COMMAND: () => DELETE_CHARACTER_COMMAND,
   DELETE_LINE_COMMAND: () => DELETE_LINE_COMMAND,
   DELETE_WORD_COMMAND: () => DELETE_WORD_COMMAND,
@@ -24085,6 +24089,11 @@ __export(Lexical_dev_exports, {
   INTERNAL_$expandSelectionToWholeDocument: () => INTERNAL_$expandSelectionToWholeDocument,
   INTERNAL_$isBlock: () => INTERNAL_$isBlock,
   INTERNAL_$normalizeNodeStructure: () => INTERNAL_$normalizeNodeStructure,
+  INTERNAL_$recordTextMove: () => INTERNAL_$recordTextMove,
+  INTERNAL_$recordTextRetype: () => INTERNAL_$recordTextRetype,
+  INTERNAL_$withExportMemo: () => INTERNAL_$withExportMemo,
+  INTERNAL_getActiveEditorState: () => INTERNAL_getActiveEditorState,
+  INTERNAL_isInlineContent: () => INTERNAL_isInlineContent,
   INTERNAL_isNodeStructureEnforced: () => INTERNAL_isNodeStructureEnforced,
   INTERNAL_registerNodeStructure: () => INTERNAL_registerNodeStructure,
   IS_ALL_FORMATTING: () => IS_ALL_FORMATTING,
@@ -24116,6 +24125,7 @@ __export(Lexical_dev_exports, {
   KEY_MODIFIER_COMMAND: () => KEY_MODIFIER_COMMAND,
   KEY_SPACE_COMMAND: () => KEY_SPACE_COMMAND,
   KEY_TAB_COMMAND: () => KEY_TAB_COMMAND,
+  LexicalWarning: () => LexicalWarning,
   LineBreakNode: () => LineBreakNode,
   MOVE_TO_END: () => MOVE_TO_END,
   MOVE_TO_START: () => MOVE_TO_START,
@@ -24196,6 +24206,7 @@ __export(Lexical_dev_exports, {
   isDOMShadowRoot: () => isDOMShadowRoot,
   isDOMTextNode: () => isDOMTextNode,
   isDOMUnmanaged: () => isDOMUnmanaged,
+  isDispatchingCommitListeners: () => isDispatchingCommitListeners,
   isDocumentFragment: () => isDocumentFragment,
   isExactShortcutMatch: () => isExactShortcutMatch,
   isHTMLAnchorElement: () => isHTMLAnchorElement,
@@ -24333,14 +24344,8 @@ var ZERO_WIDTH_SPACE = "\u200B";
 var COMPOSITION_SUFFIX = IS_SAFARI || IS_IOS || IS_APPLE_WEBKIT ? NON_BREAKING_SPACE : ZERO_WIDTH_SPACE;
 var DOUBLE_LINE_BREAK = "\n\n";
 var COMPOSITION_START_CHAR = IS_FIREFOX ? NON_BREAKING_SPACE : COMPOSITION_SUFFIX;
-var RTL = "\u0591-\u07FF\uFB1D-\uFDFD\uFE70-\uFEFC";
-var LTR = "A-Za-z\xC0-\xD6\xD8-\xF6\xF8-\u02B8\u0300-\u0590\u0800-\u1FFF\u200E\u2C00-\uFB1C\uFE00-\uFE6F\uFEFD-\uFFFF";
-// @__NO_SIDE_EFFECTS__
-function createDirectionRegExp(exclude, include) {
-  return new RegExp("^[^" + exclude + "]*[" + include + "]");
-}
-var RTL_REGEX = /* @__PURE__ */ createDirectionRegExp(LTR, RTL);
-var LTR_REGEX = /* @__PURE__ */ createDirectionRegExp(RTL, LTR);
+var STRONG_DIRECTION_REGEX = /[\p{L}\u061C\u200E\u200F]/u;
+var RTL_REGEX = /[\u0590-\u08FF\uFB1D-\uFDFF\uFE70-\uFEFF\u200F\u{10800}-\u{10FFF}\u{1E800}-\u{1EFFF}]/u;
 var TEXT_TYPE_TO_FORMAT = {
   bold: IS_BOLD,
   capitalize: IS_CAPITALIZE,
@@ -24602,7 +24607,7 @@ function createDevError(message) {
 function readLexicalVersion() {
   let envLexicalVersion;
   try {
-    envLexicalVersion = "0.53.0+dev.esm";
+    envLexicalVersion = "0.54.0+dev.esm";
   } catch {
   }
   return envLexicalVersion ?? '"<unknown>+source"';
@@ -25318,6 +25323,17 @@ function $getNearestManagedNodePairFromDOMNode(startingDOM, editor, editorState)
     }
   }
 }
+function isManagedTextDOM(dom, editor) {
+  const nodeMap = editor._editorState._nodeMap;
+  for (let el = dom; el && !isDOMUnmanaged(el); el = getParentElement(el)) {
+    const key = getNodeKeyFromDOMNode(el, editor);
+    const node = key === void 0 ? void 0 : nodeMap.get(key);
+    if (node !== void 0) {
+      return $isTextNode(node) && isHTMLElement(el);
+    }
+  }
+  return false;
+}
 function flushMutations(editor, mutations, observer, rerenderText) {
   isProcessingMutations = true;
   const shouldFlushTextMutations = (
@@ -25327,6 +25343,8 @@ function flushMutations(editor, mutations, observer, rerenderText) {
     // however long after the text entry.
     editor._inputState.unprocessedBeforeInputData === null && performance.now() - lastTextEntryTimeStamp > TEXT_MUTATION_VARIANCE
   );
+  const pending = editor._pendingEditorState;
+  const skipTransforms = !editor._updating && pending !== null && isPendingStateSkippingTransforms(pending) && !(shouldFlushTextMutations && !rerenderText && mutations.some((mutation) => mutation.type === "characterData" && isDOMTextNode(mutation.target) && isManagedTextDOM(mutation.target, editor)));
   try {
     updateEditorSync(editor, () => {
       const selection = $getSelection() || getLastSelection(editor);
@@ -25372,7 +25390,7 @@ function flushMutations(editor, mutations, observer, rerenderText) {
             // while nothing observes, so one added here was moved or copied
             // by something else and is evicted too.
             (key ? editor.getElementByKey(key) !== addedDOM : (
-              // @experimental named-slots. Slot containers are keyless
+              // Slot containers are keyless
               // reconciler scaffolding: a flush that observes one being
               // parked in its host or relocated by an explicit mount must
               // not evict it as foreign DOM. Gated on the editor slot
@@ -25425,7 +25443,9 @@ function flushMutations(editor, mutations, observer, rerenderText) {
           selection.insertRawText(possibleTextForFirefoxPaste);
         }
       }
-    });
+    }, skipTransforms ? {
+      skipTransforms
+    } : void 0);
   } finally {
     isProcessingMutations = false;
   }
@@ -26862,6 +26882,50 @@ function hasUnequalRecordEntry(keys, sourceState, otherState) {
   }
   return false;
 }
+function $carryNodeState(from, to) {
+  const fromState = from.getLatest().__state;
+  if (fromState === void 0 || fromState.size === 0) {
+    return;
+  }
+  const toState = to.getLatest().__state;
+  const done = /* @__PURE__ */ new Set();
+  if (toState !== void 0) {
+    for (const [stateConfig] of toState.knownState) {
+      done.add(stateConfig.key);
+    }
+    if (toState.unknownState !== void 0) {
+      for (const key of Object.keys(toState.unknownState)) {
+        done.add(key);
+      }
+    }
+  }
+  const state = $getWritableNodeState(to);
+  for (const [stateConfig, value] of fromState.knownState) {
+    if (done.has(stateConfig.key)) {
+      continue;
+    }
+    done.add(stateConfig.key);
+    if (stateConfig.isEqual(value, stateConfig.defaultValue)) {
+      continue;
+    }
+    const own = state.sharedNodeState.sharedConfigMap.get(stateConfig.key);
+    if (own === void 0 || own === stateConfig) {
+      state.updateFromKnown(stateConfig, value);
+    } else {
+      state.updateFromUnknown(stateConfig.key, stateConfig.unparse(value));
+    }
+  }
+  const {
+    unknownState
+  } = fromState;
+  if (unknownState !== void 0) {
+    for (const [key, value] of Object.entries(unknownState)) {
+      if (!done.has(key)) {
+        state.updateFromUnknown(key, value);
+      }
+    }
+  }
+}
 function $cloneNodeState(from, to) {
   const state = from.__state;
   return state && state.node === from ? state.getWritable(to) : state;
@@ -26969,9 +27033,10 @@ var activePrevEditorState;
 var activeNextNodeMap;
 var activePrevKeyToDOMMap;
 var activeDirtyChildrenByParent;
+var activeMovedSlotContainers;
 var mutatedNodes;
 var activeEditorDOMRenderConfig;
-function $destroyNode(key, parentDOM) {
+function $destroyNode(key, parentDOM, keepSlotContainers = false) {
   const node = activePrevNodeMap.get(key);
   const isMoved = activeNextNodeMap.has(key);
   if (parentDOM !== null) {
@@ -26986,12 +27051,12 @@ function $destroyNode(key, parentDOM) {
   activeEditor$1._keyToDOMMap.delete(key);
   if ($isElementNode(node)) {
     const children = $createChildrenArray(node, activePrevNodeMap);
-    $destroyChildren(children, 0, children.length - 1, null);
+    $destroyChildren(children, 0, children.length - 1, null, keepSlotContainers);
   }
   if (node !== void 0) {
     for (const slotKey of $readSlots(node).values()) {
-      const container = $slotContainerForKey(slotKey);
-      $destroyNode(slotKey, null);
+      const container = keepSlotContainers ? null : $slotContainerForKey(slotKey);
+      $destroyNode(slotKey, null, keepSlotContainers);
       if (container !== null) {
         container.remove();
       }
@@ -26999,11 +27064,11 @@ function $destroyNode(key, parentDOM) {
     setMutatedNode(mutatedNodes, activeEditorNodes, activeMutationListeners, node, "destroyed");
   }
 }
-function $destroyChildren(children, _startIndex, endIndex, dom) {
+function $destroyChildren(children, _startIndex, endIndex, dom, keepSlotContainers = false) {
   for (let startIndex = _startIndex; startIndex <= endIndex; ++startIndex) {
     const child = children[startIndex];
     if (child !== void 0) {
-      $destroyNode(child, dom);
+      $destroyNode(child, dom, keepSlotContainers);
     }
   }
 }
@@ -27116,6 +27181,10 @@ function $applySlotTarget(node, name, hostDom, container) {
   }
 }
 function $slotContainerForKey(slotKey) {
+  const movedFrom = activeMovedSlotContainers.get(slotKey);
+  if (movedFrom !== void 0) {
+    return movedFrom;
+  }
   const slotDom = activePrevKeyToDOMMap.get(slotKey);
   return slotDom !== void 0 ? slotDom.parentElement : null;
 }
@@ -27184,15 +27253,21 @@ function $createNode(key, slot) {
     }
   }
   if (slot !== null) {
-    const prevNode = activePrevNodeMap.get(key);
-    if (prevNode !== void 0) {
+    const prevNode2 = activePrevNodeMap.get(key);
+    if (prevNode2 !== void 0) {
       const existingDOM = activePrevKeyToDOMMap.get(key);
       if (existingDOM !== void 0) {
-        const prevSlotHost = $isSlotChild(prevNode) ? prevNode.__slotHost : null;
+        const prevSlotHost = $isSlotChild(prevNode2) ? prevNode2.__slotHost : null;
         const nextSlotHost = $isSlotChild(node) ? node.__slotHost : null;
-        const modelMoved = prevNode.__parent !== node.__parent || prevSlotHost !== nextSlotHost;
+        const modelMoved = prevNode2.__parent !== node.__parent || prevSlotHost !== nextSlotHost;
         const slotChildDomDetached = nextSlotHost !== null && existingDOM.parentElement !== slot.element;
         if (modelMoved || slotChildDomDetached) {
+          if (prevSlotHost !== null && !activeMovedSlotContainers.has(key)) {
+            const prevContainer = existingDOM.parentElement;
+            if (prevContainer !== null) {
+              activeMovedSlotContainers.set(key, prevContainer);
+            }
+          }
           slot.insertChild(existingDOM);
           return $reconcileNode(key, slot.element);
         }
@@ -27209,6 +27284,8 @@ function $createNode(key, slot) {
       captureSelection: true
     });
   }
+  const beforeDOM = slot !== null ? slot.before : null;
+  const beforePrevDOM = beforeDOM !== null ? beforeDOM.previousSibling : null;
   if ($isElementNode(node)) {
     const outerBefore = subTreeTextContent;
     const indent = node.__indent;
@@ -27267,8 +27344,22 @@ function $createNode(key, slot) {
     }
     subTreeTextContent += text;
   }
+  const prevNode = activePrevNodeMap.get(key);
+  if (prevNode !== void 0) {
+    if ($isElementNode(prevNode)) {
+      const prevChildren = $createChildrenArray(prevNode, activePrevNodeMap);
+      $destroyChildren(prevChildren, 0, prevChildren.length - 1, null, true);
+    }
+    for (const prevSlotKey of $readSlots(prevNode).values()) {
+      $destroyNode(prevSlotKey, null, true);
+    }
+  }
   if (slot !== null) {
-    slot.insertChild(dom);
+    if (beforeDOM !== null && beforeDOM.parentNode !== slot.element && (beforePrevDOM === null || beforePrevDOM.parentNode === slot.element)) {
+      slot.withBefore(beforePrevDOM !== null ? beforePrevDOM.nextSibling : slot.getFirstChild()).insertChild(dom);
+    } else {
+      slot.insertChild(dom);
+    }
   }
   activeEditorDOMRenderConfig.$decorateDOM(node, null, dom, activeEditor$1);
   $setCachedTextSize(node);
@@ -27348,14 +27439,16 @@ function reconcileTextStyle(element) {
     element.setTextStyle(subTreeTextStyle);
   }
 }
-function $reconcileChildrenWithDirection(prevElement, nextElement, dom) {
+function $reconcileChildrenWithDirection(prevElement, nextElement, dom, derivesTextFields) {
   subTreeTextFormat = null;
   subTreeTextStyle = null;
   subTreeFirstTextKey = null;
   $reconcileChildren(prevElement, nextElement, $getDOMSlot(nextElement, dom, activeEditor$1));
   if (!$isRootOrShadowRoot(nextElement)) {
-    reconcileTextFormat(nextElement);
-    reconcileTextStyle(nextElement);
+    if (derivesTextFields) {
+      reconcileTextFormat(nextElement);
+      reconcileTextStyle(nextElement);
+    }
   }
 }
 function $buildDirtyChildrenByParent() {
@@ -27862,7 +27955,7 @@ function $reconcileNode(key, parentDOM) {
     const slotTextContent = isDirty && ($readSlots(nextNode).size > 0 || $readSlots(prevNode).size > 0) ? $reconcileSlotChildren(prevNode, nextNode, dom) : "";
     if (isDirty) {
       const outerBefore = subTreeTextContent;
-      $reconcileChildrenWithDirection(prevNode, nextNode, dom);
+      $reconcileChildrenWithDirection(prevNode, nextNode, dom, prevNode !== nextNode || activeDirtyElements.has(key));
       if (!nextNode.isInline()) {
         if (!$isRootNode(nextNode)) {
           $reconcileElementTerminatingLineBreak(prevNode, nextNode, dom);
@@ -27998,7 +28091,10 @@ function $reconcileNodeChildren(nextElement, prevChildren, nextChildren, prevChi
         continue;
       }
       if (!prevChildrenSet.has(nextKey)) {
-        $createNode(nextKey, slot.withBefore(siblingDOM ?? slot.before));
+        const createdDOM = $createNode(nextKey, slot.withBefore(siblingDOM ?? slot.before));
+        if (siblingDOM !== null && siblingDOM.parentNode !== slot.element) {
+          siblingDOM = getNextSibling(createdDOM);
+        }
         nextIndex++;
       } else {
         const childDOM = getElementByKeyOrThrow(activeEditor$1, nextKey);
@@ -28062,6 +28158,7 @@ function $reconcileRoot(prevEditorState, nextEditorState, editor, dirtyType, dir
   activeEditorStateReadOnly = nextEditorState._readOnly;
   activePrevKeyToDOMMap = cloneMap(editor._keyToDOMMap);
   activeDirtyChildrenByParent = $buildDirtyChildrenByParent();
+  activeMovedSlotContainers = /* @__PURE__ */ new Map();
   const currentMutatedNodes = /* @__PURE__ */ new Map();
   mutatedNodes = currentMutatedNodes;
   $reconcileNode("root", null);
@@ -28075,6 +28172,7 @@ function $reconcileRoot(prevEditorState, nextEditorState, editor, dirtyType, dir
   activeEditorConfig = void 0;
   activePrevKeyToDOMMap = void 0;
   activeDirtyChildrenByParent = void 0;
+  activeMovedSlotContainers = void 0;
   mutatedNodes = void 0;
   activeEditorDOMRenderConfig = DEFAULT_EDITOR_DOM_CONFIG;
   return currentMutatedNodes;
@@ -28364,8 +28462,8 @@ var LexicalNode = class {
     if (targetSelection == null) {
       return false;
     }
-    const isSelected = targetSelection.getNodes().some((n2) => n2.__key === this.__key);
-    if ($isTextNode(this)) {
+    const isSelected = $isKeyInSelectionNodes(targetSelection, this.__key);
+    if (!isSelected || $isTextNode(this)) {
       return isSelected;
     }
     const isElementRangeSelection = $isRangeSelection(targetSelection) && targetSelection.anchor.type === "element" && targetSelection.focus.type === "element";
@@ -28639,6 +28737,7 @@ var LexicalNode = class {
       return this;
     }
     errorOnReadOnly();
+    internalStopExportMemo();
     const editorState = getActiveEditorState();
     const editor = getActiveEditor();
     const key = this.__key;
@@ -28723,8 +28822,6 @@ var LexicalNode = class {
    * {@link ElementNode} overrides this to return an {@link ElementDOMSlot}
    * with children-management semantics (used by the reconciler to place
    * managed children).
-   *
-   * @experimental
    */
   getDOMSlot(element) {
     return new DOMSlot(element);
@@ -29047,6 +29144,20 @@ function insertRangeAfter(node, firstToInsert, lastToInsert) {
 function $isLexicalNode(node) {
   return node instanceof LexicalNode;
 }
+var HISTORIC_TAG = "historic";
+var HISTORY_PUSH_TAG = "history-push";
+var HISTORY_MERGE_TAG = "history-merge";
+var PASTE_TAG = "paste";
+var CUT_TAG = "cut";
+var COLLABORATION_TAG = "collaboration";
+var SKIP_COLLAB_TAG = "skip-collab";
+var DEFER_COMPOSITION_MERGE_TAG = "defer-composition-merge";
+var SKIP_SCROLL_INTO_VIEW_TAG = "skip-scroll-into-view";
+var SKIP_DOM_SELECTION_TAG = "skip-dom-selection";
+var SKIP_SELECTION_FOCUS_TAG = "skip-selection-focus";
+var FOCUS_TAG = "focus";
+var COMPOSITION_START_TAG = "composition-start";
+var COMPOSITION_END_TAG = "composition-end";
 function $canSimpleTextNodesBeMerged(node1, node2) {
   const node1Mode = node1.__mode;
   const node1Format = node1.__format;
@@ -29074,6 +29185,16 @@ function $normalizeTextNode(textNode) {
     node.remove();
     return;
   }
+  const editor = getActiveEditor();
+  const compositionKey = editor._compositionKey;
+  const holdComposition = compositionKey !== null && (editor._compositionMergeHeld === compositionKey || editor._updateTags.has(DEFER_COMPOSITION_MERGE_TAG));
+  const $holdsMerge = (node1, node2) => {
+    if (holdComposition && (node1.__key === compositionKey || node2.__key === compositionKey) && $canSimpleTextNodesBeMerged(node1, node2)) {
+      editor._compositionMergeHeld = compositionKey;
+      return true;
+    }
+    return false;
+  };
   let previousNode;
   while ((previousNode = node.getPreviousSibling()) !== null && $isTextNode(previousNode) && previousNode.isSimpleText() && !previousNode.isUnmergeable()) {
     if ($isEmptyCompositionTarget(previousNode)) {
@@ -29081,6 +29202,8 @@ function $normalizeTextNode(textNode) {
     }
     if (previousNode.__text === "") {
       previousNode.remove();
+    } else if ($holdsMerge(previousNode, node)) {
+      break;
     } else if ($canSimpleTextNodesBeMerged(previousNode, node)) {
       node = $mergeTextNodes(previousNode, node);
       break;
@@ -29095,6 +29218,8 @@ function $normalizeTextNode(textNode) {
     }
     if (nextNode.__text === "") {
       nextNode.remove();
+    } else if ($holdsMerge(node, nextNode)) {
+      break;
     } else if ($canSimpleTextNodesBeMerged(node, nextNode)) {
       node = $mergeTextNodes(node, nextNode);
       break;
@@ -29128,6 +29253,1177 @@ function $normalizePoint(point) {
       break;
     }
     point.set(nextNode.__key, nextOffsetAtEnd ? nextNode.getChildrenSize() : 0, "element", true);
+  }
+}
+var structureCache = /* @__PURE__ */ new WeakMap();
+function probeOwnIsInline(klass, until) {
+  for (let k = klass; k !== null && k !== until; k = Object.getPrototypeOf(k)) {
+    const proto = k.prototype;
+    if (proto !== void 0 && Object.prototype.hasOwnProperty.call(proto, "isInline") && typeof proto.isInline === "function" && !isSynthesizedIsInline(proto.isInline)) {
+      try {
+        const value = klass.prototype.isInline.call(Object.create(klass.prototype));
+        return typeof value === "boolean" ? value : null;
+      } catch (_e) {
+        return null;
+      }
+    }
+  }
+  return void 0;
+}
+function invalidMergeBy(klass, config, derived) {
+  const fields = getComposedSchemaFields(klass);
+  for (const entry of config.by) {
+    if (typeof entry === "string") {
+      if (!(entry in fields)) {
+        return {
+          entry,
+          reason: "unknown"
+        };
+      }
+      if (derived.has(entry)) {
+        return {
+          entry,
+          reason: "derived"
+        };
+      }
+    } else if (entry.derived) {
+      return {
+        entry: String(entry.key),
+        reason: "derived-state"
+      };
+    }
+  }
+  return null;
+}
+function declaredChildren(klass) {
+  for (const {
+    ownNodeConfig
+  } of iterStaticNodeConfigChain(klass)) {
+    if (ownNodeConfig && ownNodeConfig.children !== void 0) {
+      return ownNodeConfig.children;
+    }
+  }
+  return void 0;
+}
+function mergingChildNotInline(klass, children) {
+  if (!Array.isArray(children) || children.includes("inline")) {
+    return null;
+  }
+  for (const entry of children) {
+    if (entry === "inline") {
+      continue;
+    }
+    const item = declaredChildren(entry);
+    const ok = item === "inline" || Array.isArray(item) && item.includes("inline") && item.every((e2) => e2 === "inline" || e2 === klass || klass.prototype instanceof e2);
+    if (!ok) {
+      return entry;
+    }
+  }
+  return null;
+}
+function derivedNamesOf(klass) {
+  const derived = /* @__PURE__ */ new Set();
+  const fields = getComposedSchemaFields(klass);
+  for (const name of Object.keys(fields)) {
+    if (fields[name].derived === true) {
+      derived.add(name);
+    }
+  }
+  for (const {
+    ownNodeConfig
+  } of iterStaticNodeConfigChain(klass)) {
+    const states = ownNodeConfig && ownNodeConfig.stateConfigs;
+    if (states) {
+      for (const entry of states) {
+        const config = entry instanceof StateConfig ? entry : entry.stateConfig;
+        if (config.derived) {
+          derived.add(config.key);
+        }
+      }
+    }
+  }
+  return derived;
+}
+function cachedNodeStructure(klass) {
+  let result = structureCache.get(klass);
+  if (result === void 0) {
+    const out = {};
+    const by = {};
+    let mergeSeen = false;
+    for (const {
+      klass: k,
+      ownNodeConfig
+    } of iterStaticNodeConfigChain(klass)) {
+      if (!ownNodeConfig) {
+        continue;
+      }
+      if (by.inline === void 0 && ownNodeConfig.inline !== void 0) {
+        out.inline = ownNodeConfig.inline;
+        by.inline = k;
+      }
+      if (by.children === void 0 && ownNodeConfig.children !== void 0) {
+        out.children = ownNodeConfig.children;
+        by.children = k;
+      }
+      if (!mergeSeen && ownNodeConfig.mergeAdjacent !== void 0) {
+        mergeSeen = true;
+        if (ownNodeConfig.mergeAdjacent !== false) {
+          out.mergeAdjacent = ownNodeConfig.mergeAdjacent;
+          by.mergeAdjacent = k;
+        }
+      }
+    }
+    const derivedNames = derivedNamesOf(klass);
+    if (by.inline !== void 0 && by.inline !== klass && probeOwnIsInline(klass, by.inline) !== void 0 && probeOwnIsInline(klass, by.inline) !== out.inline) {
+      delete out.inline;
+      delete by.inline;
+    }
+    if (by.mergeAdjacent !== void 0 && by.mergeAdjacent !== klass && (invalidMergeBy(klass, out.mergeAdjacent, derivedNames) !== null || mergingChildNotInline(klass, out.children) !== null)) {
+      delete out.mergeAdjacent;
+      delete by.mergeAdjacent;
+    }
+    result = Object.freeze({
+      ...out,
+      declaredBy: Object.freeze(by),
+      derived: derivedNames,
+      derivedNames
+    });
+    structureCache.set(klass, result);
+  }
+  return result;
+}
+function getDeclaredNodeStructure(klass) {
+  const {
+    derivedNames,
+    ...rest
+  } = cachedNodeStructure(klass);
+  return Object.freeze({
+    ...rest,
+    derived: new Set(derivedNames)
+  });
+}
+function isOverflowClass(klass) {
+  let result = overflowCache.get(klass);
+  if (result === void 0) {
+    result = false;
+    for (const {
+      ownNodeConfig,
+      ownNodeType
+    } of iterStaticNodeConfigChain(klass)) {
+      if (ownNodeConfig !== void 0 && ownNodeType === "overflow" && ownNodeConfig.extends === ElementNode) {
+        result = true;
+        break;
+      }
+    }
+    overflowCache.set(klass, result);
+  }
+  return result;
+}
+var overflowCache = /* @__PURE__ */ new WeakMap();
+function isOverflowNode(node) {
+  return isOverflowClass(node.constructor);
+}
+function isInlineChild(node) {
+  if ($isTextNode(node) || $isLineBreakNode(node) || isOverflowNode(node)) {
+    return true;
+  }
+  try {
+    return node.isInline();
+  } catch (_e) {
+    return true;
+  }
+}
+function INTERNAL_isInlineContent(node) {
+  return isInlineChild(node);
+}
+function isInlineLeaf(node) {
+  return $isTextNode(node) || $isLineBreakNode(node) || $isDecoratorNode(node) && isInlineChild(node);
+}
+function allows(children, child) {
+  if (isOverflowNode(child)) {
+    return true;
+  }
+  if (children === "inline") {
+    return isInlineChild(child);
+  }
+  if (children === "block") {
+    return !isInlineChild(child);
+  }
+  if (isInlineChild(child)) {
+    return children.includes("inline");
+  }
+  for (const entry of children) {
+    if (entry !== "inline" && child instanceof entry) {
+      return true;
+    }
+  }
+  return false;
+}
+function effectiveChildren(node) {
+  return $isRootOrShadowRoot(node) ? "block" : cachedNodeStructure(node.constructor).children;
+}
+function isJoinableParagraph(holderChildren, node) {
+  return $isParagraphNode(node) && !node.isShadowRoot() && node.getChildren().every((c2) => allows(holderChildren, c2));
+}
+function descend(node, last) {
+  const keys = [];
+  for (let n2 = node; n2 !== null; n2 = $isElementNode(n2) ? last ? n2.getLastChild() : n2.getFirstChild() : null) {
+    keys.push(n2.getKey());
+  }
+  return keys;
+}
+function $saveAnchor(point) {
+  if (point.type === "text") {
+    return {
+      offset: point.offset,
+      text: point.key
+    };
+  }
+  const node = point.getNode();
+  if (!$isElementNode(node)) {
+    return null;
+  }
+  const offset = Math.min(point.offset, node.getChildrenSize());
+  const prevNode = offset > 0 ? node.getChildAtIndex(offset - 1) : null;
+  const nextNode = node.getChildAtIndex(offset);
+  if (prevNode !== null && isInlineLeaf(prevNode)) {
+    return {
+      after: true,
+      keys: [prevNode.getKey()]
+    };
+  }
+  if (nextNode !== null && isInlineLeaf(nextNode)) {
+    return {
+      after: false,
+      keys: [nextNode.getKey()]
+    };
+  }
+  let prev = prevNode;
+  let next = nextNode;
+  const rule = effectiveChildren(node);
+  if (rule === "inline" || Array.isArray(rule) && rule.includes("inline")) {
+    while (prev !== null && isPassedOver(prev)) {
+      prev = prev.getPreviousSibling();
+    }
+    while (next !== null && isPassedOver(next)) {
+      next = next.getNextSibling();
+    }
+    if (prev === null && next === null) {
+      prev = prevNode;
+      next = nextNode;
+    }
+  }
+  if (prev !== null && isInlineLeaf(prev)) {
+    return {
+      after: true,
+      keys: [prev.getKey()]
+    };
+  }
+  if (next !== null && isInlineLeaf(next)) {
+    return {
+      after: false,
+      keys: [next.getKey()]
+    };
+  }
+  if (next !== null) {
+    return {
+      after: false,
+      keys: descend(next, false)
+    };
+  }
+  if (prev !== null) {
+    return {
+      after: true,
+      keys: descend(prev, true)
+    };
+  }
+  return {
+    inside: node.getKey()
+  };
+}
+function isPassedOver(node) {
+  if (!$isElementNode(node) || $isParagraphNode(node) || isInlineChild(node)) {
+    return false;
+  }
+  const holdsLeaf = (n2) => n2.getChildren().some((c2) => !$isElementNode(c2) || holdsLeaf(c2));
+  return !holdsLeaf(node);
+}
+var Normalization = class {
+  /**
+   * The dirty nodes and all their ancestors, and what the repairs put in a
+   * parent: the only nodes visited (unless `full`).
+   */
+  path = /* @__PURE__ */ (() => /* @__PURE__ */ new Set())();
+  /** The keys in `path` by the parent they were added under. */
+  pathByParent = /* @__PURE__ */ (() => /* @__PURE__ */ new Map())();
+  /** Nodes the repairs put in a parent (lifted blocks, copies, wrappers). */
+  touched = /* @__PURE__ */ (() => /* @__PURE__ */ new Set())();
+  /** Where a removed childless element's caret goes. */
+  substitutes = /* @__PURE__ */ (() => /* @__PURE__ */ new Map())();
+  /** Elements whose children the repairs changed. */
+  written = /* @__PURE__ */ (() => /* @__PURE__ */ new Set())();
+  changed = false;
+  /** Whether every descendant is visited, not only those in `path`. */
+  full = false;
+  /**
+   * Whether this is `INTERNAL_$normalizeNodeStructure`'s normalization of
+   * what code changed without transforms, rather than the transform's of an
+   * update (see liftsFromStructure).
+   */
+  explicit = false;
+  /**
+   * The roots and shadow roots whose inline children are all wrapped, as
+   * core's own shadow root transform wraps them every time it runs (on the
+   * root in every update, on a shadow root when it is written).
+   */
+  wrapsAll = /* @__PURE__ */ (() => /* @__PURE__ */ new Set())();
+  /** Add `node`, under its current parent, to the nodes visited. */
+  addPath(node) {
+    const key = node.getKey();
+    this.path.add(key);
+    const parent = node.getLatest().__parent;
+    if (parent !== null) {
+      let keys = this.pathByParent.get(parent);
+      if (keys === void 0) {
+        keys = /* @__PURE__ */ new Set();
+        this.pathByParent.set(parent, keys);
+      }
+      keys.add(key);
+    }
+  }
+  /**
+   * The children of `parent` to visit: all of them when `full`, otherwise
+   * those in `path` (a child no transform wrote and no repair moved holds
+   * what the previous pass left, which is normalized).
+   */
+  $children(parent) {
+    if (this.full) {
+      return parent.getChildren();
+    }
+    const parentKey = parent.getKey();
+    const keys = this.pathByParent.get(parentKey);
+    if (keys === void 0) {
+      return [];
+    }
+    const cached = this.childrenCache.get(parentKey);
+    if (cached !== void 0 && cached.size === keys.size) {
+      return cached.nodes;
+    }
+    const nodes = [];
+    for (const key of keys) {
+      const node = $getNodeByKey(key);
+      if (node !== null && node.getLatest().__parent === parentKey) {
+        nodes.push(node);
+      }
+    }
+    this.childrenCache.set(parentKey, {
+      nodes,
+      size: keys.size
+    });
+    return nodes;
+  }
+  childrenCache = /* @__PURE__ */ (() => /* @__PURE__ */ new Map())();
+  /**
+   * Add `node`, and its ancestors up to one already visited under its current
+   * parent, to the nodes visited.
+   */
+  addPathChain(node) {
+    for (let n2 = node; n2 !== null; n2 = n2.getParent()) {
+      const parent = n2.getLatest().__parent;
+      const keys = parent === null ? void 0 : this.pathByParent.get(parent);
+      if (keys !== void 0 && keys.has(n2.getKey())) {
+        return;
+      }
+      this.addPath(n2);
+    }
+  }
+  /**
+   * After a class's own seam hook (which moves children from nodes it then
+   * removes): the entries of every removed parent go to where its children
+   * are now, so that they are still visited.
+   */
+  repath() {
+    for (const [parentKey, keys] of Array.from(this.pathByParent)) {
+      const parent = $getNodeByKey(parentKey);
+      if (parent !== null && parent.isAttached()) {
+        continue;
+      }
+      this.pathByParent.delete(parentKey);
+      for (const key of keys) {
+        const node = $getNodeByKey(key);
+        if (node !== null && node.isAttached()) {
+          this.addPathChain(node);
+        }
+      }
+    }
+  }
+  /** `from`'s children were moved to `to` (a merge): so are their entries. */
+  movePath(from, to) {
+    const keys = this.pathByParent.get(from);
+    if (keys !== void 0) {
+      this.pathByParent.delete(from);
+      for (const key of keys) {
+        const node = $getNodeByKey(key);
+        if (node !== null) {
+          this.addPath(node);
+        }
+      }
+    }
+    this.addPath(to);
+  }
+  $resolve(anchor, depth = 0) {
+    if ("text" in anchor) {
+      const node = $getNodeByKey(anchor.text);
+      return node !== null && node.isAttached() ? [anchor.text, anchor.offset, "text"] : null;
+    }
+    if ("inside" in anchor) {
+      const node = $getNodeByKey(anchor.inside);
+      if (node !== null && node.isAttached()) {
+        return [anchor.inside, 0, "element"];
+      }
+      const substitute = this.substitutes.get(anchor.inside);
+      return substitute !== void 0 && depth < 16 ? this.$resolve(substitute, depth + 1) : null;
+    }
+    const {
+      keys,
+      after
+    } = anchor;
+    for (let i2 = keys.length - 1; i2 >= 0; i2--) {
+      const node = $getNodeByKey(keys[i2]);
+      if (node === null || !node.isAttached() || node.getParent() === null) {
+        const substitute = this.substitutes.get(keys[i2]);
+        if (substitute !== void 0 && depth < 16) {
+          return this.$resolve(substitute, depth + 1);
+        }
+        continue;
+      }
+      let at = node;
+      for (let level = 0; level < i2; level++) {
+        const parent = at.getParent();
+        if (parent === null || $isRootOrShadowRoot(parent) || (after ? at.getNextSibling() : at.getPreviousSibling()) !== null) {
+          break;
+        }
+        at = parent;
+      }
+      if ($isTextNode(at)) {
+        return [at.getKey(), after ? at.getTextContentSize() : 0, "text"];
+      }
+      return [at.getParentOrThrow().getKey(), at.getIndexWithinParent() + (after ? 1 : 0), "element"];
+    }
+    return null;
+  }
+};
+function $append(parent, nodes) {
+  if (nodes.length > 0) {
+    ElementNode.prototype.splice.call(parent, parent.getChildrenSize(), 0, nodes);
+  }
+}
+function $detach(node) {
+  $removeNode(node, false, true);
+}
+function $canMergeAdjacent(a2, b2) {
+  if (a2.constructor !== b2.constructor || !$isElementNode(a2) || !$isElementNode(b2)) {
+    return false;
+  }
+  const klass = a2.constructor;
+  const declared = cachedNodeStructure(klass);
+  const config = declared.mergeAdjacent;
+  if (config === void 0 || declared.declaredBy.mergeAdjacent !== klass) {
+    return false;
+  }
+  let ja;
+  let jb;
+  for (const entry of config.by) {
+    if (typeof entry === "string") {
+      ja = ja || a2.exportJSON();
+      jb = jb || b2.exportJSON();
+      const va = ja[entry];
+      const vb = jb[entry];
+      if (va !== vb && JSON.stringify(va) !== JSON.stringify(vb)) {
+        return false;
+      }
+    } else if (!entry.isEqual($getState(a2, entry), $getState(b2, entry))) {
+      return false;
+    }
+  }
+  return true;
+}
+function $mergeInto(a2, b2, ctx) {
+  const aLast = a2.getLastChild();
+  const bFirst = b2.getFirstChild();
+  ctx.substitutes.set(b2.getKey(), aLast !== null ? {
+    after: true,
+    keys: descend(aLast, true)
+  } : {
+    inside: a2.getKey()
+  });
+  $append(a2, b2.getChildren());
+  $detach(b2);
+  ctx.movePath(b2.getKey(), a2);
+  ctx.changed = true;
+  ctx.written.add(a2.getKey());
+  if (aLast === null || bFirst === null) {
+    return;
+  }
+  if ($isElementNode(aLast) && $canMergeAdjacent(aLast, bFirst)) {
+    $mergeInto(aLast, bFirst, ctx);
+    return;
+  }
+  const hook = a2.INTERNAL_$afterStructureMerge;
+  if (typeof hook === "function") {
+    hook.call(a2, aLast, bFirst);
+    if (!ctx.full) {
+      ctx.repath();
+    }
+  }
+}
+function $mergeRun(node, ctx) {
+  let first = node;
+  for (let prev = first.getPreviousSibling(); prev !== null && $canMergeAdjacent(prev, first); prev = first.getPreviousSibling()) {
+    first = prev;
+  }
+  for (let next = first.getNextSibling(); next !== null && $canMergeAdjacent(first, next); next = first.getNextSibling()) {
+    $mergeInto(first, next, ctx);
+  }
+  return first;
+}
+function $mergeChildren(parent, ctx, all = false) {
+  if (all || ctx.full) {
+    for (let c2 = parent.getFirstChild(); c2 !== null; ) {
+      c2 = $mergeRun(c2, ctx).getNextSibling();
+    }
+    return;
+  }
+  for (const child of ctx.$children(parent)) {
+    const klass = child.constructor;
+    if (cachedNodeStructure(klass).declaredBy.mergeAdjacent === klass && child.getLatest().__parent === parent.getKey()) {
+      $mergeRun(child, ctx);
+    }
+  }
+}
+function $rebuild(holder, pieces, ctx) {
+  ctx.changed = true;
+  for (const child of holder.getChildren()) {
+    $detach(child);
+  }
+  const placed = [];
+  const holders = [];
+  const preceding = [];
+  let holderPlaced = false;
+  for (const piece of pieces) {
+    if ("lifted" in piece) {
+      placed.push(piece.lifted);
+      continue;
+    }
+    if (!piece.hadChildren) {
+      continue;
+    }
+    let target;
+    if (!holderPlaced) {
+      holderPlaced = true;
+      target = holder;
+    } else {
+      target = $copyNode(holder);
+      const hook = target.INTERNAL_$afterStructureSplit;
+      if (typeof hook === "function") {
+        hook.call(target, holder, preceding);
+      }
+    }
+    $append(target, piece.content);
+    piece.holder = target;
+    for (const node of piece.content) {
+      preceding.push(node);
+    }
+    placed.push(target);
+    holders.push(target);
+  }
+  const parent = holder.getParentOrThrow();
+  ctx.written.add(parent.getKey());
+  const at = placed.indexOf(holder);
+  let anchor = holder;
+  for (let i2 = at - 1; i2 >= 0; i2--) {
+    $insertSibling(anchor, "previous", placed[i2], false);
+    anchor = placed[i2];
+  }
+  anchor = holder;
+  for (let i2 = at + 1; i2 < placed.length; i2++) {
+    $insertSibling(anchor, "next", placed[i2], false);
+    anchor = placed[i2];
+  }
+  for (const node of placed) {
+    ctx.addPath(node);
+    ctx.touched.add(node.getKey());
+  }
+  if (at === -1) {
+    if (placed.length > 0) {
+      ctx.substitutes.set(holder.getKey(), {
+        after: false,
+        keys: descend(placed[0], false)
+      });
+    }
+    $detach(holder);
+  }
+  return holders;
+}
+function liftsFromStructure(holder) {
+  const hook = holder.INTERNAL_$liftsFromStructure;
+  return typeof hook === "function" ? hook : null;
+}
+function inlineRuleKinds(holder, rule, children, explicit) {
+  const inlineHolder = holder.isInline();
+  const lifts = liftsFromStructure(holder);
+  return children.map((c2) => allows(rule, c2) ? lifts !== null && lifts.call(holder, c2, explicit) ? "lift" : "keep" : !inlineHolder && isJoinableParagraph(rule, c2) ? "join" : isInlineChild(c2) ? "keep" : "lift");
+}
+function classRuleKinds(rule, children) {
+  const wrapper = rule[0];
+  const wrapperChildren = wrapper === void 0 ? void 0 : declaredChildren(wrapper);
+  return children.map((c2) => allows(rule, c2) ? "keep" : wrapper !== void 0 && (wrapperChildren === void 0 || allows(wrapperChildren, c2)) ? "wrap" : wrapper !== void 0 && wrapperChildren !== void 0 && isJoinableParagraph(wrapperChildren, c2) ? "flatten" : isInlineChild(c2) ? "keep" : "lift");
+}
+function $wrapLiftedContent(block, holder, ctx) {
+  const copies = [];
+  let run = [];
+  const flush = () => {
+    if (run.length > 0) {
+      const copy = $copyNode(holder);
+      $insertSibling(run[0], "previous", copy, false);
+      $append(copy, run);
+      copies.push(copy);
+      run = [];
+    }
+  };
+  for (const child of block.getChildren()) {
+    if (isInlineChild(child) && !isOverflowNode(child)) {
+      run.push(child);
+      continue;
+    }
+    flush();
+    if ($isElementNode(child)) {
+      $wrapLiftedContent(child, holder, ctx);
+    }
+  }
+  flush();
+  if (copies.length === 0) {
+    return;
+  }
+  ctx.changed = true;
+  ctx.written.add(block.getKey());
+  const rule = effectiveChildren(block);
+  if (rule !== void 0 && copies.some((copy) => !allows(rule, copy))) {
+    $applyRules(block, rule, true, ctx);
+  }
+}
+function $applyInlineRule(holder, rule, ctx) {
+  const inlineHolder = holder.isInline();
+  const children = holder.getChildren();
+  const kinds = inlineRuleKinds(holder, rule, children, ctx.explicit);
+  if (kinds.every((k) => k === "keep")) {
+    return [holder];
+  }
+  const pieces = [];
+  const emptyLines = [];
+  let segment = {
+    content: [],
+    hadChildren: false,
+    holder: null
+  };
+  let last = "none";
+  for (let i2 = 0; i2 < children.length; i2++) {
+    const child = children[i2];
+    const kind = kinds[i2];
+    if (kind === "lift") {
+      if (inlineHolder && $isElementNode(child)) {
+        $wrapLiftedContent(child, holder, ctx);
+      }
+      pieces.push(segment, {
+        lifted: child
+      });
+      segment = {
+        content: [],
+        hadChildren: false,
+        holder: null
+      };
+      last = "none";
+      continue;
+    }
+    segment.hadChildren = true;
+    if (kind === "join") {
+      if (last === "inline" || last === "line") {
+        segment.content.push($createLineBreakNode());
+      }
+      const content = child.getChildren();
+      if (content.length === 0) {
+        emptyLines.push({
+          at: segment.content.length,
+          paragraph: child,
+          segment
+        });
+      }
+      for (const node of content) {
+        segment.content.push(node);
+      }
+      last = "line";
+      continue;
+    }
+    const unit = isInlineChild(child) ? "inline" : "block";
+    if (unit === "inline" && last === "line") {
+      segment.content.push($createLineBreakNode());
+    }
+    segment.content.push(child);
+    last = unit;
+  }
+  pieces.push(segment);
+  const holders = $rebuild(holder, pieces, ctx);
+  for (const {
+    paragraph,
+    segment: s2,
+    at
+  } of emptyLines) {
+    const before = at > 0 ? s2.content[at - 1] : void 0;
+    const after = s2.content[at];
+    ctx.substitutes.set(paragraph.getKey(), before !== void 0 ? {
+      after: true,
+      keys: descend(before, true)
+    } : after !== void 0 ? {
+      after: false,
+      keys: descend(after, false)
+    } : {
+      inside: (s2.holder || holder).getKey()
+    });
+  }
+  return holders;
+}
+function $applyClassRule(holder, rule, ctx) {
+  const wrapper = rule[0];
+  const children = holder.getChildren();
+  const kinds = classRuleKinds(rule, children);
+  if (kinds.every((k) => k === "keep")) {
+    return [holder];
+  }
+  const pieces = [];
+  let segment = {
+    content: [],
+    hadChildren: false,
+    holder: null
+  };
+  for (let i2 = 0; i2 < children.length; i2++) {
+    const child = children[i2];
+    const kind = kinds[i2];
+    if (kind === "lift") {
+      pieces.push(segment, {
+        lifted: child
+      });
+      segment = {
+        content: [],
+        hadChildren: false,
+        holder: null
+      };
+      continue;
+    }
+    segment.hadChildren = true;
+    if (kind === "keep") {
+      segment.content.push(child);
+    } else if (kind === "flatten") {
+      const w2 = $create(wrapper);
+      $append(w2, child.getChildren());
+      ctx.substitutes.set(child.getKey(), {
+        inside: w2.getKey()
+      });
+      segment.content.push(w2);
+    } else {
+      const run = [child];
+      while (isInlineChild(child) && i2 + 1 < children.length && kinds[i2 + 1] === "wrap" && isInlineChild(children[i2 + 1])) {
+        run.push(children[++i2]);
+      }
+      const w2 = $create(wrapper);
+      $append(w2, run);
+      segment.content.push(w2);
+    }
+  }
+  pieces.push(segment);
+  return $rebuild(holder, pieces, ctx);
+}
+function $wrapInlineRun(child, ctx) {
+  const blocked = (n2) => n2 !== null && !allows("block", n2);
+  if (!blocked(child)) {
+    return;
+  }
+  let first = child;
+  for (let p2 = first.getPreviousSibling(); blocked(p2); p2 = first.getPreviousSibling()) {
+    first = p2;
+  }
+  const run = [first];
+  for (let n2 = first.getNextSibling(); blocked(n2); n2 = n2.getNextSibling()) {
+    run.push(n2);
+  }
+  const w2 = first.createParentElementNode();
+  $insertSibling(first, "previous", w2, false);
+  $append(w2, run);
+  ctx.changed = true;
+  ctx.written.add(w2.getKey());
+  ctx.addPath(w2);
+  ctx.touched.add(w2.getKey());
+}
+var ruleInputs = /* @__PURE__ */ new WeakMap();
+function hasInstanceRuleInputs(klass) {
+  let result = instanceRuleInputsCache.get(klass);
+  if (result === void 0) {
+    const proto = klass.prototype;
+    result = proto.isShadowRoot !== ElementNode.prototype.isShadowRoot || proto.isInline !== ElementNode.prototype.isInline && !isSynthesizedIsInline(proto.isInline);
+    instanceRuleInputsCache.set(klass, result);
+  }
+  return result;
+}
+var instanceRuleInputsCache = /* @__PURE__ */ new WeakMap();
+function $checksAllChildren(holder, ctx) {
+  if (liftsFromStructure(holder) !== null) {
+    return true;
+  }
+  if ($isRootNode(holder) || !hasInstanceRuleInputs(holder.constructor)) {
+    return ctx.full;
+  }
+  const latest = holder.getLatest();
+  const inputs = ($isRootOrShadowRoot(holder) ? 1 : 0) + (isInlineChild(holder) ? 2 : 0);
+  let before = ruleInputs.get(latest);
+  if (before === void 0) {
+    const committed = $getEditor().getEditorState()._nodeMap.get(holder.getKey());
+    before = committed === void 0 ? void 0 : ruleInputs.get(committed);
+  }
+  ruleInputs.set(latest, inputs);
+  return ctx.full || before !== inputs;
+}
+function $applyRules(holder, rule, checksAll, ctx) {
+  if (rule === "block" && checksAll && !$holdsInline(holder)) {
+    return null;
+  }
+  const holderKey = holder.getKey();
+  const children = checksAll ? holder.getChildren() : ctx.$children(holder).filter((c2) => c2.getLatest().__parent === holderKey);
+  if (rule === "block") {
+    for (const c2 of children) {
+      if (c2.getLatest().__parent === holderKey) {
+        $wrapInlineRun(c2, ctx);
+      }
+    }
+    return null;
+  }
+  if (rule === "inline" || rule.includes("inline")) {
+    return inlineRuleKinds(holder, rule, children, ctx.explicit).every((k) => k === "keep") ? null : $applyInlineRule(holder, rule, ctx);
+  }
+  return classRuleKinds(rule, children).every((k) => k === "keep") ? null : $applyClassRule(holder, rule, ctx);
+}
+function $normalizeElement(node, ctx) {
+  const rule = effectiveChildren(node);
+  const checksAll = rule !== void 0 && ($checksAllChildren(node, ctx) || rule === "block" && ctx.wrapsAll.has(node.getKey()));
+  if (!ctx.full && !ctx.pathByParent.has(node.getKey())) {
+    if (node.isEmpty() && !$isRootOrShadowRoot(node) && isRemovedWhenEmpty(node)) {
+      $removeEmpty(node, ctx);
+      return true;
+    }
+    if (!checksAll) {
+      return false;
+    }
+  }
+  $mergeChildren(node, ctx);
+  let removedChild = false;
+  for (const c2 of ctx.$children(node)) {
+    if ($isElementNode(c2) && c2.getLatest().__parent === node.getKey() && $normalizeElement(c2, ctx)) {
+      removedChild = true;
+    }
+  }
+  if (node.isEmpty() && !$isRootOrShadowRoot(node) && (isRemovedWhenEmpty(node) || removedChild && !node.canBeEmpty())) {
+    $removeEmpty(node, ctx);
+    return true;
+  }
+  const holders = rule === void 0 ? null : $applyRules(node, rule, checksAll, ctx);
+  if (holders === null) {
+    $mergeChildren(node, ctx);
+  } else {
+    for (const holder of holders) {
+      $mergeChildren(holder, ctx, true);
+    }
+  }
+  return false;
+}
+function isRemovedWhenEmpty(node) {
+  return isOverflowNode(node) || isInlineChild(node) && !node.canBeEmpty();
+}
+function $removeEmpty(node, ctx) {
+  const prev = node.getPreviousSibling();
+  const next = node.getNextSibling();
+  const parent = node.getParentOrThrow();
+  ctx.substitutes.set(node.getKey(), prev !== null ? {
+    after: true,
+    keys: descend(prev, true)
+  } : next !== null ? {
+    after: false,
+    keys: descend(next, false)
+  } : {
+    inside: parent.getKey()
+  });
+  $detach(node);
+  for (const sibling of [prev, next]) {
+    if (sibling !== null) {
+      ctx.addPath(sibling);
+      ctx.touched.add(sibling.getKey());
+    }
+  }
+  ctx.changed = true;
+  ctx.written.add(parent.getKey());
+}
+function isStructurallyStatic(klass) {
+  let result = structurallyStaticCache.get(klass);
+  if (result === void 0) {
+    result = !hasInstanceRuleInputs(klass) && cachedNodeStructure(klass).declaredBy.mergeAdjacent !== klass;
+    structurallyStaticCache.set(klass, result);
+  }
+  return result;
+}
+var structurallyStaticCache = /* @__PURE__ */ new WeakMap();
+function isStructurallyUnchanged(node, committed) {
+  if (committed === void 0 || !$isElementNode(node)) {
+    return false;
+  }
+  const klass = node.constructor;
+  if (committed.constructor !== klass || !isStructurallyStatic(klass)) {
+    return false;
+  }
+  const n2 = node;
+  const c2 = committed;
+  return c2.__parent === n2.__parent && c2.__prev === n2.__prev && c2.__next === n2.__next && c2.__first === n2.__first && c2.__last === n2.__last && c2.__size === n2.__size;
+}
+function $normalizeDirty(dirty, full, committedNormalized) {
+  const root = $getRoot();
+  if (dirty.length === 0 && !full && !$holdsInline(root)) {
+    return;
+  }
+  const ctx = new Normalization();
+  ctx.full = full;
+  const rootKey = root.getKey();
+  ctx.wrapsAll.add(rootKey);
+  ctx.path.add(rootKey);
+  const committed = committedNormalized ? $getEditor().getEditorState()._nodeMap : null;
+  const chain = [];
+  for (const key of full ? [] : dirty) {
+    chain.length = 0;
+    let attached = false;
+    const node = $getNodeByKey(key);
+    if ($isElementNode(node) && node.isShadowRoot()) {
+      ctx.wrapsAll.add(key);
+    }
+    if (committed !== null && node !== null && isStructurallyUnchanged(node, committed.get(key))) {
+      continue;
+    }
+    for (let n2 = node; n2 !== null; n2 = n2.getParent()) {
+      if (ctx.path.has(n2.getKey())) {
+        attached = true;
+        break;
+      }
+      chain.push(n2);
+    }
+    if (attached) {
+      for (const n2 of chain) {
+        ctx.addPath(n2);
+      }
+    }
+  }
+  dirty.length = 0;
+  if (ctx.path.size > 1 || full || $holdsInline(root)) {
+    $normalize(ctx, () => {
+      $normalizeElement(root, ctx);
+    });
+  }
+}
+function isBlockElement(node) {
+  if (!$isElementNode(node)) {
+    return false;
+  }
+  try {
+    return !node.isInline();
+  } catch (_e) {
+    return false;
+  }
+}
+function $holdsInline(node) {
+  for (let c2 = node.getFirstChild(); c2 !== null; c2 = c2.getNextSibling()) {
+    if (!isBlockElement(c2) && !allows("block", c2)) {
+      return true;
+    }
+  }
+  return false;
+}
+function $normalize(ctx, repair) {
+  const selection = $getSelection();
+  const saved = $isRangeSelection(selection) ? [selection.anchor, selection.focus].map((point) => ({
+    anchor: $saveAnchor(point),
+    point
+  })) : [];
+  repair(ctx);
+  for (const key of ctx.written) {
+    const node = $getNodeByKey(key);
+    if (node !== null && node.isAttached()) {
+      for (let n2 = node; n2 !== null && !$isRootNode(n2); n2 = n2.getParent()) {
+        n2.markDirty();
+      }
+    }
+  }
+  if (ctx.changed) {
+    for (const {
+      point,
+      anchor
+    } of saved) {
+      const at = anchor && ctx.$resolve(anchor);
+      if (at) {
+        point.set(at[0], at[1], at[2]);
+      }
+    }
+  }
+}
+function INTERNAL_$normalizeNodeStructure(node) {
+  if (!$isElementNode(node) || !node.isAttached()) {
+    return;
+  }
+  const ctx = new Normalization();
+  ctx.full = true;
+  ctx.explicit = true;
+  const parent = node.getParent();
+  $normalize(ctx, () => {
+    if (parent === null || $isRootOrShadowRoot(node)) {
+      $normalizeElement(node, ctx);
+      return;
+    }
+    const parentKey = parent.getKey();
+    ctx.touched.add(node.getKey());
+    $normalizeElement(node, ctx);
+    for (const key of Array.from(ctx.touched)) {
+      const piece = $getNodeByKey(key);
+      if (piece !== null && piece.getLatest().__parent === parentKey) {
+        $mergeRun(piece, ctx);
+      }
+    }
+  });
+}
+var structureRegistrations;
+function INTERNAL_registerNodeStructure(editor) {
+  const registry = structureRegistrations || (structureRegistrations = /* @__PURE__ */ new WeakMap());
+  let registration = registry.get(editor);
+  if (registration === void 0) {
+    const dirty = [];
+    const collected = /* @__PURE__ */ new Set();
+    const collect = (node) => {
+      const key = node.__key;
+      dirty.push(key);
+      collected.add(key);
+    };
+    const unnormalized = new WeakSet([editor.getEditorState()]);
+    let full = true;
+    const $normalizeTransform = () => {
+      const all = full;
+      full = false;
+      $normalizeDirty(dirty, all, !unnormalized.has($getEditor().getEditorState()));
+    };
+    const disposeListener = editor.registerUpdateListener(({
+      editorState,
+      dirtyElements,
+      dirtyLeaves
+    }) => {
+      const nodeMap = editorState._nodeMap;
+      const skipped = (key) => !collected.has(key) && nodeMap.has(key);
+      let complete = true;
+      for (const [key, intentional] of dirtyElements) {
+        if (intentional && key !== "root" && skipped(key)) {
+          complete = false;
+          break;
+        }
+      }
+      if (complete) {
+        for (const key of dirtyLeaves) {
+          if (skipped(key)) {
+            complete = false;
+            break;
+          }
+        }
+      }
+      collected.clear();
+      if (!complete) {
+        unnormalized.add(editorState);
+      }
+    });
+    const added = [];
+    const types = [];
+    for (const [type, {
+      klass,
+      transforms
+    }] of editor._nodes) {
+      const fn = type === "root" ? $normalizeTransform : collect;
+      transforms.add(fn);
+      added.push([transforms, fn]);
+      if (klass.prototype instanceof ElementNode || klass.prototype instanceof DecoratorNode) {
+        types.push(type);
+      }
+    }
+    registration = {
+      dispose: () => {
+        disposeListener();
+        for (const [transforms, fn] of added) {
+          transforms.delete(fn);
+        }
+      },
+      refs: 0
+    };
+    registry.set(editor, registration);
+    markNodesWithTypesAsDirty(editor, types);
+  }
+  registration.refs++;
+  let disposed = false;
+  const current = registration;
+  return () => {
+    if (!disposed) {
+      disposed = true;
+      if (--current.refs === 0) {
+        current.dispose();
+        registry.delete(editor);
+      }
+    }
+  };
+}
+function INTERNAL_isNodeStructureEnforced(editor) {
+  return structureRegistrations !== void 0 && structureRegistrations.has(editor);
+}
+function $isStructureEnforcedOnActiveEditor() {
+  const editor = internalGetActiveEditor();
+  return editor !== null && INTERNAL_isNodeStructureEnforced(editor);
+}
+function $isBlockContainer(node) {
+  if (!$isElementNode(node)) {
+    return false;
+  }
+  return $isRootOrShadowRoot(node) || cachedNodeStructure(node.constructor).children === "block" && !node.isInline() && $isStructureEnforcedOnActiveEditor();
+}
+function validateNodeStructure(klass) {
+  const declared = cachedNodeStructure(klass);
+  const name = klass.name || "node class";
+  if (declared.mergeAdjacent !== void 0 && declared.declaredBy.mergeAdjacent === klass) {
+    const invalid = invalidMergeBy(klass, declared.mergeAdjacent, declared.derivedNames);
+    if (invalid !== null) {
+      if (!(invalid.reason !== "unknown")) {
+        formatDevErrorMessage2(`${name}: mergeAdjacent.by names ${invalid.entry}, which is not a schema field of the class`);
+      }
+      if (!(invalid.reason !== "derived")) {
+        formatDevErrorMessage2(`${name}: mergeAdjacent.by names ${invalid.entry}, which is derived`);
+      }
+      {
+        formatDevErrorMessage2(`${name}: mergeAdjacent.by names the derived NodeState ${invalid.entry}`);
+      }
+    }
+    const item = mergingChildNotInline(klass, declared.children);
+    if (!(item === null)) {
+      formatDevErrorMessage2(`${name}: a merging class that lists child classes must list classes that hold inline content (${item === null ? "" : item.name} does not)`);
+    }
+  }
+  if (declared.inline !== void 0 && declared.declaredBy.inline === klass) {
+    const value = probeOwnIsInline(klass, Object.getPrototypeOf(klass));
+    if (!(value === void 0 || value === null || value === declared.inline)) {
+      formatDevErrorMessage2(`${name}: $config inline is ${String(declared.inline)} but isInline() returns ${String(value)}`);
+    }
   }
 }
 var JSON_NUMBER = /^-?(?:0|[1-9]\d*)(?:\.\d+)?(?:[eE][+-]?\d+)?$/;
@@ -29408,1145 +30704,6 @@ var GENERATED_TAB = (fields) => {
     updateFromJSON: updateTabNode
   };
 };
-var structureCache = /* @__PURE__ */ new WeakMap();
-function probeOwnIsInline(klass, until) {
-  for (let k = klass; k !== null && k !== until; k = Object.getPrototypeOf(k)) {
-    const proto = k.prototype;
-    if (proto !== void 0 && Object.prototype.hasOwnProperty.call(proto, "isInline") && typeof proto.isInline === "function" && !isSynthesizedIsInline(proto.isInline)) {
-      try {
-        const value = klass.prototype.isInline.call(Object.create(klass.prototype));
-        return typeof value === "boolean" ? value : null;
-      } catch (_e) {
-        return null;
-      }
-    }
-  }
-  return void 0;
-}
-function invalidMergeBy(klass, config, derived) {
-  const fields = getComposedSchemaFields(klass);
-  for (const entry of config.by) {
-    if (typeof entry === "string") {
-      if (!(entry in fields)) {
-        return {
-          entry,
-          reason: "unknown"
-        };
-      }
-      if (derived.has(entry)) {
-        return {
-          entry,
-          reason: "derived"
-        };
-      }
-    } else if (entry.derived) {
-      return {
-        entry: String(entry.key),
-        reason: "derived-state"
-      };
-    }
-  }
-  return null;
-}
-function declaredChildren(klass) {
-  for (const {
-    ownNodeConfig
-  } of iterStaticNodeConfigChain(klass)) {
-    if (ownNodeConfig && ownNodeConfig.children !== void 0) {
-      return ownNodeConfig.children;
-    }
-  }
-  return void 0;
-}
-function mergingChildNotInline(klass, children) {
-  if (!Array.isArray(children) || children.includes("inline")) {
-    return null;
-  }
-  for (const entry of children) {
-    if (entry === "inline") {
-      continue;
-    }
-    const item = declaredChildren(entry);
-    const ok = item === "inline" || Array.isArray(item) && item.includes("inline") && item.every((e2) => e2 === "inline" || e2 === klass || klass.prototype instanceof e2);
-    if (!ok) {
-      return entry;
-    }
-  }
-  return null;
-}
-function derivedNamesOf(klass) {
-  const derived = /* @__PURE__ */ new Set();
-  const fields = getComposedSchemaFields(klass);
-  for (const name of Object.keys(fields)) {
-    if (fields[name].derived === true) {
-      derived.add(name);
-    }
-  }
-  for (const {
-    ownNodeConfig
-  } of iterStaticNodeConfigChain(klass)) {
-    const states = ownNodeConfig && ownNodeConfig.stateConfigs;
-    if (states) {
-      for (const entry of states) {
-        const config = entry instanceof StateConfig ? entry : entry.stateConfig;
-        if (config.derived) {
-          derived.add(config.key);
-        }
-      }
-    }
-  }
-  return derived;
-}
-function cachedNodeStructure(klass) {
-  let result = structureCache.get(klass);
-  if (result === void 0) {
-    const out = {};
-    const by = {};
-    let mergeSeen = false;
-    for (const {
-      klass: k,
-      ownNodeConfig
-    } of iterStaticNodeConfigChain(klass)) {
-      if (!ownNodeConfig) {
-        continue;
-      }
-      if (by.inline === void 0 && ownNodeConfig.inline !== void 0) {
-        out.inline = ownNodeConfig.inline;
-        by.inline = k;
-      }
-      if (by.children === void 0 && ownNodeConfig.children !== void 0) {
-        out.children = ownNodeConfig.children;
-        by.children = k;
-      }
-      if (!mergeSeen && ownNodeConfig.mergeAdjacent !== void 0) {
-        mergeSeen = true;
-        if (ownNodeConfig.mergeAdjacent !== false) {
-          out.mergeAdjacent = ownNodeConfig.mergeAdjacent;
-          by.mergeAdjacent = k;
-        }
-      }
-    }
-    const derivedNames = derivedNamesOf(klass);
-    if (by.inline !== void 0 && by.inline !== klass && probeOwnIsInline(klass, by.inline) !== void 0 && probeOwnIsInline(klass, by.inline) !== out.inline) {
-      delete out.inline;
-      delete by.inline;
-    }
-    if (by.mergeAdjacent !== void 0 && by.mergeAdjacent !== klass && (invalidMergeBy(klass, out.mergeAdjacent, derivedNames) !== null || mergingChildNotInline(klass, out.children) !== null)) {
-      delete out.mergeAdjacent;
-      delete by.mergeAdjacent;
-    }
-    result = Object.freeze({
-      ...out,
-      declaredBy: Object.freeze(by),
-      derived: derivedNames,
-      derivedNames
-    });
-    structureCache.set(klass, result);
-  }
-  return result;
-}
-function getDeclaredNodeStructure(klass) {
-  const {
-    derivedNames,
-    ...rest
-  } = cachedNodeStructure(klass);
-  return Object.freeze({
-    ...rest,
-    derived: new Set(derivedNames)
-  });
-}
-function isOverflowClass(klass) {
-  let result = overflowCache.get(klass);
-  if (result === void 0) {
-    result = false;
-    for (const {
-      ownNodeConfig,
-      ownNodeType
-    } of iterStaticNodeConfigChain(klass)) {
-      if (ownNodeConfig !== void 0 && ownNodeType === "overflow" && ownNodeConfig.extends === ElementNode) {
-        result = true;
-        break;
-      }
-    }
-    overflowCache.set(klass, result);
-  }
-  return result;
-}
-var overflowCache = /* @__PURE__ */ new WeakMap();
-function isOverflowNode(node) {
-  return isOverflowClass(node.constructor);
-}
-function isInlineChild(node) {
-  if ($isTextNode(node) || $isLineBreakNode(node) || isOverflowNode(node)) {
-    return true;
-  }
-  try {
-    return node.isInline();
-  } catch (_e) {
-    return true;
-  }
-}
-function isInlineLeaf(node) {
-  return $isTextNode(node) || $isLineBreakNode(node) || $isDecoratorNode(node) && isInlineChild(node);
-}
-function allows(children, child) {
-  if (isOverflowNode(child)) {
-    return true;
-  }
-  if (children === "inline") {
-    return isInlineChild(child);
-  }
-  if (children === "block") {
-    return !isInlineChild(child);
-  }
-  if (isInlineChild(child)) {
-    return children.includes("inline");
-  }
-  for (const entry of children) {
-    if (entry !== "inline" && child instanceof entry) {
-      return true;
-    }
-  }
-  return false;
-}
-function effectiveChildren(node) {
-  return $isRootOrShadowRoot(node) ? "block" : cachedNodeStructure(node.constructor).children;
-}
-function isJoinableParagraph(holderChildren, node) {
-  return $isParagraphNode(node) && !node.isShadowRoot() && node.getChildren().every((c2) => allows(holderChildren, c2));
-}
-function descend(node, last) {
-  const keys = [];
-  for (let n2 = node; n2 !== null; n2 = $isElementNode(n2) ? last ? n2.getLastChild() : n2.getFirstChild() : null) {
-    keys.push(n2.getKey());
-  }
-  return keys;
-}
-function $saveAnchor(point) {
-  if (point.type === "text") {
-    return {
-      offset: point.offset,
-      text: point.key
-    };
-  }
-  const node = point.getNode();
-  if (!$isElementNode(node)) {
-    return null;
-  }
-  const offset = Math.min(point.offset, node.getChildrenSize());
-  const prevNode = offset > 0 ? node.getChildAtIndex(offset - 1) : null;
-  const nextNode = node.getChildAtIndex(offset);
-  if (prevNode !== null && isInlineLeaf(prevNode)) {
-    return {
-      after: true,
-      keys: [prevNode.getKey()]
-    };
-  }
-  if (nextNode !== null && isInlineLeaf(nextNode)) {
-    return {
-      after: false,
-      keys: [nextNode.getKey()]
-    };
-  }
-  let prev = prevNode;
-  let next = nextNode;
-  const rule = effectiveChildren(node);
-  if (rule === "inline" || Array.isArray(rule) && rule.includes("inline")) {
-    while (prev !== null && isPassedOver(prev)) {
-      prev = prev.getPreviousSibling();
-    }
-    while (next !== null && isPassedOver(next)) {
-      next = next.getNextSibling();
-    }
-    if (prev === null && next === null) {
-      prev = prevNode;
-      next = nextNode;
-    }
-  }
-  if (prev !== null && isInlineLeaf(prev)) {
-    return {
-      after: true,
-      keys: [prev.getKey()]
-    };
-  }
-  if (next !== null && isInlineLeaf(next)) {
-    return {
-      after: false,
-      keys: [next.getKey()]
-    };
-  }
-  if (next !== null) {
-    return {
-      after: false,
-      keys: descend(next, false)
-    };
-  }
-  if (prev !== null) {
-    return {
-      after: true,
-      keys: descend(prev, true)
-    };
-  }
-  return {
-    inside: node.getKey()
-  };
-}
-function isPassedOver(node) {
-  if (!$isElementNode(node) || $isParagraphNode(node) || isInlineChild(node)) {
-    return false;
-  }
-  const holdsLeaf = (n2) => n2.getChildren().some((c2) => !$isElementNode(c2) || holdsLeaf(c2));
-  return !holdsLeaf(node);
-}
-var Normalization = class {
-  /**
-   * The dirty nodes and all their ancestors, and what the repairs put in a
-   * parent: the only nodes visited (unless `full`).
-   */
-  path = /* @__PURE__ */ (() => /* @__PURE__ */ new Set())();
-  /** The keys in `path` by the parent they were added under. */
-  pathByParent = /* @__PURE__ */ (() => /* @__PURE__ */ new Map())();
-  /** Nodes the repairs put in a parent (lifted blocks, copies, wrappers). */
-  touched = /* @__PURE__ */ (() => /* @__PURE__ */ new Set())();
-  /** Where a removed childless element's caret goes. */
-  substitutes = /* @__PURE__ */ (() => /* @__PURE__ */ new Map())();
-  /** Elements whose children the repairs changed. */
-  written = /* @__PURE__ */ (() => /* @__PURE__ */ new Set())();
-  changed = false;
-  /** Whether every descendant is visited, not only those in `path`. */
-  full = false;
-  /**
-   * The roots and shadow roots whose inline children are all wrapped, as
-   * core's own shadow root transform wraps them every time it runs (on the
-   * root in every update, on a shadow root when it is written).
-   */
-  wrapsAll = /* @__PURE__ */ (() => /* @__PURE__ */ new Set())();
-  /** Add `node`, under its current parent, to the nodes visited. */
-  addPath(node) {
-    const key = node.getKey();
-    this.path.add(key);
-    const parent = node.getLatest().__parent;
-    if (parent !== null) {
-      let keys = this.pathByParent.get(parent);
-      if (keys === void 0) {
-        keys = /* @__PURE__ */ new Set();
-        this.pathByParent.set(parent, keys);
-      }
-      keys.add(key);
-    }
-  }
-  /**
-   * The children of `parent` to visit: all of them when `full`, otherwise
-   * those in `path` (a child no transform wrote and no repair moved holds
-   * what the previous pass left, which is normalized).
-   */
-  $children(parent) {
-    if (this.full) {
-      return parent.getChildren();
-    }
-    const parentKey = parent.getKey();
-    const keys = this.pathByParent.get(parentKey);
-    if (keys === void 0) {
-      return [];
-    }
-    const cached = this.childrenCache.get(parentKey);
-    if (cached !== void 0 && cached.size === keys.size) {
-      return cached.nodes;
-    }
-    const nodes = [];
-    for (const key of keys) {
-      const node = $getNodeByKey(key);
-      if (node !== null && node.getLatest().__parent === parentKey) {
-        nodes.push(node);
-      }
-    }
-    this.childrenCache.set(parentKey, {
-      nodes,
-      size: keys.size
-    });
-    return nodes;
-  }
-  childrenCache = /* @__PURE__ */ (() => /* @__PURE__ */ new Map())();
-  /**
-   * Add `node`, and its ancestors up to one already visited under its current
-   * parent, to the nodes visited.
-   */
-  addPathChain(node) {
-    for (let n2 = node; n2 !== null; n2 = n2.getParent()) {
-      const parent = n2.getLatest().__parent;
-      const keys = parent === null ? void 0 : this.pathByParent.get(parent);
-      if (keys !== void 0 && keys.has(n2.getKey())) {
-        return;
-      }
-      this.addPath(n2);
-    }
-  }
-  /**
-   * After a class's own seam hook (which moves children from nodes it then
-   * removes): the entries of every removed parent go to where its children
-   * are now, so that they are still visited.
-   */
-  repath() {
-    for (const [parentKey, keys] of Array.from(this.pathByParent)) {
-      const parent = $getNodeByKey(parentKey);
-      if (parent !== null && parent.isAttached()) {
-        continue;
-      }
-      this.pathByParent.delete(parentKey);
-      for (const key of keys) {
-        const node = $getNodeByKey(key);
-        if (node !== null && node.isAttached()) {
-          this.addPathChain(node);
-        }
-      }
-    }
-  }
-  /** `from`'s children were moved to `to` (a merge): so are their entries. */
-  movePath(from, to) {
-    const keys = this.pathByParent.get(from);
-    if (keys !== void 0) {
-      this.pathByParent.delete(from);
-      for (const key of keys) {
-        const node = $getNodeByKey(key);
-        if (node !== null) {
-          this.addPath(node);
-        }
-      }
-    }
-    this.addPath(to);
-  }
-  $resolve(anchor, depth = 0) {
-    if ("text" in anchor) {
-      const node = $getNodeByKey(anchor.text);
-      return node !== null && node.isAttached() ? [anchor.text, anchor.offset, "text"] : null;
-    }
-    if ("inside" in anchor) {
-      const node = $getNodeByKey(anchor.inside);
-      if (node !== null && node.isAttached()) {
-        return [anchor.inside, 0, "element"];
-      }
-      const substitute = this.substitutes.get(anchor.inside);
-      return substitute !== void 0 && depth < 16 ? this.$resolve(substitute, depth + 1) : null;
-    }
-    const {
-      keys,
-      after
-    } = anchor;
-    for (let i2 = keys.length - 1; i2 >= 0; i2--) {
-      const node = $getNodeByKey(keys[i2]);
-      if (node === null || !node.isAttached() || node.getParent() === null) {
-        const substitute = this.substitutes.get(keys[i2]);
-        if (substitute !== void 0 && depth < 16) {
-          return this.$resolve(substitute, depth + 1);
-        }
-        continue;
-      }
-      let at = node;
-      for (let level = 0; level < i2; level++) {
-        const parent = at.getParent();
-        if (parent === null || $isRootOrShadowRoot(parent) || (after ? at.getNextSibling() : at.getPreviousSibling()) !== null) {
-          break;
-        }
-        at = parent;
-      }
-      if ($isTextNode(at)) {
-        return [at.getKey(), after ? at.getTextContentSize() : 0, "text"];
-      }
-      return [at.getParentOrThrow().getKey(), at.getIndexWithinParent() + (after ? 1 : 0), "element"];
-    }
-    return null;
-  }
-};
-function $append(parent, nodes) {
-  if (nodes.length > 0) {
-    ElementNode.prototype.splice.call(parent, parent.getChildrenSize(), 0, nodes);
-  }
-}
-function $detach(node) {
-  $removeNode(node, false, true);
-}
-function $canMergeAdjacent(a2, b2) {
-  if (a2.constructor !== b2.constructor || !$isElementNode(a2) || !$isElementNode(b2)) {
-    return false;
-  }
-  const klass = a2.constructor;
-  const declared = cachedNodeStructure(klass);
-  const config = declared.mergeAdjacent;
-  if (config === void 0 || declared.declaredBy.mergeAdjacent !== klass) {
-    return false;
-  }
-  let ja;
-  let jb;
-  for (const entry of config.by) {
-    if (typeof entry === "string") {
-      ja = ja || a2.exportJSON();
-      jb = jb || b2.exportJSON();
-      const va = ja[entry];
-      const vb = jb[entry];
-      if (va !== vb && JSON.stringify(va) !== JSON.stringify(vb)) {
-        return false;
-      }
-    } else if (!entry.isEqual($getState(a2, entry), $getState(b2, entry))) {
-      return false;
-    }
-  }
-  return true;
-}
-function $mergeInto(a2, b2, ctx) {
-  const aLast = a2.getLastChild();
-  const bFirst = b2.getFirstChild();
-  ctx.substitutes.set(b2.getKey(), aLast !== null ? {
-    after: true,
-    keys: descend(aLast, true)
-  } : {
-    inside: a2.getKey()
-  });
-  $append(a2, b2.getChildren());
-  $detach(b2);
-  ctx.movePath(b2.getKey(), a2);
-  ctx.changed = true;
-  ctx.written.add(a2.getKey());
-  if (aLast === null || bFirst === null) {
-    return;
-  }
-  if ($isElementNode(aLast) && $canMergeAdjacent(aLast, bFirst)) {
-    $mergeInto(aLast, bFirst, ctx);
-    return;
-  }
-  const hook = a2.INTERNAL_$afterStructureMerge;
-  if (typeof hook === "function") {
-    hook.call(a2, aLast, bFirst);
-    if (!ctx.full) {
-      ctx.repath();
-    }
-  }
-}
-function $mergeRun(node, ctx) {
-  let first = node;
-  for (let prev = first.getPreviousSibling(); prev !== null && $canMergeAdjacent(prev, first); prev = first.getPreviousSibling()) {
-    first = prev;
-  }
-  for (let next = first.getNextSibling(); next !== null && $canMergeAdjacent(first, next); next = first.getNextSibling()) {
-    $mergeInto(first, next, ctx);
-  }
-  return first;
-}
-function $mergeChildren(parent, ctx, all = false) {
-  if (all || ctx.full) {
-    for (let c2 = parent.getFirstChild(); c2 !== null; ) {
-      c2 = $mergeRun(c2, ctx).getNextSibling();
-    }
-    return;
-  }
-  for (const child of ctx.$children(parent)) {
-    const klass = child.constructor;
-    if (cachedNodeStructure(klass).declaredBy.mergeAdjacent === klass && child.getLatest().__parent === parent.getKey()) {
-      $mergeRun(child, ctx);
-    }
-  }
-}
-function $rebuild(holder, pieces, ctx) {
-  ctx.changed = true;
-  for (const child of holder.getChildren()) {
-    $detach(child);
-  }
-  const placed = [];
-  const holders = [];
-  const preceding = [];
-  let holderPlaced = false;
-  for (const piece of pieces) {
-    if ("lifted" in piece) {
-      placed.push(piece.lifted);
-      continue;
-    }
-    if (!piece.hadChildren) {
-      continue;
-    }
-    let target;
-    if (!holderPlaced) {
-      holderPlaced = true;
-      target = holder;
-    } else {
-      target = $copyNode(holder);
-      const hook = target.INTERNAL_$afterStructureSplit;
-      if (typeof hook === "function") {
-        hook.call(target, holder, preceding);
-      }
-    }
-    $append(target, piece.content);
-    piece.holder = target;
-    preceding.push(...piece.content);
-    placed.push(target);
-    holders.push(target);
-  }
-  const parent = holder.getParentOrThrow();
-  ctx.written.add(parent.getKey());
-  const at = placed.indexOf(holder);
-  let anchor = holder;
-  for (let i2 = at - 1; i2 >= 0; i2--) {
-    $insertSibling(anchor, "previous", placed[i2], false);
-    anchor = placed[i2];
-  }
-  anchor = holder;
-  for (let i2 = at + 1; i2 < placed.length; i2++) {
-    $insertSibling(anchor, "next", placed[i2], false);
-    anchor = placed[i2];
-  }
-  for (const node of placed) {
-    ctx.addPath(node);
-    ctx.touched.add(node.getKey());
-  }
-  if (at === -1) {
-    if (placed.length > 0) {
-      ctx.substitutes.set(holder.getKey(), {
-        after: false,
-        keys: descend(placed[0], false)
-      });
-    }
-    $detach(holder);
-  }
-  return holders;
-}
-function inlineRuleKinds(holder, rule, children) {
-  const inlineHolder = holder.isInline();
-  return children.map((c2) => allows(rule, c2) ? "keep" : !inlineHolder && isJoinableParagraph(rule, c2) ? "join" : isInlineChild(c2) ? "keep" : "lift");
-}
-function classRuleKinds(rule, children) {
-  const wrapper = rule[0];
-  const wrapperChildren = wrapper === void 0 ? void 0 : declaredChildren(wrapper);
-  return children.map((c2) => allows(rule, c2) ? "keep" : wrapper !== void 0 && (wrapperChildren === void 0 || allows(wrapperChildren, c2)) ? "wrap" : wrapper !== void 0 && wrapperChildren !== void 0 && isJoinableParagraph(wrapperChildren, c2) ? "flatten" : isInlineChild(c2) ? "keep" : "lift");
-}
-function $wrapLiftedContent(block, holder, ctx) {
-  const copies = [];
-  let run = [];
-  const flush = () => {
-    if (run.length > 0) {
-      const copy = $copyNode(holder);
-      $insertSibling(run[0], "previous", copy, false);
-      $append(copy, run);
-      copies.push(copy);
-      run = [];
-    }
-  };
-  for (const child of block.getChildren()) {
-    if (isInlineChild(child) && !isOverflowNode(child)) {
-      run.push(child);
-      continue;
-    }
-    flush();
-    if ($isElementNode(child)) {
-      $wrapLiftedContent(child, holder, ctx);
-    }
-  }
-  flush();
-  if (copies.length === 0) {
-    return;
-  }
-  ctx.changed = true;
-  ctx.written.add(block.getKey());
-  const rule = effectiveChildren(block);
-  if (rule !== void 0 && copies.some((copy) => !allows(rule, copy))) {
-    $applyRules(block, rule, true, ctx);
-  }
-}
-function $applyInlineRule(holder, rule, ctx) {
-  const inlineHolder = holder.isInline();
-  const children = holder.getChildren();
-  const kinds = inlineRuleKinds(holder, rule, children);
-  if (kinds.every((k) => k === "keep")) {
-    return [holder];
-  }
-  const pieces = [];
-  const emptyLines = [];
-  let segment = {
-    content: [],
-    hadChildren: false,
-    holder: null
-  };
-  let last = "none";
-  for (let i2 = 0; i2 < children.length; i2++) {
-    const child = children[i2];
-    const kind = kinds[i2];
-    if (kind === "lift") {
-      if (inlineHolder && $isElementNode(child)) {
-        $wrapLiftedContent(child, holder, ctx);
-      }
-      pieces.push(segment, {
-        lifted: child
-      });
-      segment = {
-        content: [],
-        hadChildren: false,
-        holder: null
-      };
-      last = "none";
-      continue;
-    }
-    segment.hadChildren = true;
-    if (kind === "join") {
-      if (last === "inline" || last === "line") {
-        segment.content.push($createLineBreakNode());
-      }
-      const content = child.getChildren();
-      if (content.length === 0) {
-        emptyLines.push({
-          at: segment.content.length,
-          paragraph: child,
-          segment
-        });
-      }
-      segment.content.push(...content);
-      last = "line";
-      continue;
-    }
-    const unit = isInlineChild(child) ? "inline" : "block";
-    if (unit === "inline" && last === "line") {
-      segment.content.push($createLineBreakNode());
-    }
-    segment.content.push(child);
-    last = unit;
-  }
-  pieces.push(segment);
-  const holders = $rebuild(holder, pieces, ctx);
-  for (const {
-    paragraph,
-    segment: s2,
-    at
-  } of emptyLines) {
-    const before = at > 0 ? s2.content[at - 1] : void 0;
-    const after = s2.content[at];
-    ctx.substitutes.set(paragraph.getKey(), before !== void 0 ? {
-      after: true,
-      keys: descend(before, true)
-    } : after !== void 0 ? {
-      after: false,
-      keys: descend(after, false)
-    } : {
-      inside: (s2.holder || holder).getKey()
-    });
-  }
-  return holders;
-}
-function $applyClassRule(holder, rule, ctx) {
-  const wrapper = rule[0];
-  const children = holder.getChildren();
-  const kinds = classRuleKinds(rule, children);
-  if (kinds.every((k) => k === "keep")) {
-    return [holder];
-  }
-  const pieces = [];
-  let segment = {
-    content: [],
-    hadChildren: false,
-    holder: null
-  };
-  for (let i2 = 0; i2 < children.length; i2++) {
-    const child = children[i2];
-    const kind = kinds[i2];
-    if (kind === "lift") {
-      pieces.push(segment, {
-        lifted: child
-      });
-      segment = {
-        content: [],
-        hadChildren: false,
-        holder: null
-      };
-      continue;
-    }
-    segment.hadChildren = true;
-    if (kind === "keep") {
-      segment.content.push(child);
-    } else if (kind === "flatten") {
-      const w2 = $create(wrapper);
-      $append(w2, child.getChildren());
-      ctx.substitutes.set(child.getKey(), {
-        inside: w2.getKey()
-      });
-      segment.content.push(w2);
-    } else {
-      const run = [child];
-      while (isInlineChild(child) && i2 + 1 < children.length && kinds[i2 + 1] === "wrap" && isInlineChild(children[i2 + 1])) {
-        run.push(children[++i2]);
-      }
-      const w2 = $create(wrapper);
-      $append(w2, run);
-      segment.content.push(w2);
-    }
-  }
-  pieces.push(segment);
-  return $rebuild(holder, pieces, ctx);
-}
-function $wrapInlineRun(child, ctx) {
-  const blocked = (n2) => n2 !== null && !allows("block", n2);
-  if (!blocked(child)) {
-    return;
-  }
-  let first = child;
-  for (let p2 = first.getPreviousSibling(); blocked(p2); p2 = first.getPreviousSibling()) {
-    first = p2;
-  }
-  const run = [first];
-  for (let n2 = first.getNextSibling(); blocked(n2); n2 = n2.getNextSibling()) {
-    run.push(n2);
-  }
-  const w2 = first.createParentElementNode();
-  $insertSibling(first, "previous", w2, false);
-  $append(w2, run);
-  ctx.changed = true;
-  ctx.written.add(w2.getKey());
-  ctx.addPath(w2);
-  ctx.touched.add(w2.getKey());
-}
-var ruleInputs = /* @__PURE__ */ new WeakMap();
-function hasInstanceRuleInputs(klass) {
-  let result = instanceRuleInputsCache.get(klass);
-  if (result === void 0) {
-    const proto = klass.prototype;
-    result = proto.isShadowRoot !== ElementNode.prototype.isShadowRoot || proto.isInline !== ElementNode.prototype.isInline && !isSynthesizedIsInline(proto.isInline);
-    instanceRuleInputsCache.set(klass, result);
-  }
-  return result;
-}
-var instanceRuleInputsCache = /* @__PURE__ */ new WeakMap();
-function $checksAllChildren(holder, ctx) {
-  if ($isRootNode(holder) || !hasInstanceRuleInputs(holder.constructor)) {
-    return ctx.full;
-  }
-  const latest = holder.getLatest();
-  const inputs = ($isRootOrShadowRoot(holder) ? 1 : 0) + (isInlineChild(holder) ? 2 : 0);
-  let before = ruleInputs.get(latest);
-  if (before === void 0) {
-    const committed = $getEditor().getEditorState()._nodeMap.get(holder.getKey());
-    before = committed === void 0 ? void 0 : ruleInputs.get(committed);
-  }
-  ruleInputs.set(latest, inputs);
-  return ctx.full || before !== inputs;
-}
-function $applyRules(holder, rule, checksAll, ctx) {
-  if (rule === "block" && checksAll && !$holdsInline(holder)) {
-    return null;
-  }
-  const holderKey = holder.getKey();
-  const children = checksAll ? holder.getChildren() : ctx.$children(holder).filter((c2) => c2.getLatest().__parent === holderKey);
-  if (rule === "block") {
-    for (const c2 of children) {
-      if (c2.getLatest().__parent === holderKey) {
-        $wrapInlineRun(c2, ctx);
-      }
-    }
-    return null;
-  }
-  if (rule === "inline" || rule.includes("inline")) {
-    return inlineRuleKinds(holder, rule, children).every((k) => k === "keep") ? null : $applyInlineRule(holder, rule, ctx);
-  }
-  return classRuleKinds(rule, children).every((k) => k === "keep") ? null : $applyClassRule(holder, rule, ctx);
-}
-function $normalizeElement(node, ctx) {
-  const rule = effectiveChildren(node);
-  const checksAll = rule !== void 0 && ($checksAllChildren(node, ctx) || rule === "block" && ctx.wrapsAll.has(node.getKey()));
-  if (!ctx.full && !ctx.pathByParent.has(node.getKey())) {
-    if (node.isEmpty() && !$isRootOrShadowRoot(node) && isRemovedWhenEmpty(node)) {
-      $removeEmpty(node, ctx);
-      return true;
-    }
-    if (!checksAll) {
-      return false;
-    }
-  }
-  $mergeChildren(node, ctx);
-  let removedChild = false;
-  for (const c2 of ctx.$children(node)) {
-    if ($isElementNode(c2) && c2.getLatest().__parent === node.getKey() && $normalizeElement(c2, ctx)) {
-      removedChild = true;
-    }
-  }
-  if (node.isEmpty() && !$isRootOrShadowRoot(node) && (isRemovedWhenEmpty(node) || removedChild && !node.canBeEmpty())) {
-    $removeEmpty(node, ctx);
-    return true;
-  }
-  const holders = rule === void 0 ? null : $applyRules(node, rule, checksAll, ctx);
-  if (holders === null) {
-    $mergeChildren(node, ctx);
-  } else {
-    for (const holder of holders) {
-      $mergeChildren(holder, ctx, true);
-    }
-  }
-  return false;
-}
-function isRemovedWhenEmpty(node) {
-  return isOverflowNode(node) || isInlineChild(node) && !node.canBeEmpty();
-}
-function $removeEmpty(node, ctx) {
-  const prev = node.getPreviousSibling();
-  const next = node.getNextSibling();
-  const parent = node.getParentOrThrow();
-  ctx.substitutes.set(node.getKey(), prev !== null ? {
-    after: true,
-    keys: descend(prev, true)
-  } : next !== null ? {
-    after: false,
-    keys: descend(next, false)
-  } : {
-    inside: parent.getKey()
-  });
-  $detach(node);
-  for (const sibling of [prev, next]) {
-    if (sibling !== null) {
-      ctx.addPath(sibling);
-      ctx.touched.add(sibling.getKey());
-    }
-  }
-  ctx.changed = true;
-  ctx.written.add(parent.getKey());
-}
-function isStructurallyStatic(klass) {
-  let result = structurallyStaticCache.get(klass);
-  if (result === void 0) {
-    result = !hasInstanceRuleInputs(klass) && cachedNodeStructure(klass).declaredBy.mergeAdjacent !== klass;
-    structurallyStaticCache.set(klass, result);
-  }
-  return result;
-}
-var structurallyStaticCache = /* @__PURE__ */ new WeakMap();
-function isStructurallyUnchanged(node, committed) {
-  if (committed === void 0 || !$isElementNode(node)) {
-    return false;
-  }
-  const klass = node.constructor;
-  if (committed.constructor !== klass || !isStructurallyStatic(klass)) {
-    return false;
-  }
-  const n2 = node;
-  const c2 = committed;
-  return c2.__parent === n2.__parent && c2.__prev === n2.__prev && c2.__next === n2.__next && c2.__first === n2.__first && c2.__last === n2.__last && c2.__size === n2.__size;
-}
-function $normalizeDirty(dirty, full, committedNormalized) {
-  const root = $getRoot();
-  if (dirty.length === 0 && !full && !$holdsInline(root)) {
-    return;
-  }
-  const ctx = new Normalization();
-  ctx.full = full;
-  const rootKey = root.getKey();
-  ctx.wrapsAll.add(rootKey);
-  ctx.path.add(rootKey);
-  const committed = committedNormalized ? $getEditor().getEditorState()._nodeMap : null;
-  const chain = [];
-  for (const key of full ? [] : dirty) {
-    chain.length = 0;
-    let attached = false;
-    const node = $getNodeByKey(key);
-    if ($isElementNode(node) && node.isShadowRoot()) {
-      ctx.wrapsAll.add(key);
-    }
-    if (committed !== null && node !== null && isStructurallyUnchanged(node, committed.get(key))) {
-      continue;
-    }
-    for (let n2 = node; n2 !== null; n2 = n2.getParent()) {
-      if (ctx.path.has(n2.getKey())) {
-        attached = true;
-        break;
-      }
-      chain.push(n2);
-    }
-    if (attached) {
-      for (const n2 of chain) {
-        ctx.addPath(n2);
-      }
-    }
-  }
-  dirty.length = 0;
-  if (ctx.path.size > 1 || full || $holdsInline(root)) {
-    $normalize(ctx, () => {
-      $normalizeElement(root, ctx);
-    });
-  }
-}
-function isBlockElement(node) {
-  if (!$isElementNode(node)) {
-    return false;
-  }
-  try {
-    return !node.isInline();
-  } catch (_e) {
-    return false;
-  }
-}
-function $holdsInline(node) {
-  for (let c2 = node.getFirstChild(); c2 !== null; c2 = c2.getNextSibling()) {
-    if (!isBlockElement(c2) && !allows("block", c2)) {
-      return true;
-    }
-  }
-  return false;
-}
-function $normalize(ctx, repair) {
-  const selection = $getSelection();
-  const saved = $isRangeSelection(selection) ? [selection.anchor, selection.focus].map((point) => ({
-    anchor: $saveAnchor(point),
-    point
-  })) : [];
-  repair(ctx);
-  for (const key of ctx.written) {
-    const node = $getNodeByKey(key);
-    if (node !== null && node.isAttached()) {
-      for (let n2 = node; n2 !== null && !$isRootNode(n2); n2 = n2.getParent()) {
-        n2.markDirty();
-      }
-    }
-  }
-  if (ctx.changed) {
-    for (const {
-      point,
-      anchor
-    } of saved) {
-      const at = anchor && ctx.$resolve(anchor);
-      if (at) {
-        point.set(at[0], at[1], at[2]);
-      }
-    }
-  }
-}
-function INTERNAL_$normalizeNodeStructure(node) {
-  if (!$isElementNode(node) || !node.isAttached()) {
-    return;
-  }
-  const ctx = new Normalization();
-  ctx.full = true;
-  const parent = node.getParent();
-  $normalize(ctx, () => {
-    if (parent === null || $isRootOrShadowRoot(node)) {
-      $normalizeElement(node, ctx);
-      return;
-    }
-    const parentKey = parent.getKey();
-    ctx.touched.add(node.getKey());
-    $normalizeElement(node, ctx);
-    for (const key of Array.from(ctx.touched)) {
-      const piece = $getNodeByKey(key);
-      if (piece !== null && piece.getLatest().__parent === parentKey) {
-        $mergeRun(piece, ctx);
-      }
-    }
-  });
-}
-var structureRegistrations;
-function INTERNAL_registerNodeStructure(editor) {
-  const registry = structureRegistrations || (structureRegistrations = /* @__PURE__ */ new WeakMap());
-  let registration = registry.get(editor);
-  if (registration === void 0) {
-    const dirty = [];
-    const collected = /* @__PURE__ */ new Set();
-    const collect = (node) => {
-      const key = node.__key;
-      dirty.push(key);
-      collected.add(key);
-    };
-    const unnormalized = new WeakSet([editor.getEditorState()]);
-    let full = true;
-    const $normalizeTransform = () => {
-      const all = full;
-      full = false;
-      $normalizeDirty(dirty, all, !unnormalized.has($getEditor().getEditorState()));
-    };
-    const disposeListener = editor.registerUpdateListener(({
-      editorState,
-      dirtyElements,
-      dirtyLeaves
-    }) => {
-      const nodeMap = editorState._nodeMap;
-      const skipped = (key) => !collected.has(key) && nodeMap.has(key);
-      let complete = true;
-      for (const [key, intentional] of dirtyElements) {
-        if (intentional && key !== "root" && skipped(key)) {
-          complete = false;
-          break;
-        }
-      }
-      if (complete) {
-        for (const key of dirtyLeaves) {
-          if (skipped(key)) {
-            complete = false;
-            break;
-          }
-        }
-      }
-      collected.clear();
-      if (!complete) {
-        unnormalized.add(editorState);
-      }
-    });
-    const added = [];
-    const types = [];
-    for (const [type, {
-      klass,
-      transforms
-    }] of editor._nodes) {
-      const fn = type === "root" ? $normalizeTransform : collect;
-      transforms.add(fn);
-      added.push([transforms, fn]);
-      if (klass.prototype instanceof ElementNode || klass.prototype instanceof DecoratorNode) {
-        types.push(type);
-      }
-    }
-    registration = {
-      dispose: () => {
-        disposeListener();
-        for (const [transforms, fn] of added) {
-          transforms.delete(fn);
-        }
-      },
-      refs: 0
-    };
-    registry.set(editor, registration);
-    markNodesWithTypesAsDirty(editor, types);
-  }
-  registration.refs++;
-  let disposed = false;
-  const current = registration;
-  return () => {
-    if (!disposed) {
-      disposed = true;
-      if (--current.refs === 0) {
-        current.dispose();
-        registry.delete(editor);
-      }
-    }
-  };
-}
-function INTERNAL_isNodeStructureEnforced(editor) {
-  return structureRegistrations !== void 0 && structureRegistrations.has(editor);
-}
-function validateNodeStructure(klass) {
-  const declared = cachedNodeStructure(klass);
-  const name = klass.name || "node class";
-  if (declared.mergeAdjacent !== void 0 && declared.declaredBy.mergeAdjacent === klass) {
-    const invalid = invalidMergeBy(klass, declared.mergeAdjacent, declared.derivedNames);
-    if (invalid !== null) {
-      if (!(invalid.reason !== "unknown")) {
-        formatDevErrorMessage2(`${name}: mergeAdjacent.by names ${invalid.entry}, which is not a schema field of the class`);
-      }
-      if (!(invalid.reason !== "derived")) {
-        formatDevErrorMessage2(`${name}: mergeAdjacent.by names ${invalid.entry}, which is derived`);
-      }
-      {
-        formatDevErrorMessage2(`${name}: mergeAdjacent.by names the derived NodeState ${invalid.entry}`);
-      }
-    }
-    const item = mergingChildNotInline(klass, declared.children);
-    if (!(item === null)) {
-      formatDevErrorMessage2(`${name}: a merging class that lists child classes must list classes that hold inline content (${item === null ? "" : item.name} does not)`);
-    }
-  }
-  if (declared.inline !== void 0 && declared.declaredBy.inline === klass) {
-    const value = probeOwnIsInline(klass, Object.getPrototypeOf(klass));
-    if (!(value === void 0 || value === null || value === declared.inline)) {
-      formatDevErrorMessage2(`${name}: $config inline is ${String(declared.inline)} but isInline() returns ${String(value)}`);
-    }
-  }
-}
 // @__NO_SIDE_EFFECTS__
 function formatGetterTable() {
   return {
@@ -30601,8 +30758,8 @@ var elementNodeSchema = /* @__PURE__ */ (/* @__PURE__ */ nodeSchema())({
   }), {
     field: "__indent"
   }),
-  // Persisted only for an element with no TextNode child (see #7968), which
-  // `shouldSerializeTextStyles` decides. Declaring that as the field it is
+  // Persisted only for an element with no text to derive them from (see
+  // #7968), which `shouldSerializeTextStyles` decides. Declaring that as the field it is
   // plus the predicate that gates it — rather than reading through
   // `getSerializedTextFormat`/`getSerializedTextStyle` — keeps both on the
   // direct-field path, and lets generated code call the shared predicate once
@@ -30640,10 +30797,29 @@ var elementNodeSchema = /* @__PURE__ */ (/* @__PURE__ */ nodeSchema())({
 });
 function $normalizeShadowRootChildren(node) {
   if ($isRootOrShadowRoot(node) && !INTERNAL_isNodeStructureEnforced(getActiveEditor())) {
-    let block = null;
-    for (const child of node.getChildren()) {
-      block = child.isInline() ? (block || child.replace(child.createParentElementNode())).append(child) : null;
+    const children = node.getChildren();
+    if (!children.some((child) => child.isInline())) {
+      return;
     }
+    const selection = $getSelection();
+    const elementPoints = $isRangeSelection(selection) ? [selection.anchor, selection.focus].filter((point) => point.type === "element" && point.key === node.__key) : [];
+    const pointChildren = elementPoints.map((point) => point.offset < children.length ? [children[point.offset], 0] : [children[children.length - 1], 1]);
+    let block = null;
+    for (const child of children) {
+      if (!child.isInline()) {
+        block = null;
+        continue;
+      }
+      if (block === null) {
+        block = child.createParentElementNode();
+        child.insertBefore(block);
+      }
+      block.append(child);
+    }
+    elementPoints.forEach((point, i2) => {
+      const [child, after] = pointChildren[i2];
+      point.set(child.getParentOrThrow().getKey(), child.getIndexWithinParent() + after, "element");
+    });
   }
 }
 var ElementNode = class extends LexicalNode {
@@ -31143,8 +31319,6 @@ var ElementNode = class extends LexicalNode {
     return writableSelf;
   }
   /**
-   * @experimental
-   *
    * An ElementNode subclass can override this to control where its children
    * are inserted into the DOM, e.g. to add a wrapping node or accessory nodes
    * before or after the children. The root of the node returned by createDOM
@@ -31174,8 +31348,12 @@ var ElementNode = class extends LexicalNode {
   }
   // JSON serialization
   /**
-   * Whether `textFormat`/`textStyle` are persisted at all: only when there are
-   * no TextNode children from which they would be set on reconcile (#7968).
+   * Whether `textFormat`/`textStyle` are persisted at all: only when there is
+   * no text from which they would be set on reconcile (#7968). That is a
+   * TextNode child, and for an inline element (a link, a mark) a TextNode
+   * anywhere inside it (a mark in a link), whose first text a reconcile takes
+   * them from as well. A block keeps the direct-children check, so its JSON
+   * is unchanged.
    *
    * @internal
    */
@@ -31183,12 +31361,7 @@ var ElementNode = class extends LexicalNode {
     if ($isRootOrShadowRoot(this)) {
       return false;
     }
-    for (let child = this.getFirstChild(); child !== null; child = child.getNextSibling()) {
-      if ($isTextNode(child)) {
-        return false;
-      }
-    }
-    return true;
+    return !$hasTextChild(this, this.isInline());
   }
   /** @internal Serialized `textFormat`, or undefined to omit it. */
   getSerializedTextFormat() {
@@ -31315,6 +31488,32 @@ var ElementNode = class extends LexicalNode {
 };
 function $isElementNode(node) {
   return node instanceof ElementNode;
+}
+function $hasTextChild(element, deep) {
+  if (deep) {
+    return $hasTextInside(element, $getTextInsideCache());
+  }
+  for (let child = element.getFirstChild(); child !== null; child = child.getNextSibling()) {
+    if ($isTextNode(child)) {
+      return true;
+    }
+  }
+  return false;
+}
+function $hasTextInside(element, cache) {
+  const key = element.getKey();
+  const cached = cache !== null ? cache.get(key) : void 0;
+  if (cached !== void 0) {
+    return cached;
+  }
+  let found = false;
+  for (let child = element.getFirstChild(); child !== null && !found; child = child.getNextSibling()) {
+    found = $isTextNode(child) || $isElementNode(child) && $hasTextInside(child, cache);
+  }
+  if (cache !== null) {
+    cache.set(key, found);
+  }
+  return found;
 }
 function isPointRemoved(point, nodesToRemoveKeySet, nodesToInsertKeySet) {
   let node = point.getNode();
@@ -31470,12 +31669,20 @@ function getStyleObjectFromCSS(css) {
   let parenthesisDepth = 0;
   const length = css.length;
   let chunkStart = -1;
+  let keptEndsWithSlash = false;
   for (let i2 = 0; i2 < length; i2++) {
     const char = css[i2];
     if (inComment) {
       if (char === "*" && css[i2 + 1] === "/") {
         inComment = false;
         i2++;
+        if (keptEndsWithSlash && css[i2 + 1] === "*") {
+          if (isParsingValue) {
+            currentValue += " ";
+          } else {
+            currentProperty += " ";
+          }
+        }
       }
       continue;
     }
@@ -31499,6 +31706,7 @@ function getStyleObjectFromCSS(css) {
     }
     if (char === "/" && css[i2 + 1] === "*") {
       if (chunkStart !== -1) {
+        keptEndsWithSlash = css[i2 - 1] === "/";
         if (isParsingValue) {
           currentValue += css.slice(chunkStart, i2);
         } else {
@@ -31563,11 +31771,18 @@ function getStyleObjectFromCSS(css) {
     }
   }
   if (chunkStart !== -1) {
+    const end = isEscaped ? length - 1 : length;
     if (isParsingValue) {
-      currentValue += css.slice(chunkStart, length);
+      currentValue += css.slice(chunkStart, end);
     } else {
-      currentProperty += css.slice(chunkStart, length);
+      currentProperty += css.slice(chunkStart, end);
     }
+  }
+  if (isParsingValue) {
+    if (currentQuote !== null) {
+      currentValue += currentQuote;
+    }
+    currentValue += ")".repeat(parenthesisDepth);
   }
   const property = currentProperty.trim();
   const value = currentValue.trim();
@@ -31756,6 +31971,131 @@ function $wrapElementWith(element, tag) {
 }
 function $isInlineFormattable(node) {
   return node != null && node.__isInlineFormattable === true;
+}
+function $recordTextSplit(source, parts, textBefore) {
+  const editor = getActiveEditor();
+  if (!editor._recordTextEdits) {
+    return;
+  }
+  const prevNodeMap = editor._editorState._nodeMap;
+  const editorState = getActiveEditorState();
+  const splitNodes = editorState._splitNodes ||= /* @__PURE__ */ new WeakMap();
+  let splits = splitNodes.get(prevNodeMap);
+  if (splits === void 0) {
+    splits = /* @__PURE__ */ new Map();
+    splitNodes.set(prevNodeMap, splits);
+  }
+  const from = splits.get(source);
+  const starts = [];
+  let offset = 0;
+  for (const part of parts) {
+    if (part.__key !== source) {
+      splits.set(part.__key, from === void 0 ? [source, offset] : [from[0], from[1] + offset]);
+    }
+    starts.push(offset);
+    offset += part.__text.length;
+  }
+  $textEditLog(editor).push(["split", source, parts.map((part) => part.__key), starts, textBefore]);
+}
+function $textEditLog(editor) {
+  const prevNodeMap = editor._editorState._nodeMap;
+  const editorState = getActiveEditorState();
+  const textEdits = editorState._textEdits ||= /* @__PURE__ */ new WeakMap();
+  let log = textEdits.get(prevNodeMap);
+  if (log === void 0) {
+    log = [];
+    textEdits.set(prevNodeMap, log);
+  }
+  return log;
+}
+var textEditSuspended = null;
+var textEditSplice = null;
+function $recordTextContent(node, text) {
+  const editor = getActiveEditor();
+  const key = node.__key;
+  if (!editor._recordTextEdits || textEditSuspended === key) {
+    return;
+  }
+  const before = node.__text;
+  const splice = textEditSplice;
+  if (splice !== null && splice[0] === key && before.slice(0, splice[1]) + splice[3] + before.slice(splice[1] + splice[2]) === text) {
+    $textEditLog(editor).push(["splice", key, splice[1], splice[2], splice[3], before]);
+  } else {
+    $textEditLog(editor).push(["set", key, before, text]);
+  }
+}
+function $recordTextInserted(node) {
+  const editor = getActiveEditor();
+  if (editor._recordTextEdits) {
+    $textEditLog(editor).push(["splice", node.__key, 0, 0, node.__text, ""]);
+  }
+}
+function $recordDeleted(node) {
+  const editor = getActiveEditor();
+  if (editor._recordTextEdits) {
+    $textEditLog(editor).push(["delete", node.__key]);
+  }
+}
+function $setTextContentSpliced(node, offset, delCount, text) {
+  const content = node.getTextContent();
+  const next = content.slice(0, offset) + text + content.slice(offset + delCount);
+  if (!getActiveEditor()._recordTextEdits || !Number.isInteger(offset) || !Number.isInteger(delCount) || offset < 0 || offset > content.length || delCount < 0) {
+    return node.setTextContent(next);
+  }
+  const prev = textEditSplice;
+  textEditSplice = [node.__key, offset, Math.min(delCount, content.length - offset), text];
+  try {
+    return node.setTextContent(next);
+  } finally {
+    textEditSplice = prev;
+  }
+}
+function INTERNAL_$recordTextMove(from, to, count, fn) {
+  const editor = getActiveEditor();
+  if (!editor._recordTextEdits) {
+    fn();
+    return;
+  }
+  const fromKey = from.__key;
+  const toKey = to.__key;
+  const adjacent = to.getLatest().__next === fromKey;
+  const log = $textEditLog(editor);
+  const start = log.length;
+  fn();
+  if (!adjacent || log.length !== start + 2) {
+    return;
+  }
+  const set = log[start];
+  const next = log[start + 1];
+  if (set[0] !== "set" || set[1] !== toKey) {
+    return;
+  }
+  const toBefore = set[2];
+  const head = set[3].slice(toBefore.length);
+  if (head.length !== count || count === 0 || toBefore + head !== set[3]) {
+    return;
+  }
+  if (next[0] === "set") {
+    if (next[1] === fromKey && next[2] === head + next[3]) {
+      log.splice(start, 2, ["move", fromKey, toKey, count, next[2], toBefore]);
+    }
+  } else if (next[0] === "detach" && next[1] === fromKey && from.getLatest().__text === head) {
+    log.splice(start, 1, ["move", fromKey, toKey, count, head, toBefore]);
+  }
+}
+function INTERNAL_$recordTextRetype(prev, next) {
+  const editor = getActiveEditor();
+  if (!editor._recordTextEdits) {
+    return;
+  }
+  const p2 = prev.getLatest();
+  const n2 = next.getLatest();
+  const log = $textEditLog(editor);
+  const detach = log[log.length - 2];
+  const attach = log[log.length - 1];
+  if (p2.__key !== n2.__key && p2.__text === n2.__text && detach !== void 0 && detach[0] === "detach" && detach[1] === p2.__key && attach[0] === "attach" && attach[1] === n2.__key && attach[2] === detach[2] && p2.__parent === null && n2.__parent === attach[2]) {
+    log.push(["retype", p2.__key, n2.__key, n2.__text]);
+  }
 }
 var TextNode = class extends LexicalNode {
   /** @internal */
@@ -32198,6 +32538,7 @@ var TextNode = class extends LexicalNode {
       return this;
     }
     const self = this.getWritable();
+    $recordTextContent(self, text);
     self.__text = text;
     return self;
   }
@@ -32274,6 +32615,10 @@ var TextNode = class extends LexicalNode {
       selection.setTextNodeRange(writableSelf, newOffset, writableSelf, newOffset);
     }
     const updatedText = text.slice(0, index) + newText + text.slice(index + delCount);
+    const editor = getActiveEditor();
+    if (editor._recordTextEdits) {
+      $textEditLog(editor).push(Number.isInteger(index) && Number.isInteger(delCount) && delCount >= 0 ? ["splice", writableSelf.__key, Math.min(index, text.length), Math.max(0, Math.min(delCount, text.length - index)), newText, text] : ["set", writableSelf.__key, text, updatedText]);
+    }
     writableSelf.__text = updatedText;
     return writableSelf;
   }
@@ -32357,7 +32702,13 @@ var TextNode = class extends LexicalNode {
       writableNode.__state = $cloneNodeState(self, writableNode);
       hasReplacedSelf = true;
     } else {
-      writableNode = self.setTextContent(firstPart);
+      const suspended = textEditSuspended;
+      textEditSuspended = key;
+      try {
+        writableNode = self.setTextContent(firstPart);
+      } finally {
+        textEditSuspended = suspended;
+      }
     }
     const splitNodes = [writableNode];
     for (let i2 = 1; i2 < partsLength; i2++) {
@@ -32373,6 +32724,7 @@ var TextNode = class extends LexicalNode {
       }
       splitNodes.push(sibling);
     }
+    $recordTextSplit(key, splitNodes, textContent);
     const originalStartOffset = startTextPoint ? startTextPoint.offset : null;
     const originalEndOffset = endTextPoint ? endTextPoint.offset : null;
     let startOffset = 0;
@@ -32444,7 +32796,17 @@ var TextNode = class extends LexicalNode {
     }
     const targetText = target.__text;
     const newText = isBefore ? targetText + text : text + targetText;
-    this.setTextContent(newText);
+    const suspended = textEditSuspended;
+    textEditSuspended = key;
+    try {
+      this.setTextContent(newText);
+    } finally {
+      textEditSuspended = suspended;
+    }
+    const editor = getActiveEditor();
+    if (editor._recordTextEdits) {
+      $textEditLog(editor).push(["merge", key, targetKey, isBefore, text, targetText]);
+    }
     const writableSelf = this.getWritable();
     target.remove();
     return writableSelf;
@@ -32769,6 +33131,7 @@ function $removeTextFromCaretRange(initialRange, sliceMode = "removeEmptySlices"
     if (parent !== null && !seenStart.has(parent.getKey())) {
       removedParents.add(parent);
     }
+    $recordDeleted(node);
     $removeFromParent(node);
   }
   for (const parent of removedParents) {
@@ -32787,6 +33150,7 @@ function $removeTextFromCaretRange(initialRange, sliceMode = "removeEmptySlices"
     const caretBefore = $rewindSiblingCaret($getSiblingCaret(origin, nextDirection));
     const mode = origin.getMode();
     if (Math.abs(slice.distance) === contentSize && sliceState === "removeEmptySlices" || mode === "token" && slice.distance !== 0) {
+      $recordDeleted(origin);
       caretBefore.remove();
     } else if (slice.distance !== 0) {
       sliceState = "removeEmptySlices";
@@ -32794,7 +33158,8 @@ function $removeTextFromCaretRange(initialRange, sliceMode = "removeEmptySlices"
       const sliceOrigin = slice.caret.origin;
       if (mode === "segmented") {
         const src = nextCaret.origin;
-        const plainTextNode = $createTextNode(src.getTextContent()).setStyle(src.getStyle()).setFormat(src.getFormat());
+        const plainTextNode = $createTextNode(src.getTextContent()).setStyle(src.getStyle()).setFormat(src.getFormat()).setDetail(src.getDetail());
+        $carryNodeState(src, plainTextNode);
         caretBefore.replaceOrInsert(plainTextNode);
         nextCaret = $getTextPointCaret(plainTextNode, nextDirection, nextCaret.offset);
       }
@@ -33053,8 +33418,12 @@ function $insertNodeToNearestRootAtCaret(node, caret, options) {
   if (node.is(insertCaret.getNodeAtCaret()) || node.is(insertCaret.getFlipped().getNodeAtCaret())) {
     node.remove(true);
   }
+  const stopsAtContainers = options === void 0 || options.rootMode === void 0 || options.rootMode === "shadowRoot";
   for (let nextCaret = insertCaret; nextCaret; nextCaret = $splitAtPointCaretNext(nextCaret, options)) {
     insertCaret = nextCaret;
+    if (stopsAtContainers && !$isTextPointCaret(insertCaret) && $isBlockContainer($isChildCaret(insertCaret) ? insertCaret.origin : insertCaret.origin.getParent())) {
+      break;
+    }
   }
   if (!!$isTextPointCaret(insertCaret)) {
     formatDevErrorMessage2(`$insertNodeToNearestRootAtCaret: An unattached TextNode can not be split`);
@@ -33374,14 +33743,15 @@ function getNearestEditorFromDOMNode(node) {
 function getEditorPropertyFromDOMNode(node) {
   return node ? node.__lexicalEditor : null;
 }
+function isEditorFocusHost(editor, rootElement, element) {
+  return element === rootElement || element !== null && rootElement.contains(element) && getEditorPropertyFromDOMNode(element) === editor;
+}
 function getTextDirection(text) {
-  if (RTL_REGEX.test(text)) {
-    return "rtl";
+  const strong = STRONG_DIRECTION_REGEX.exec(text);
+  if (strong === null) {
+    return null;
   }
-  if (LTR_REGEX.test(text)) {
-    return "ltr";
-  }
-  return null;
+  return RTL_REGEX.test(strong[0]) ? "rtl" : "ltr";
 }
 function $isTokenOrTab(node) {
   return $isTabNode(node) || node.isToken();
@@ -33541,6 +33911,7 @@ function $setCompositionKey(compositionKey) {
   const previousCompositionKey = editor._compositionKey;
   if (compositionKey !== previousCompositionKey) {
     editor._compositionKey = compositionKey;
+    editor._compositionMergeHeld = null;
     if (previousCompositionKey !== null) {
       const node = $getNodeByKey(previousCompositionKey);
       if (node !== null) {
@@ -33611,8 +33982,8 @@ function cloneDecorators(editor) {
   editor._pendingDecorators = pendingDecorators;
   return pendingDecorators;
 }
-function getEditorStateTextContent(editorState) {
-  return editorState.read(() => $getRoot().getTextContent());
+function getEditorStateTextContent(editorState, editor) {
+  return editor.read(editorState, () => $getRoot().getTextContent());
 }
 function markNodesWithTypesAsDirty(editor, types) {
   const cachedMap = getCachedTypeToNodeMap(editor.getEditorState());
@@ -34216,6 +34587,14 @@ function scrollIntoViewIfNeeded(editor, selectionRect, rootElement, selectionNod
       const targetRect = element === rootElement ? rootRect : element.getBoundingClientRect();
       targetTop = targetRect.top;
       targetBottom = targetRect.bottom;
+      const clientHeight = element.clientHeight;
+      if (element.scrollHeight > clientHeight) {
+        const style = defaultView.getComputedStyle(element);
+        if (style.overflowY === "auto" || style.overflowY === "scroll") {
+          targetTop += parseScrollPadding(style.scrollPaddingTop, clientHeight);
+          targetBottom -= parseScrollPadding(style.scrollPaddingBottom, clientHeight);
+        }
+      }
     }
     let diff = 0;
     if (currentTop < targetTop) {
@@ -34327,6 +34706,42 @@ function $copyNode(node, skipReset = false) {
     copy.resetOnCopyNodeFrom(node);
   }
   return copy;
+}
+function $deepCopy(node) {
+  if (!!$isRootNode(node)) {
+    formatDevErrorMessage2(`$deepCopy: the RootNode cannot be copied, copy its children instead`);
+  }
+  return $parseSerializedNode($serializeForDeepCopy(node));
+}
+function $serializeForDeepCopy(node) {
+  const serializedNode = $exportNodeJSON(node);
+  if ($isElementNode(node)) {
+    const children = [];
+    $appendDeepCopyChildren(node, children);
+    serializedNode.children = children;
+  }
+  const slotNames = $getSlotNames(node);
+  if (slotNames.length > 0) {
+    const slots = {};
+    for (const name of slotNames) {
+      const slotNode = $getSlot(node, name);
+      if (!(slotNode !== null)) {
+        formatDevErrorMessage2(`$deepCopy: Node ${node.constructor.name} has slot "${name}" but it resolved to no node`);
+      }
+      slots[name] = $serializeForDeepCopy(slotNode);
+    }
+    serializedNode.$slots = slots;
+  }
+  return serializedNode;
+}
+function $appendDeepCopyChildren(parent, target) {
+  for (const child of parent.getChildren()) {
+    if ($isElementNode(child) && child.excludeFromCopy("clone")) {
+      $appendDeepCopyChildren(child, target);
+    } else {
+      target.push($serializeForDeepCopy(child));
+    }
+  }
 }
 function $applyNodeReplacement(node) {
   const editor = getActiveEditor();
@@ -34440,13 +34855,15 @@ function $updateDOMBlockCursorElement(editor, rootElement, nextSelection) {
       }
     }
     if (isBlockCursor) {
-      const elementDOM = $getDOMSlot(elementNode, editor.getElementByKey(elementNode.__key), editor).element;
+      const slot = $getDOMSlot(elementNode, editor.getElementByKey(elementNode.__key), editor);
+      const elementDOM = slot.element;
       if (blockCursorElement === null) {
         editor._blockCursorElement = blockCursorElement = $createBlockCursorElement(editor._config);
       }
       rootElement.style.caretColor = "transparent";
       if (insertBeforeElement === null) {
-        elementDOM.appendChild(blockCursorElement);
+        const before = slot.before !== null && slot.before.parentNode === elementDOM ? slot.before : null;
+        elementDOM.insertBefore(blockCursorElement, before);
       } else {
         elementDOM.insertBefore(blockCursorElement, insertBeforeElement);
       }
@@ -34628,6 +35045,16 @@ function getComposedEventTarget(event) {
   }
   return target;
 }
+var ARGUMENTS_CHUNK = 8192;
+function $appendAll(parent, nodes) {
+  if (nodes.length <= ARGUMENTS_CHUNK) {
+    parent.append(...nodes);
+    return;
+  }
+  for (let i2 = 0; i2 < nodes.length; i2 += ARGUMENTS_CHUNK) {
+    parent.append(...nodes.slice(i2, i2 + ARGUMENTS_CHUNK));
+  }
+}
 function $splitNode(node, offset) {
   let startNode = node.getChildAtIndex(offset);
   if (startNode == null) {
@@ -34649,7 +35076,7 @@ function $splitNode(node, offset) {
     } else {
       const [leftTree2, rightTree2, newParent] = recurse(parent);
       const nextSiblings = currentNode.getNextSiblings();
-      newParent.append(nodeToMove, ...nextSiblings);
+      $appendAll(newParent, [nodeToMove, ...nextSiblings]);
       return [leftTree2, rightTree2, nodeToMove];
     }
   };
@@ -34674,7 +35101,7 @@ function isDOMNode(x2) {
 function isDocumentFragment(x2) {
   return isDOMNode(x2) && x2.nodeType === DOM_DOCUMENT_FRAGMENT_TYPE;
 }
-var INLINE_TAG_RE = /^(a|abbr|acronym|b|cite|code|del|em|i|ins|kbd|label|mark|output|q|ruby|s|samp|span|strong|sub|sup|time|u|tt|var|#text)$/i;
+var INLINE_TAG_RE = /^(a|abbr|acronym|b|bdi|bdo|big|cite|code|data|del|dfn|em|font|i|ins|kbd|label|mark|nobr|output|q|ruby|s|samp|small|span|strike|strong|sub|sup|time|u|tt|var|#text)$/i;
 function isInlineDomNode(node) {
   return isHTMLElement(node) && node.style.display.startsWith("inline") ? true : INLINE_TAG_RE.test(node.nodeName);
 }
@@ -34742,6 +35169,62 @@ function $isElementDOMSlot(slot) {
 function $getDOMTextNode(node, dom, editor = $getEditor()) {
   const slot = $getDOMSlot(node, dom, editor);
   return getDOMTextNode(slot.element);
+}
+var cachedSelectedKeys = /* @__PURE__ */ new WeakMap();
+function $isKeyInSelectionNodes(selection, key) {
+  const nodes = selection.getNodes();
+  if (nodes === selection.getCachedNodes()) {
+    let keys = cachedSelectedKeys.get(nodes);
+    if (keys === null) {
+      keys = new Set(nodes.map((node) => node.__key));
+      cachedSelectedKeys.set(nodes, keys);
+    } else if (keys === void 0) {
+      cachedSelectedKeys.set(nodes, null);
+    }
+    if (keys) {
+      return keys.has(key);
+    }
+  }
+  return nodes.some((node) => node.__key === key);
+}
+var textInsideCache = /* @__PURE__ */ new WeakMap();
+function $getTextInsideCache() {
+  let editorState = getActiveEditorState();
+  if (!editorState._readOnly) {
+    const editor = internalGetActiveEditor();
+    if (editor === null || editor._pendingEditorState !== editorState || editor._dirtyType !== NO_DIRTY_NODES || !editor._editorState._readOnly) {
+      return exportMemo !== null && exportMemo.editorState === editorState ? exportMemo.holds : null;
+    }
+    editorState = editor._editorState;
+  }
+  let cache = textInsideCache.get(editorState);
+  if (cache === void 0) {
+    cache = /* @__PURE__ */ new Map();
+    textInsideCache.set(editorState, cache);
+  }
+  return cache;
+}
+var exportMemo = null;
+var exportWalk = false;
+function INTERNAL_$withExportMemo(f2) {
+  if (exportWalk) {
+    return f2();
+  }
+  const editorState = internalGetActiveEditorState();
+  exportWalk = true;
+  exportMemo = editorState !== null && !editorState._readOnly ? {
+    editorState,
+    holds: /* @__PURE__ */ new Map()
+  } : null;
+  try {
+    return f2();
+  } finally {
+    exportWalk = false;
+    exportMemo = null;
+  }
+}
+function internalStopExportMemo() {
+  exportMemo = null;
 }
 var cachedNodeMaps = /* @__PURE__ */ new WeakMap();
 var EMPTY_TYPE_TO_NODE_MAP = /* @__PURE__ */ new Map();
@@ -34834,7 +35317,10 @@ function isDOMUnmanaged(elementDom) {
 }
 function $markSlotEditable(element, editor = $getEditor()) {
   const editable = editor.isEditable();
-  element.contentEditable = editable ? "true" : "false";
+  const value = editable ? "true" : "false";
+  if (element.getAttribute("contenteditable") !== value) {
+    element.contentEditable = value;
+  }
   if (editable) {
     element.__lexicalEditor = editor;
   } else {
@@ -35711,6 +36197,37 @@ var EditorState = class _EditorState {
    * @internal
    */
   _movedNodes;
+  /**
+   * Text nodes a split made during the update (see TextNode#splitText),
+   * keyed by the previous node map like `_movedNodes`: for each, the node it
+   * was split from and the offset in that node's text where it starts (a
+   * part of such a part counts from the node the first split cut). Recorded
+   * only while the editor records text edits (`_recordTextEdits`): the Yjs 14
+   * binding uses it to keep the characters of the part that Lexical's
+   * normalization merged into another node.
+   * @internal
+   */
+  _splitNodes;
+  /**
+   * The changes of text nodes' text during the update, in order (see
+   * TextEditRecord), keyed by the previous node map like `_movedNodes`:
+   * - TextNode#spliceText, with its exact offsets, as the selection's text
+   *   insertion and removal make it, and the nodes the selection removes
+   *   whole;
+   * - the splits and merges of text nodes;
+   * - text moved between two nodes and text remade in a node of another
+   *   type, where the code that does it says so (text entities);
+   * - any other setTextContent, with the text before and after;
+   * - every node inserted into or removed from an element's children, with
+   *   where, so that a node swapped for another (as transforms do) is seen
+   *   where it was.
+   * Recorded only while the editor records text edits (`_recordTextEdits`):
+   * the Yjs 14 binding writes these edits rather than a diff of the old and
+   * new text, which cannot tell where an insert or delete next to equal text
+   * was made.
+   * @internal
+   */
+  _textEdits;
   _selection;
   _flushSync;
   _readOnly;
@@ -35726,6 +36243,8 @@ var EditorState = class _EditorState {
   constructor(nodeMap, selection = null, slotsUsed = false) {
     this._nodeMap = nodeMap;
     this._movedNodes = null;
+    this._splitNodes = null;
+    this._textEdits = null;
     this._selection = selection || null;
     this._flushSync = false;
     this._readOnly = false;
@@ -35744,6 +36263,15 @@ var EditorState = class _EditorState {
     editorState._parsed = this._parsed;
     return editorState;
   }
+  // The options overloads come first so that the last one, which type helpers
+  // such as `Parameters` resolve to, is still the boolean one.
+  /**
+   * This document's JSON, with its nodes exported with `options.editor`
+   * active (by default, the editor of the read or update it is called in, if
+   * any), in the compact form when `options.compact` is true and
+   * otherwise in the legacy form.
+   * @param options - The form and the editor to export with.
+   */
   /**
    * This document's JSON, in the legacy form that writes every property.
    *
@@ -35756,6 +36284,11 @@ var EditorState = class _EditorState {
    * A nested editor still follows the document containing it, because
    * {@link LexicalEditor.toJSON} passes the enclosing form on explicitly
    * rather than leaving it to be picked up here.
+   *
+   * An EditorState does not know its editor. Its nodes are exported with the
+   * editor of the read or update it is called in, if any: outside one, a node
+   * whose exportJSON calls $getEditor() needs {@link LexicalEditor.toJSON} or
+   * `editorState.toJSON({editor})`.
    */
   /**
    * @param compact Write the compact form, which omits from every node the
@@ -35763,25 +36296,20 @@ var EditorState = class _EditorState {
    *   than through an enclosing {@link $withCompactExport} is what lets the
    *   return type say which shape it is.
    */
-  toJSON(compact) {
-    return $withCompactExport(typeof compact === "boolean" && compact, () => readEditorState(null, this, () => ({
-      root: $exportNodeToJSON($getRoot())
-    })));
+  toJSON(compactOrOptions) {
+    const options = typeof compactOrOptions === "object" && compactOrOptions !== null ? compactOrOptions : null;
+    const compact = options ? options.compact === true : compactOrOptions === true;
+    const editor = options ? options.editor : void 0;
+    return $withCompactExport(compact, () => readEditorState(
+      // Without one given, the active editor stays active.
+      editor || internalGetActiveEditor(),
+      this,
+      () => INTERNAL_$withExportMemo(() => ({
+        root: $exportNodeToJSON($getRoot())
+      }))
+    ));
   }
 };
-var HISTORIC_TAG = "historic";
-var HISTORY_PUSH_TAG = "history-push";
-var HISTORY_MERGE_TAG = "history-merge";
-var PASTE_TAG = "paste";
-var CUT_TAG = "cut";
-var COLLABORATION_TAG = "collaboration";
-var SKIP_COLLAB_TAG = "skip-collab";
-var SKIP_SCROLL_INTO_VIEW_TAG = "skip-scroll-into-view";
-var SKIP_DOM_SELECTION_TAG = "skip-dom-selection";
-var SKIP_SELECTION_FOCUS_TAG = "skip-selection-focus";
-var FOCUS_TAG = "focus";
-var COMPOSITION_START_TAG = "composition-start";
-var COMPOSITION_END_TAG = "composition-end";
 var ArtificialNode__DO_NOT_USE = class extends ElementNode {
   $config() {
     return this.config("artificial", {
@@ -35866,6 +36394,7 @@ function isLastChildInBlockNode(node) {
 function isWhitespaceDomTextNode(node) {
   return isDOMTextNode(node) && /^( |\t|\r?\n)+$/.test(node.textContent || "");
 }
+var unrecognizedReadModeWarning = /* @__PURE__ */ warnOnlyOnce(`editor.read() was called with a first argument that is not a read mode, so it read the editor's committed state without flushing pending updates. Pass one of 'force-commit', 'pending' or 'latest', or a state of this editor.`);
 function createInputState() {
   return {
     collapsedSelectionFormat: {
@@ -36147,6 +36676,13 @@ var LexicalEditor = class {
    * shifted siblings. Once enabled, persists for the lifetime of this editor.
    */
   _recordNodeMoves;
+  /**
+   * @internal Enabled by the Yjs 14 binding (`@lexical/y`) while it is bound:
+   * every update records its text splits and text edits (see
+   * EditorState#_splitNodes and EditorState#_textEdits). Off by default, so
+   * an editor without that binding records nothing.
+   */
+  _recordTextEdits;
   /** @internal */
   _parentEditor;
   /** @internal */
@@ -36157,6 +36693,12 @@ var LexicalEditor = class {
   _pendingEditorState;
   /** @internal */
   _compositionKey;
+  /**
+   * @internal The composition key for which an update tagged
+   * DEFER_COMPOSITION_MERGE_TAG held back a text merge; merges stay held back
+   * until the composition key changes.
+   */
+  _compositionMergeHeld;
   /** @internal */
   _deferred;
   /** @internal */
@@ -36208,7 +36750,7 @@ var LexicalEditor = class {
   /** @internal */
   _blockCursorElement;
   /**
-   * @internal @experimental
+   * @internal
    *
    * Latches to `true` the first time {@link $setSlot} runs in this
    * editor. Gates the commit-time slot-containment clamp so editors that never
@@ -36234,6 +36776,7 @@ var LexicalEditor = class {
     this._editorState = editorState;
     this._pendingEditorState = null;
     this._compositionKey = null;
+    this._compositionMergeHeld = null;
     this._deferred = [];
     this._keyToDOMMap = new GenMap();
     this._updates = [];
@@ -36266,6 +36809,7 @@ var LexicalEditor = class {
     this._editable = editable;
     this._headless = parentEditor !== null && parentEditor._headless;
     this._recordNodeMoves = false;
+    this._recordTextEdits = false;
     this._window = null;
     this._blockCursorElement = null;
     this._slotsUsed = false;
@@ -36709,18 +37253,43 @@ var LexicalEditor = class {
    * @param callbackFn - A function that has access to read-only editor state.
    */
   /**
+   * Reads `editorState` with this editor active, without flushing anything:
+   * use it for a state of this editor that is not its current one, such as
+   * the `editorState` and `prevEditorState` an update listener receives. Node
+   * methods called in the read can use `$getEditor()`.
+   *
+   * Releases before this overload read the editor's current state instead of
+   * `editorState` (or throw, on the oldest). Code that may run on such a
+   * release (a library whose peer range includes one) should use
+   * `editorState.read(callbackFn, {editor})` instead.
+   * @param editorState - The state to read, one of this editor's.
+   * @param callbackFn - A function that has access to read-only editor state.
+   */
+  /**
    * Executes a read of the editor's state in the given `mode`, with the editor
    * context available. See {@link EditorReadMode} for the available modes.
    * @param mode - Which editor state to read and whether to flush first.
    * @param callbackFn - A function that has access to read-only editor state.
    */
   read(...args) {
-    const [mode, callbackFn] = args.length === 1 ? ["force-commit", args[0]] : args;
+    const [modeOrState, callbackFn] = args.length === 1 ? ["force-commit", args[0]] : args;
+    if ($isEditorState(modeOrState)) {
+      return modeOrState.read(callbackFn, {
+        editor: this
+      });
+    }
+    const mode = modeOrState;
+    if (mode !== "force-commit" && mode !== "pending" && mode !== "latest") {
+      if (!(typeof mode !== "object" || mode === null)) {
+        formatDevErrorMessage2(`editor.read: the first argument is an object but not an EditorState from the lexical package used by this editor`);
+      }
+      unrecognizedReadModeWarning();
+    }
     if (mode === "force-commit") {
       if (!isDispatchingCommitListeners(this)) {
         $commitPendingUpdates(this);
       } else if (this._pendingEditorState !== null) {
-        console.warn(`editor.read() was called while the editor was notifying listeners of a commit, and a listener had started another update. That update was not committed early, so that listeners observe commits in order, and the read observed the state being committed. Inside listeners, read with editor.getEditorState().read(fn, {editor}) or editor.read('latest', fn) instead.`);
+        console.warn(`editor.read() was called while the editor was notifying listeners of a commit, and a listener had started another update. That update was not committed early, so that listeners observe commits in order, and the read observed the state being committed. Inside listeners, read with editor.read(editorState, fn) or editor.read('latest', fn) instead.`);
       }
     }
     const editorState = mode === "pending" ? this._pendingEditorState || this._editorState : this.getEditorState();
@@ -36824,13 +37393,17 @@ var LexicalEditor = class {
    *
    * The form is passed on explicitly rather than picked up by the call below:
    * `EditorState.toJSON()` with no argument always writes the legacy form, so
-   * that its return type is true of what it returns.
+   * that its return type is true of what it returns. The state is read with
+   * this editor active, so its nodes' exportJSON can call $getEditor().
    *
    * @returns A JSON-serializable javascript object
    */
   toJSON() {
     return {
-      editorState: this._editorState.toJSON($isCompactExport())
+      editorState: this._editorState.toJSON({
+        compact: $isCompactExport(),
+        editor: this
+      })
     };
   }
 };
@@ -36933,6 +37506,10 @@ var editorsWithPendingCascadeReset = /* @__PURE__ */ new Set();
 var editorsWithPendingSelectionChange = /* @__PURE__ */ new Set();
 var editorsDispatchingCommitListeners = /* @__PURE__ */ new Set();
 var infiniteTransformCount = 0;
+var pendingStatesSkippingTransforms = /* @__PURE__ */ new WeakSet();
+function isPendingStateSkippingTransforms(state) {
+  return pendingStatesSkippingTransforms.has(state);
+}
 var observerOptions = {
   characterData: true,
   childList: true,
@@ -37013,6 +37590,9 @@ function internalGetActiveEditor() {
   return activeEditor;
 }
 function internalGetActiveEditorState() {
+  return activeEditorState;
+}
+function INTERNAL_getActiveEditorState() {
   return activeEditorState;
 }
 function $applyTransforms(editor, node, transformsCache) {
@@ -37299,6 +37879,7 @@ function $commitPendingUpdatesImpl(editor, recoveryEditorState) {
   }
   if (!pendingEditorState._readOnly) {
     pendingEditorState._readOnly = true;
+    pendingStatesSkippingTransforms.delete(pendingEditorState);
     {
       handleDEVOnlyPendingUpdateGuarantees(pendingEditorState);
       if ($isRangeSelection(pendingSelection)) {
@@ -37383,8 +37964,11 @@ function $commitPendingUpdatesImpl(editor, recoveryEditorState) {
   $triggerEnqueuedUpdates(editor);
 }
 function triggerTextContentListeners(editor, currentEditorState, pendingEditorState) {
-  const currentTextContent = getEditorStateTextContent(currentEditorState);
-  const latestTextContent = getEditorStateTextContent(pendingEditorState);
+  if (editor._listeners.textcontent.size === 0) {
+    return;
+  }
+  const currentTextContent = getEditorStateTextContent(currentEditorState, editor);
+  const latestTextContent = getEditorStateTextContent(pendingEditorState, editor);
   if (currentTextContent !== latestTextContent) {
     triggerListeners("textcontent", editor, true, latestTextContent);
   }
@@ -37603,6 +38187,38 @@ function $flushSyncAfterUpdate() {
   errorOnReadOnly();
   editorState._flushSync = true;
 }
+function $discardPendingUpdate(editor, queuedBefore) {
+  const committedEditorState = editor._editorState;
+  editor._pendingEditorState = committedEditorState;
+  const selection = committedEditorState._selection;
+  editor._lastNotifiedSelection = selection === null ? null : selection.clone();
+  editor._dirtyType = FULL_RECONCILE;
+  editor._cloneNotNeeded.clear();
+  editor._dirtyLeaves = /* @__PURE__ */ new Set();
+  editor._dirtyElements.clear();
+  const updates = editor._updates;
+  let kept = 0;
+  for (const update of updates) {
+    if (queuedBefore !== null && queuedBefore.has(update)) {
+      updates[kept++] = update;
+    }
+  }
+  updates.length = kept;
+}
+function $clampTextPoints(pendingSelection, pendingNodeMap) {
+  const anchorNode = pendingNodeMap.get(pendingSelection.anchor.key);
+  const focusNode = pendingNodeMap.get(pendingSelection.focus.key);
+  for (const [point, node] of [[pendingSelection.anchor, anchorNode], [pendingSelection.focus, focusNode]]) {
+    if (node !== void 0 && point.type === "text" && $isTextNode(node)) {
+      const size = node.getTextContentSize();
+      if (point.offset > size) {
+        point.set(point.key, size, "text");
+      } else if (point.offset < 0) {
+        point.set(point.key, 0, "text");
+      }
+    }
+  }
+}
 function $beginUpdate(editor, updateFn, options, skipCommit = false) {
   const updateTags = editor._updateTags;
   let onUpdate;
@@ -37625,6 +38241,7 @@ function $beginUpdate(editor, updateFn, options, skipCommit = false) {
     editorStateWasCloned = true;
   }
   pendingEditorState._flushSync = discrete;
+  const queuedBefore = editor._updates.length === 0 ? null : new Set(editor._updates);
   const previousActiveEditorState = activeEditorState;
   const previousReadOnlyMode = isReadOnlyMode;
   const previousActiveEditor = activeEditor;
@@ -37649,6 +38266,12 @@ function $beginUpdate(editor, updateFn, options, skipCommit = false) {
     const startingCompositionKey = editor._compositionKey;
     updateFn();
     skipTransforms = $processNestedUpdates(editor, skipTransforms);
+    if (skipTransforms) {
+      pendingStatesSkippingTransforms.add(pendingEditorState);
+    }
+    if ($isRangeSelection(pendingEditorState._selection)) {
+      $clampTextPoints(pendingEditorState._selection, pendingEditorState._nodeMap);
+    }
     applySelectionTransforms(pendingEditorState, editor);
     if (editor._dirtyType !== NO_DIRTY_NODES) {
       if (skipTransforms) {
@@ -37671,28 +38294,51 @@ function $beginUpdate(editor, updateFn, options, skipCommit = false) {
       const pendingNodeMap = pendingEditorState._nodeMap;
       const anchorKey = pendingSelection.anchor.key;
       const focusKey = pendingSelection.focus.key;
-      if (pendingNodeMap.get(anchorKey) === void 0 || pendingNodeMap.get(focusKey) === void 0) {
+      const anchorNode = pendingNodeMap.get(anchorKey);
+      const focusNode = pendingNodeMap.get(focusKey);
+      if (anchorNode === void 0 || focusNode === void 0) {
         {
           formatDevErrorMessage2(`updateEditor: selection has been lost because the previously selected nodes have been removed and selection wasn't moved to another node. Ensure selection changes after removing/replacing a selected node.`);
         }
       }
+      $clampTextPoints(pendingSelection, pendingNodeMap);
     } else if ($isNodeSelection(pendingSelection)) {
       if (pendingSelection._nodes.size === 0) {
         pendingEditorState._selection = null;
       }
     }
   } catch (error) {
-    if (error instanceof Error) {
-      editor._onError(error);
+    if (!editorStateWasCloned && previousActiveEditorState === pendingEditorState) {
+      throw error;
     }
-    editor._pendingEditorState = currentEditorState;
-    const selection = currentEditorState._selection;
-    editor._lastNotifiedSelection = selection === null ? null : selection.clone();
-    editor._dirtyType = FULL_RECONCILE;
-    editor._cloneNotNeeded.clear();
-    editor._dirtyLeaves = /* @__PURE__ */ new Set();
-    editor._dirtyElements.clear();
-    $commitPendingUpdates(editor);
+    $discardPendingUpdate(editor, queuedBefore);
+    let rethrown = null;
+    try {
+      if (error instanceof Error) {
+        editor._onError(error);
+      }
+    } catch (reportedError) {
+      rethrown = {
+        error: reportedError
+      };
+    }
+    try {
+      $commitPendingUpdates(editor);
+    } catch (commitError) {
+      scheduleMicroTask(() => $triggerEnqueuedUpdates(editor));
+      if (rethrown === null) {
+        throw commitError;
+      }
+      if (commitError instanceof Error) {
+        try {
+          editor._onError(commitError);
+        } catch (_e) {
+        }
+      }
+    }
+    if (rethrown !== null) {
+      throw rethrown.error;
+    }
     return;
   } finally {
     activeEditorState = previousActiveEditorState;
@@ -38596,6 +39242,9 @@ function $handleInput(event) {
   const selection = $getSelection();
   const data = event.data;
   const targetRange = getTargetRange(event);
+  if (event.inputType === "deleteCompositionText") {
+    inputState.hadOrphanedCompositionEvents = false;
+  }
   let handled = false;
   let rerenderText = false;
   if (data != null && $isRangeSelection(selection)) {
@@ -38704,7 +39353,9 @@ function $cleanupComposedSubclass(compositionKey) {
     return;
   }
   const composedNode = $getNodeByKey(compositionKey);
-  if (!$isTextNode(composedNode) || composedNode.getType() === "text" || $isTokenOrSegmented(composedNode) || !composedNode.isAttached()) {
+  if (!$isTextNode(composedNode) || // Exactly TextNode, which needs no replacing
+  // eslint-disable-next-line @lexical/internal/no-constant-node-type-comparison
+  composedNode.getType() === "text" || $isTokenOrSegmented(composedNode) || !composedNode.isAttached()) {
     return;
   }
   const sel3 = $getSelection();
@@ -38776,7 +39427,7 @@ function onCompositionEnd(event, editor) {
 function onKeyDown(event, editor) {
   const inputState = editor._inputState;
   if (IS_IOS) {
-    inputState.isShiftKeyDown = event.key === "Shift" || inputState.isShiftKeyDown && event.shiftKey && event.key !== "CapsLock";
+    inputState.isShiftKeyDown = event.key === "Shift" || inputState.isShiftKeyDown && event.shiftKey && event.key === "Enter";
   }
   inputState.lastKeyDownTimeStamp = event.timeStamp;
   inputState.lastKeyCode = event.key;
@@ -39445,6 +40096,8 @@ function $insertText(selection, text, preparingComposition) {
         const replacement = $createTextNode(anchorNode.getTextContent());
         replacement.setFormat(format);
         replacement.setStyle(style);
+        replacement.setDetail(anchorNode.getDetail());
+        $carryNodeState(anchorNode, replacement);
         const isCurrentSelection = $getSelection() === selection;
         anchorNode.replace(replacement);
         selection.setTextNodeRange(replacement, offset, replacement, offset);
@@ -39480,6 +40133,8 @@ function $insertText(selection, text, preparingComposition) {
     const newNode = $createTextNode(text);
     newNode.setFormat(format);
     newNode.setStyle(style);
+    $recordDeleted(anchorNode);
+    $recordTextInserted(newNode);
     anchorNode.replace(newNode);
     newNode.select();
     return;
@@ -39487,11 +40142,8 @@ function $insertText(selection, text, preparingComposition) {
   if (text === "" && !preparingComposition) {
     return;
   }
-  const atStartOfInline = anchorParent.isInline() && offset === 0 && !anchorNode.__prev;
-  const atEndOfInline = anchorParent.isInline() && offset === anchorSize && !anchorNode.__next;
-  const formatDiffers = anchorNode.getFormat() !== format || anchorNode.getStyle() !== style;
-  if (atStartOfInline || atEndOfInline || formatDiffers) {
-    if (anchorNode.getTextContent() === "" && !atStartOfInline && !atEndOfInline) {
+  if (anchorNode.getFormat() !== format || anchorNode.getStyle() !== style) {
+    if (anchorNode.getTextContent() === "") {
       anchorNode.setFormat(format);
       anchorNode.setStyle(style);
     } else {
@@ -39511,10 +40163,11 @@ function $insertTextAtPoint(selection, text, format, style) {
   }
   const offset = selection.anchor.offset;
   const textNode = $createTextNode(text).setFormat(format).setStyle(style);
+  $recordTextInserted(textNode);
   const parent = anchorNode.getParentOrThrow();
   const before = offset === 0;
   const atBoundary = before || offset === anchorNode.getTextContentSize();
-  if (atBoundary && parent.isInline() && !(before ? anchorNode.__prev : anchorNode.__next)) {
+  if (atBoundary && parent.isInline() && !(before ? anchorNode.__prev : anchorNode.__next) && !(before ? parent.canInsertTextBefore() : parent.canInsertTextAfter())) {
     $getSiblingCaret(parent, before ? "previous" : "next").insert(textNode);
   } else {
     const origin = atBoundary ? anchorNode : anchorNode.splitText(offset)[0];
@@ -39962,7 +40615,7 @@ var RangeSelection = class _RangeSelection {
         return redirected.insertNodes(nodes);
       }
     }
-    if (this.anchor.type === "element" && $isRootOrShadowRoot(anchorNode)) {
+    if (this.anchor.type === "element" && $isBlockContainer(anchorNode)) {
       const blocksParent2 = $wrapInlineNodes(nodes);
       const nodeToSelect2 = blocksParent2.getLastDescendant();
       anchorNode.splice(this.anchor.offset, 0, blocksParent2.getChildren());
@@ -40008,7 +40661,7 @@ var RangeSelection = class _RangeSelection {
       }
       return;
     }
-    if ($isElementNode(firstBlock) && ($getSlotHostKey(firstBlock) !== null || !firstBlock.isParentRequired() && !$isRootOrShadowRoot(firstBlock.getParentOrThrow()))) {
+    if ($isElementNode(firstBlock) && ($getSlotHostKey(firstBlock) !== null || !firstBlock.isParentRequired() && !$isBlockContainer(firstBlock.getParentOrThrow()))) {
       const [, index] = $removeTextAndSplitBlock(this);
       const inlineNodes = $extractInlineFromBlocks(nodes);
       firstBlock.splice(index, 0, inlineNodes);
@@ -40037,7 +40690,7 @@ var RangeSelection = class _RangeSelection {
       if (!$isElementNode(firstBlock)) {
         formatDevErrorMessage2(`Expected node ${firstNode.constructor.name} of type ${firstNode.getType()} to have a block ElementNode ancestor`);
       }
-      firstBlock.append(...firstToInsert.getChildren());
+      $appendAll(firstBlock, firstToInsert.getChildren());
       firstToInsert = blocks[1];
     }
     if (firstToInsert) {
@@ -40050,7 +40703,7 @@ var RangeSelection = class _RangeSelection {
     const insertSelection = nodeToSelect.selectEnd();
     if (insertedParagraph) {
       if ($isElementNode(lastInsertedBlock) && (insertedParagraph.canMergeWhenEmpty() || INTERNAL_$isBlock(lastToInsert))) {
-        lastInsertedBlock.append(...insertedParagraph.getChildren());
+        $appendAll(lastInsertedBlock, insertedParagraph.getChildren());
         insertedParagraph.remove();
       } else if (insertedParagraph.isEmpty()) {
         insertedParagraph.remove();
@@ -40077,7 +40730,7 @@ var RangeSelection = class _RangeSelection {
       this.removeText();
     }
     const anchorNode = this.anchor.getNode();
-    if (this.anchor.type === "element" && $isRootOrShadowRoot(anchorNode)) {
+    if (this.anchor.type === "element" && $isBlockContainer(anchorNode)) {
       const paragraph = $createParagraphNode();
       anchorNode.splice(this.anchor.offset, 0, [paragraph]);
       paragraph.select();
@@ -40095,7 +40748,7 @@ var RangeSelection = class _RangeSelection {
     const nodesToInsert = firstToAppend ? [firstToAppend, ...firstToAppend.getNextSiblings()] : [];
     const newBlock = block.insertNewAfter(this, false);
     if (newBlock) {
-      newBlock.append(...nodesToInsert);
+      $appendAll(newBlock, nodesToInsert);
       newBlock.selectStart();
       return newBlock;
     }
@@ -41321,7 +41974,7 @@ function $getElementPointScrollTarget(editor, slotElement, offset) {
 function $updateDOMSelection(prevSelection, nextSelection, editor, domSelection, tags, rootElement) {
   const rootForActive = rootElement.getRootNode();
   const activeElement = isDOMDocumentNode(rootForActive) || isDOMShadowRoot(rootForActive) ? getActiveElementDeep(rootForActive) : null;
-  if (tags.has(COLLABORATION_TAG) && activeElement !== rootElement || activeElement !== null && $isSelectionCapturedInDecoratorInput(activeElement, activeElement)) {
+  if (tags.has(COLLABORATION_TAG) && !isEditorFocusHost(editor, rootElement, activeElement) || activeElement !== null && $isSelectionCapturedInDecoratorInput(activeElement, activeElement)) {
     return;
   }
   const currentPoints = getDOMSelectionPoints(domSelection, rootElement);
@@ -41407,8 +42060,10 @@ function $updateDOMSelection(prevSelection, nextSelection, editor, domSelection,
   // restore / selection mutation above, which can become stale (e.g. when
   // setting the DOM selection focuses the contentEditable as a side effect).
   // Shallow is sufficient here for the same reason as the Firefox branch
-  // above: the equality check doesn't cross the shadow boundary.
-  rootElement === getActiveElement(rootElement)) {
+  // above: the containment check doesn't cross the shadow boundary. A caret
+  // in a named slot or another editable island focuses that island, not the
+  // root.
+  isEditorFocusHost(editor, rootElement, getActiveElement(rootElement))) {
     const selectionTarget = $isRangeSelection(nextSelection) && nextSelection.anchor.type === "element" ? $getElementPointScrollTarget(editor, nextAnchorNode, nextAnchorOffset) : getCurrentRange();
     if (selectionTarget !== null) {
       let selectionRect;
@@ -41468,7 +42123,9 @@ function $extractInlineFromBlocks(nodes) {
     }
     if (($isElementNode(node) || $isDecoratorNode(node)) && !node.isInline()) {
       if ($isElementNode(node)) {
-        inlineNodes.push(...$extractInlineFromBlocks(node.getChildren()));
+        for (const inline of $extractInlineFromBlocks(node.getChildren())) {
+          inlineNodes.push(inline);
+        }
       }
       continue;
     }
@@ -41525,7 +42182,7 @@ function $splitNodeAtPoint(node, offset, stopAtUnsplittableNode = false) {
     const insertPoint = new RangeSelection($createPoint(node.__key, offset, "element"), $createPoint(node.__key, offset, "element"), 0, "");
     const newElement = node.insertNewAfter(insertPoint);
     if (newElement) {
-      newElement.append(firstToAppend, ...firstToAppend.getNextSiblings());
+      $appendAll(newElement, [firstToAppend, ...firstToAppend.getNextSiblings()]);
     } else if (stopAtUnsplittableNode) {
       return [node, offset];
     }
@@ -41698,8 +42355,11 @@ function $linkSiblings(writableParent, writablePrevious, writableNext) {
     writableNext.__prev = previousKey;
   }
 }
-function $recordNodeMove(node) {
+function $recordNodeMove(node, parent) {
   const editor = getActiveEditor();
+  if (editor._recordTextEdits) {
+    $textEditLog(editor).push(["detach", node.__key, parent.__key]);
+  }
   if (!editor._recordNodeMoves) {
     return;
   }
@@ -41730,6 +42390,10 @@ function $insertNodeBetween(writableParent, writableNode, writablePrevious, writ
   writableNode.__prev = writablePrevious === null ? null : writablePrevious.__key;
   writableNode.__next = writableNext === null ? null : writableNext.__key;
   writableNode.__parent = writableParent.__key;
+  const editor = getActiveEditor();
+  if (editor._recordTextEdits) {
+    $textEditLog(editor).push(["attach", key, writableParent.__key, writableNode.__prev, writableNode.__next, $isTextNode(writableNode) ? writableNode.__text : null]);
+  }
 }
 function $detachNode(writableNode) {
   if (!($getSlotHostKey(writableNode) === null)) {
@@ -41738,7 +42402,7 @@ function $detachNode(writableNode) {
   const parent = writableNode.getParent();
   if (parent !== null) {
     const writableParent = parent.getWritable();
-    $recordNodeMove(writableNode);
+    $recordNodeMove(writableNode, writableParent);
     const previous = writableNode.getPreviousSibling();
     const next = writableNode.getNextSibling();
     $linkSiblings(writableParent, previous && previous.getWritable(), next && next.getWritable());
@@ -41764,7 +42428,7 @@ function $detachSiblingRange(writableParent, first, count, before) {
   $linkSiblings(writableParent, previous, next);
   writableParent.__size -= nodes.length;
   return nodes.map((writable) => {
-    $recordNodeMove(writable);
+    $recordNodeMove(writable, writableParent);
     writable.__prev = null;
     writable.__next = null;
     writable.__parent = null;
@@ -42467,8 +43131,7 @@ var TextPointCaretSliceImpl = class {
       }
     } = this;
     const [indexStart, indexEnd] = this.getSliceIndices();
-    const text = origin.getTextContent();
-    return $getTextPointCaret(origin.setTextContent(text.slice(0, indexStart) + text.slice(indexEnd)), direction, indexStart);
+    return $getTextPointCaret($setTextContentSpliced(origin, indexStart, indexEnd - indexStart, ""), direction, indexStart);
   }
 };
 function $getSliceFromTextPointCaret(caret, anchorOrFocus) {
@@ -42550,34 +43213,86 @@ function $comparePointCaretNext(a2, b2) {
 }
 function $getCommonAncestorAcrossSlots(a2, b2) {
   const aPath = /* @__PURE__ */ new Map();
-  for (let child = null, node = a2; node !== null; child = node, node = $getParentAcrossSlots(node)) {
+  for (let child = null, node = a2.getLatest(); node !== null; child = node, node = $getParentAcrossSlots(node)) {
     aPath.set(node.getKey(), child);
   }
-  for (let child = null, node = b2; node !== null; child = node, node = $getParentAcrossSlots(node)) {
+  for (let child = null, node = b2.getLatest(); node !== null; child = node, node = $getParentAcrossSlots(node)) {
     const aChild = aPath.get(node.getKey());
     if (aChild === void 0) {
       continue;
     }
-    const commonAncestor = node.getLatest();
-    return aChild === null ? child === null ? {
-      commonAncestor,
-      type: "same"
-    } : {
-      b: child,
-      commonAncestor,
-      type: "ancestor"
-    } : child === null ? {
-      a: aChild,
-      commonAncestor,
-      type: "descendant"
-    } : {
-      a: aChild,
-      b: child,
-      commonAncestor,
-      type: "branch"
-    };
+    if (aChild === null) {
+      if (child === null) {
+        return {
+          commonAncestor: a2.getLatest(),
+          type: "same"
+        };
+      }
+      const link = $getLinkTo(child, a2);
+      if (link !== null) {
+        const [commonAncestor, bSlot] = link;
+        return bSlot === null ? {
+          commonAncestor,
+          type: "ancestor"
+        } : {
+          b: child,
+          bSlot,
+          commonAncestor,
+          type: "slot-ancestor"
+        };
+      }
+    } else if (child === null) {
+      const link = $getLinkTo(aChild, b2);
+      if (link !== null) {
+        const [commonAncestor, aSlot] = link;
+        return aSlot === null ? {
+          commonAncestor,
+          type: "descendant"
+        } : {
+          a: aChild,
+          aSlot,
+          commonAncestor,
+          type: "slot-descendant"
+        };
+      }
+    } else {
+      const aParent = aChild.getParent();
+      const bParent = child.getParent();
+      if (aParent !== null && bParent !== null) {
+        return {
+          a: aChild,
+          b: child,
+          commonAncestor: aParent,
+          type: "branch"
+        };
+      }
+      const host = aParent || bParent || $getSlotHost(aChild);
+      if (host !== null) {
+        return {
+          a: aChild,
+          aSlot: aParent ? null : $getSlotNameWithinHost(aChild),
+          b: child,
+          bSlot: bParent ? null : $getSlotNameWithinHost(child),
+          commonAncestor: host,
+          type: "slot-branch"
+        };
+      }
+    }
+    {
+      formatDevErrorMessage2(`$getCommonAncestorAcrossSlots: no parent or slot link from ${(aChild || child || node).getKey()} to ${node.getKey()}`);
+    }
+    break;
   }
   return null;
+}
+function $getLinkTo(child, target) {
+  const parent = child.getParent();
+  if (parent !== null) {
+    return $isSameNode(target, parent) ? [parent, null] : null;
+  }
+  const host = $getSlotHost(child);
+  const name = $getSlotNameWithinHost(child);
+  return host !== null && name !== null && $isSameNode(target, host) ? [host, name] : null;
 }
 function $getParentAcrossSlots(node) {
   return node.getParent() || $getSlotHost(node);
@@ -42591,20 +43306,28 @@ function $comparePointCaretNextAcrossSlots(a2, b2) {
     case "same":
       return $compareSameOriginCarets(a2, b2);
     case "ancestor":
-      return a2.type === "child" && $getSlotHostKey(compare.b) === null ? -1 : 1;
+      return a2.type === "child" ? -1 : 1;
     case "descendant":
-      return b2.type === "child" && $getSlotHostKey(compare.a) === null ? 1 : -1;
-    case "branch": {
-      const aSlotKey = $getSlotHostKey(compare.a) && compare.a.getKey();
-      const bSlotKey = $getSlotHostKey(compare.b) && compare.b.getKey();
-      if (aSlotKey && bSlotKey) {
-        for (const key of $getSlotMap(compare.commonAncestor).values()) {
-          if (key === aSlotKey || key === bSlotKey) {
-            return key === aSlotKey ? -1 : 1;
+      return b2.type === "child" ? 1 : -1;
+    case "branch":
+      return $getCommonAncestorResultBranchOrder(compare);
+    case "slot-ancestor":
+      return 1;
+    case "slot-descendant":
+      return -1;
+    case "slot-branch": {
+      const {
+        aSlot,
+        bSlot
+      } = compare;
+      if (aSlot !== null && bSlot !== null) {
+        for (const name of $getSlotMap(compare.commonAncestor).keys()) {
+          if (name === aSlot || name === bSlot) {
+            return name === aSlot ? -1 : 1;
           }
         }
       }
-      return aSlotKey ? -1 : bSlotKey ? 1 : compare.a.isBefore(compare.b) ? -1 : 1;
+      return aSlot !== null ? -1 : 1;
     }
   }
 }
@@ -42681,6 +43404,21 @@ function $getCommonAncestor(a2, b2) {
   }
   return null;
 }
+var LexicalWarning = class extends Error {
+  /** What happened, namespaced by the package that reports it. */
+  code;
+  /**
+   * Details for programs, documented with each code (the message is for
+   * people and may change).
+   */
+  data;
+  constructor(code, message, data) {
+    super(message);
+    this.name = "LexicalWarning";
+    this.code = code;
+    this.data = data;
+  }
+};
 // @__NO_SIDE_EFFECTS__
 function defineExtension(extension) {
   return extension;
@@ -42735,9 +43473,10 @@ function removeClassNamesFromElement(element, ...classNames) {
   }
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/lexical/dist/Lexical.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/lexical/dist/Lexical.js
 var mod2 = true ? Lexical_dev_exports : Lexical_prod_exports;
 var $addUpdateTag2 = mod2.$addUpdateTag;
+var $appendAll2 = mod2.$appendAll;
 var $applyNodeReplacement2 = mod2.$applyNodeReplacement;
 var $assumeActiveEditor2 = mod2.$assumeActiveEditor;
 var $caretFromPoint2 = mod2.$caretFromPoint;
@@ -42756,6 +43495,7 @@ var $createRangeSelection2 = mod2.$createRangeSelection;
 var $createRangeSelectionFromDom2 = mod2.$createRangeSelectionFromDom;
 var $createTabNode2 = mod2.$createTabNode;
 var $createTextNode2 = mod2.$createTextNode;
+var $deepCopy2 = mod2.$deepCopy;
 var $exportNodeJSON2 = mod2.$exportNodeJSON;
 var $extendCaretToRange2 = mod2.$extendCaretToRange;
 var $findMatchingParent2 = mod2.$findMatchingParent;
@@ -42809,6 +43549,7 @@ var $hasAncestor2 = mod2.$hasAncestor;
 var $hasUpdateTag2 = mod2.$hasUpdateTag;
 var $insertNodeToNearestRootAtCaret2 = mod2.$insertNodeToNearestRootAtCaret;
 var $insertNodes2 = mod2.$insertNodes;
+var $isBlockContainer2 = mod2.$isBlockContainer;
 var $isBlockElementNode2 = mod2.$isBlockElementNode;
 var $isBlockFullySelected2 = mod2.$isBlockFullySelected;
 var $isChildCaret2 = mod2.$isChildCaret;
@@ -42901,6 +43642,7 @@ var COPY_COMMAND2 = mod2.COPY_COMMAND;
 var CUT_COMMAND2 = mod2.CUT_COMMAND;
 var CUT_TAG2 = mod2.CUT_TAG;
 var DEFAULT_EDITOR_DOM_CONFIG2 = mod2.DEFAULT_EDITOR_DOM_CONFIG;
+var DEFER_COMPOSITION_MERGE_TAG2 = mod2.DEFER_COMPOSITION_MERGE_TAG;
 var DELETE_CHARACTER_COMMAND2 = mod2.DELETE_CHARACTER_COMMAND;
 var DELETE_LINE_COMMAND2 = mod2.DELETE_LINE_COMMAND;
 var DELETE_WORD_COMMAND2 = mod2.DELETE_WORD_COMMAND;
@@ -42924,6 +43666,11 @@ var INSERT_TAB_COMMAND2 = mod2.INSERT_TAB_COMMAND;
 var INTERNAL_$expandSelectionToWholeDocument2 = mod2.INTERNAL_$expandSelectionToWholeDocument;
 var INTERNAL_$isBlock2 = mod2.INTERNAL_$isBlock;
 var INTERNAL_$normalizeNodeStructure2 = mod2.INTERNAL_$normalizeNodeStructure;
+var INTERNAL_$recordTextMove2 = mod2.INTERNAL_$recordTextMove;
+var INTERNAL_$recordTextRetype2 = mod2.INTERNAL_$recordTextRetype;
+var INTERNAL_$withExportMemo2 = mod2.INTERNAL_$withExportMemo;
+var INTERNAL_getActiveEditorState2 = mod2.INTERNAL_getActiveEditorState;
+var INTERNAL_isInlineContent2 = mod2.INTERNAL_isInlineContent;
 var INTERNAL_isNodeStructureEnforced2 = mod2.INTERNAL_isNodeStructureEnforced;
 var INTERNAL_registerNodeStructure2 = mod2.INTERNAL_registerNodeStructure;
 var IS_ALL_FORMATTING2 = mod2.IS_ALL_FORMATTING;
@@ -42955,6 +43702,7 @@ var KEY_ESCAPE_COMMAND2 = mod2.KEY_ESCAPE_COMMAND;
 var KEY_MODIFIER_COMMAND2 = mod2.KEY_MODIFIER_COMMAND;
 var KEY_SPACE_COMMAND2 = mod2.KEY_SPACE_COMMAND;
 var KEY_TAB_COMMAND2 = mod2.KEY_TAB_COMMAND;
+var LexicalWarning2 = mod2.LexicalWarning;
 var LineBreakNode2 = mod2.LineBreakNode;
 var MOVE_TO_END2 = mod2.MOVE_TO_END;
 var MOVE_TO_START2 = mod2.MOVE_TO_START;
@@ -43035,6 +43783,7 @@ var isDOMNode2 = mod2.isDOMNode;
 var isDOMShadowRoot2 = mod2.isDOMShadowRoot;
 var isDOMTextNode2 = mod2.isDOMTextNode;
 var isDOMUnmanaged2 = mod2.isDOMUnmanaged;
+var isDispatchingCommitListeners2 = mod2.isDispatchingCommitListeners;
 var isDocumentFragment2 = mod2.isDocumentFragment;
 var isExactShortcutMatch2 = mod2.isExactShortcutMatch;
 var isHTMLAnchorElement2 = mod2.isHTMLAnchorElement;
@@ -43084,7 +43833,7 @@ var unmountSlotContainer2 = mod2.unmountSlotContainer;
 var withAccessors2 = mod2.withAccessors;
 var withField2 = mod2.withField;
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/react/dist/LexicalComposer.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/react/dist/LexicalComposer.dev.js
 var import_react2 = __toESM(require_react(), 1);
 var import_jsx_runtime = __toESM(require_jsx_runtime(), 1);
 var useLayoutEffectImpl = CAN_USE_DOM2 ? import_react2.useLayoutEffect : import_react2.useEffect;
@@ -43175,23 +43924,23 @@ function initializeEditor(editor, initialEditorState) {
   }
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/react/dist/LexicalComposer.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/react/dist/LexicalComposer.js
 var mod3 = true ? LexicalComposer_dev_exports : LexicalComposer_prod_exports;
 var LexicalComposer2 = mod3.LexicalComposer;
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/react/dist/LexicalPlainTextPlugin.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/react/dist/LexicalPlainTextPlugin.dev.js
 var LexicalPlainTextPlugin_dev_exports = {};
 __export(LexicalPlainTextPlugin_dev_exports, {
   PlainTextPlugin: () => PlainTextPlugin
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/react/dist/useLexicalEditable.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/react/dist/useLexicalEditable.dev.js
 var useLexicalEditable_dev_exports = {};
 __export(useLexicalEditable_dev_exports, {
   useLexicalEditable: () => useLexicalEditable
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/react/dist/useLexicalSubscription.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/react/dist/useLexicalSubscription.dev.js
 var useLexicalSubscription_dev_exports = {};
 __export(useLexicalSubscription_dev_exports, {
   useLexicalSubscription: () => useLexicalSubscription
@@ -43221,11 +43970,11 @@ function useLexicalSubscription(subscription2) {
   return value;
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/react/dist/useLexicalSubscription.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/react/dist/useLexicalSubscription.js
 var mod4 = true ? useLexicalSubscription_dev_exports : useLexicalSubscription_prod_exports;
 var useLexicalSubscription2 = mod4.useLexicalSubscription;
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/react/dist/useLexicalEditable.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/react/dist/useLexicalEditable.dev.js
 function subscription(editor) {
   return {
     initialValueFn: () => editor.isEditable(),
@@ -43238,11 +43987,11 @@ function useLexicalEditable() {
   return useLexicalSubscription2(subscription);
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/react/dist/useLexicalEditable.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/react/dist/useLexicalEditable.js
 var mod5 = true ? useLexicalEditable_dev_exports : useLexicalEditable_prod_exports;
 var useLexicalEditable2 = mod5.useLexicalEditable;
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/extension/dist/LexicalExtensionLexicalBuilder.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/extension/dist/LexicalExtensionLexicalBuilder.dev.js
 var LexicalExtensionLexicalBuilder_dev_exports = {};
 __export(LexicalExtensionLexicalBuilder_dev_exports, {
   LexicalBuilder: () => LexicalBuilder,
@@ -43250,7 +43999,7 @@ __export(LexicalExtensionLexicalBuilder_dev_exports, {
   builderSymbol: () => builderSymbol
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/extension/dist/LexicalExtensionConfig.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/extension/dist/LexicalExtensionConfig.dev.js
 var LexicalExtensionConfig_dev_exports = {};
 __export(LexicalExtensionConfig_dev_exports, {
   getKnownTypesAndNodes: () => getKnownTypesAndNodes,
@@ -43274,12 +44023,12 @@ function getNodeConfig(config) {
   return (typeof config.nodes === "function" ? config.nodes() : config.nodes) || [];
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/extension/dist/LexicalExtensionConfig.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/extension/dist/LexicalExtensionConfig.js
 var mod6 = true ? LexicalExtensionConfig_dev_exports : LexicalExtensionConfig_prod_exports;
 var getKnownTypesAndNodes2 = mod6.getKnownTypesAndNodes;
 var getNodeConfig2 = mod6.getNodeConfig;
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/extension/dist/LexicalExtensionInitialStateExtension.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/extension/dist/LexicalExtensionInitialStateExtension.dev.js
 var LexicalExtensionInitialStateExtension_dev_exports = {};
 __export(LexicalExtensionInitialStateExtension_dev_exports, {
   InitialStateExtension: () => InitialStateExtension
@@ -43340,11 +44089,11 @@ var InitialStateExtension = {
   nodes: [RootNode2, TextNode2, LineBreakNode2, TabNode2, ParagraphNode2]
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/extension/dist/LexicalExtensionInitialStateExtension.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/extension/dist/LexicalExtensionInitialStateExtension.js
 var mod7 = true ? LexicalExtensionInitialStateExtension_dev_exports : LexicalExtensionInitialStateExtension_prod_exports;
 var InitialStateExtension2 = mod7.InitialStateExtension;
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/extension/dist/LexicalExtensionLexicalBuilder.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/extension/dist/LexicalExtensionLexicalBuilder.dev.js
 function formatDevErrorMessage3(message) {
   throw new Error(message);
 }
@@ -43352,7 +44101,7 @@ function formatDevErrorMessage3(message) {
 function readLexicalVersion2() {
   let envLexicalVersion;
   try {
-    envLexicalVersion = "0.53.0+dev.esm";
+    envLexicalVersion = "0.54.0+dev.esm";
   } catch {
   }
   return envLexicalVersion ?? '"<unknown>+source"';
@@ -43980,13 +44729,13 @@ var LexicalBuilder = class _LexicalBuilder {
   }
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/extension/dist/LexicalExtensionLexicalBuilder.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/extension/dist/LexicalExtensionLexicalBuilder.js
 var mod8 = true ? LexicalExtensionLexicalBuilder_dev_exports : LexicalExtensionLexicalBuilder_prod_exports;
 var LexicalBuilder2 = mod8.LexicalBuilder;
 var buildEditorFromExtensions2 = mod8.buildEditorFromExtensions;
 var builderSymbol2 = mod8.builderSymbol;
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/react/dist/LexicalReactProviderExtension.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/react/dist/LexicalReactProviderExtension.dev.js
 var LexicalReactProviderExtension_dev_exports = {};
 __export(LexicalReactProviderExtension_dev_exports, {
   ReactProviderExtension: () => ReactProviderExtension
@@ -43995,16 +44744,16 @@ var ReactProviderExtension = {
   name: "@lexical/react/ReactProvider"
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/react/dist/LexicalReactProviderExtension.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/react/dist/LexicalReactProviderExtension.js
 var mod9 = true ? LexicalReactProviderExtension_dev_exports : LexicalReactProviderExtension_prod_exports;
 var ReactProviderExtension2 = mod9.ReactProviderExtension;
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/react/dist/LexicalPlainTextPlugin.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/react/dist/LexicalPlainTextPlugin.dev.js
 var import_react4 = __toESM(require_react(), 1);
 var import_react_dom = __toESM(require_react_dom(), 1);
 var import_jsx_runtime2 = __toESM(require_jsx_runtime(), 1);
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/text/dist/LexicalText.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/text/dist/LexicalText.dev.js
 var LexicalText_dev_exports = {};
 __export(LexicalText_dev_exports, {
   $canShowPlaceholder: () => $canShowPlaceholder,
@@ -44110,50 +44859,338 @@ function $findTextIntersectionFromCharacters(root, targetCharacters) {
 function formatDevErrorMessage4(message) {
   throw new Error(message);
 }
+var MAX_MATCHES_PASSED = 8;
+var MAX_TURNED_INTO_TEXT = 2;
+function $carryNodeState2(from, to) {
+  const fromState = from.getLatest().__state;
+  if (fromState === void 0 || fromState.size === 0) {
+    return;
+  }
+  const held = /* @__PURE__ */ new Set();
+  const toState = to.getLatest().__state;
+  if (toState !== void 0) {
+    const [heldUnknown, heldKnown] = toState.getInternalState();
+    for (const key in heldUnknown) {
+      held.add(key);
+    }
+    for (const stateConfig of heldKnown.keys()) {
+      held.add(stateConfig.key);
+    }
+  }
+  const [unknown, known] = fromState.getInternalState();
+  let state;
+  const $state = () => state || (state = $getWritableNodeState2(to));
+  for (const [stateConfig, value] of known) {
+    const key = stateConfig.key;
+    if (held.has(key)) {
+      continue;
+    }
+    held.add(key);
+    if (stateConfig.isEqual(value, stateConfig.defaultValue)) {
+      continue;
+    }
+    const writable = $state();
+    const own = writable.sharedNodeState.sharedConfigMap.get(key);
+    if (own === void 0 || own === stateConfig) {
+      writable.updateFromKnown(stateConfig, value);
+    } else {
+      writable.updateFromUnknown(key, stateConfig.unparse(value));
+    }
+  }
+  if (unknown !== void 0) {
+    for (const [key, value] of Object.entries(unknown)) {
+      if (!held.has(key)) {
+        $state().updateFromUnknown(key, value);
+      }
+    }
+  }
+}
+function readStateValue(state, stateConfig) {
+  if (state === void 0) {
+    return stateConfig.defaultValue;
+  }
+  const [unknown, known] = state.getInternalState();
+  if (known.has(stateConfig)) {
+    return known.get(stateConfig);
+  }
+  if (unknown !== void 0 && stateConfig.key in unknown) {
+    return stateConfig.parse(unknown[stateConfig.key]);
+  }
+  return stateConfig.defaultValue;
+}
+function haveEquivalentNodeState(a2, b2) {
+  const stateA = a2.getLatest().__state;
+  const stateB = b2.getLatest().__state;
+  if (stateA === stateB) {
+    return true;
+  }
+  const keys = /* @__PURE__ */ new Set();
+  const hasUnequalKnown = (source, other) => {
+    if (source !== void 0) {
+      for (const [stateConfig, value] of source.getInternalState()[1]) {
+        if (keys.has(stateConfig.key)) {
+          continue;
+        }
+        keys.add(stateConfig.key);
+        const otherValue = readStateValue(other, stateConfig);
+        if (otherValue !== value && !stateConfig.isEqual(otherValue, value)) {
+          return true;
+        }
+      }
+    }
+    return false;
+  };
+  const hasUnequalUnknown = (source, other) => {
+    const unknown = source === void 0 ? void 0 : source.unknownState;
+    const otherUnknown = other === void 0 ? void 0 : other.unknownState;
+    if (unknown !== void 0) {
+      for (const [key, value] of Object.entries(unknown)) {
+        if (keys.has(key)) {
+          continue;
+        }
+        keys.add(key);
+        if (value !== (otherUnknown === void 0 ? void 0 : otherUnknown[key])) {
+          return true;
+        }
+      }
+    }
+    return false;
+  };
+  return !(hasUnequalKnown(stateA, stateB) || hasUnequalKnown(stateB, stateA) || hasUnequalUnknown(stateA, stateB) || hasUnequalUnknown(stateB, stateA));
+}
+function $wouldMerge(a2, b2) {
+  return a2.getFormat() === b2.getFormat() && a2.getStyle() === b2.getStyle() && a2.getDetail() === b2.getDetail() && haveEquivalentNodeState(a2, b2);
+}
+function $moveSelectionIntoEntity(node, entity, count) {
+  const selection = $getSelection2();
+  if (!$isRangeSelection2(selection)) {
+    return;
+  }
+  const key = node.getKey();
+  const entitySize = entity.getTextContentSize();
+  for (const point of [selection.anchor, selection.focus]) {
+    if (point.key === key && point.type === "text") {
+      if (point.offset <= count) {
+        point.set(entity.getKey(), entitySize + point.offset, "text");
+      } else {
+        point.set(key, point.offset - count, "text");
+      }
+    }
+  }
+}
+var splitOffInUpdate = /* @__PURE__ */ new WeakMap();
+var demotedInUpdate = /* @__PURE__ */ new WeakMap();
+function $demotedParents(editor) {
+  const editorState = INTERNAL_getActiveEditorState2() || editor.getEditorState();
+  let keys = demotedInUpdate.get(editorState);
+  if (keys === void 0) {
+    keys = /* @__PURE__ */ new Set();
+    demotedInUpdate.set(editorState, keys);
+  }
+  return keys;
+}
+function $isInsertedText(editor, node, text, start, end) {
+  const prev = editor.getEditorState()._nodeMap.get(node.getKey());
+  if (!$isTextNode2(prev)) {
+    return false;
+  }
+  const parent = node.getParent();
+  if (parent !== null && $demotedParents(editor).has(parent.getKey())) {
+    return false;
+  }
+  const prevText = prev.__text;
+  const max = Math.min(prevText.length, text.length);
+  let prefix = 0;
+  while (prefix < max && prevText[prefix] === text[prefix]) {
+    prefix++;
+  }
+  let suffix = 0;
+  while (suffix < max - prefix && prevText[prevText.length - 1 - suffix] === text[text.length - 1 - suffix]) {
+    suffix++;
+  }
+  return start >= prefix && end <= text.length - suffix && end > start;
+}
+function $splitOff(editor) {
+  const editorState = INTERNAL_getActiveEditorState2() || editor.getEditorState();
+  let keys = splitOffInUpdate.get(editorState);
+  if (keys === void 0) {
+    keys = /* @__PURE__ */ new Set();
+    splitOffInUpdate.set(editorState, keys);
+  }
+  return keys;
+}
 function registerLexicalTextEntity(editor, getMatch, targetNode, createNode) {
   const isTargetNode = (node) => {
     return node instanceof targetNode;
   };
   const $replaceWithSimpleText = (node) => {
+    const parent = node.getParent();
+    if (parent !== null) {
+      $demotedParents(editor).add(parent.getKey());
+    }
     const textNode = $createTextNode2(node.getTextContent()).setFormat(node.getFormat()).setStyle(node.getStyle()).setDetail(node.getDetail());
+    $carryNodeState2(node, textNode);
     node.replace(textNode);
+    INTERNAL_$recordTextRetype2(node, textNode);
+  };
+  const markedInUpdate = /* @__PURE__ */ new WeakMap();
+  const turnedIntoTextInUpdate = /* @__PURE__ */ new WeakMap();
+  const $wasTurnedIntoText = (entity, why = "") => {
+    let before = entity.getPreviousSibling();
+    let entitiesBefore = 0;
+    while ($isTextNode2(before) && before.isTextEntity()) {
+      entitiesBefore += before.getTextContentSize();
+      before = before.getPreviousSibling();
+    }
+    const at = `${before === null ? "" : before.getKey()}+${entitiesBefore}`;
+    const parent = entity.getParent();
+    const id = `${why}${parent === null ? "" : parent.getKey()}:${at}:${entity.getTextContent()}`;
+    const updateState = INTERNAL_getActiveEditorState2() || editor.getEditorState();
+    let turned = turnedIntoTextInUpdate.get(updateState);
+    if (turned === void 0) {
+      turned = /* @__PURE__ */ new Map();
+      turnedIntoTextInUpdate.set(updateState, turned);
+    }
+    const count = turned.get(id) || 0;
+    if (count >= MAX_TURNED_INTO_TEXT) {
+      return true;
+    }
+    turned.set(id, count + 1);
+    return false;
   };
   const getMode = (node) => {
     return node.getLatest().__mode;
+  };
+  const getFirstMatchAfter = (text, textAfter) => {
+    const combinedText = text + textAfter;
+    let offset = 0;
+    for (let i2 = 0; i2 < MAX_MATCHES_PASSED; i2++) {
+      const match = getMatch(combinedText.slice(offset));
+      if (match === null) {
+        return false;
+      }
+      const start = offset + match.start;
+      const end = offset + match.end;
+      if (end <= start) {
+        return null;
+      }
+      if (end >= text.length) {
+        return start === text.length;
+      }
+      offset = end;
+    }
+    return null;
+  };
+  const isNextTextEntity = (node) => {
+    const after = node.getNextSibling();
+    return $isTextNode2(after) && after.isTextEntity();
+  };
+  const isTextAfterOutsideSource = (entity) => {
+    const after = entity.getNextSibling();
+    return $isTextNode2(after) && !(after.isSimpleText() && !isTargetNode(after) && after.getFormat() === entity.getFormat() && after.getStyle() === entity.getStyle() && after.getDetail() === entity.getDetail());
+  };
+  const isEntityAfter = (textBefore, entity, ifUnsure) => {
+    const holds = (result) => result === null ? ifUnsure : result;
+    const entityText = entity.getTextContent();
+    const after = entity.getNextSibling();
+    if (!$isTextNode2(after)) {
+      return holds(getFirstMatchAfter(textBefore, entityText));
+    }
+    const isSuffix = !isTextAfterOutsideSource(entity);
+    const withAfter = getFirstMatchAfter(textBefore, entityText + after.getTextContent());
+    if (isSuffix) {
+      return holds(withAfter);
+    }
+    return holds(withAfter) && holds(getFirstMatchAfter(textBefore, entityText));
+  };
+  const $checkNextSibling = (node, text) => {
+    const nextSibling = node.getNextSibling();
+    if (isTargetNode(nextSibling)) {
+      const entityText = nextSibling.getTextContent();
+      const entityMatch = getMatch(entityText);
+      if (
+        // Leave an entity that its own transform is still splitting or
+        // turning back into text to that transform.
+        entityMatch === null || entityMatch.start !== 0 || entityMatch.end !== entityText.length
+      ) {
+        return;
+      }
+      if (!isEntityAfter(text, nextSibling, true)) {
+        $replaceWithSimpleText(nextSibling);
+      }
+    }
   };
   const $textNodeTransform = (node) => {
     if (!node.isSimpleText()) {
       return;
     }
+    const splitOff = $splitOff(editor).has(node.getKey()) ? $splitOff(editor) : null;
     let prevSibling = node.getPreviousSibling();
     let text = node.getTextContent();
+    const nodeText = text;
     let currentNode = node;
     let match;
+    let firstMatch = null;
     if ($isTextNode2(prevSibling)) {
       const previousText = prevSibling.getTextContent();
       const combinedText = previousText + text;
       const prevMatch = getMatch(combinedText);
+      firstMatch = prevMatch;
       if (isTargetNode(prevSibling)) {
-        if (prevMatch === null || getMode(prevSibling) !== 0) {
+        if (prevMatch === null || getMode(prevSibling) !== 0 && // A token or segmented entity followed by text is turned back
+        // into text, unless the same entity was already turned back into
+        // text twice for this pending editor state: the transforms would
+        // only make it again and turn it back forever. It is kept then
+        // (below).
+        !(prevMatch.start === 0 && prevMatch.end >= previousText.length && $wasTurnedIntoText(prevSibling))) {
           $replaceWithSimpleText(prevSibling);
           return;
         } else {
           const diff = prevMatch.end - previousText.length;
-          if (diff > 0) {
+          let grows = diff > 0;
+          const textBefore = prevSibling.getPreviousSibling();
+          if (grows && $isTextNode2(textBefore)) {
+            if (textBefore.isTextEntity()) {
+              grows = false;
+            } else if (textBefore.isSimpleText()) {
+              const before = textBefore.getTextContent();
+              if (!isEntityAfter(before, prevSibling, true)) {
+                $replaceWithSimpleText(prevSibling);
+                return;
+              }
+              if (!isEntityAfter(before, prevSibling, false)) {
+                grows = false;
+              }
+            }
+          }
+          if (grows && // A token or segmented entity kept above takes the text its match
+          // extends into, as an entity in normal mode does, only when that
+          // text would merge with it (the same format, style, detail and
+          // NodeState); text with other NodeState or format stays apart,
+          // rather than take the entity's (or make it drop its own).
+          (getMode(prevSibling) === 0 || $wouldMerge(prevSibling, node))) {
             const concatText = text.slice(0, diff);
             const newTextContent = previousText + concatText;
-            prevSibling.select();
-            prevSibling.setTextContent(newTextContent);
-            if (diff === text.length) {
-              node.remove();
+            if (getMode(prevSibling) === 0) {
+              prevSibling.select();
             } else {
-              const remainingText = text.slice(diff);
-              node.setTextContent(remainingText);
+              $moveSelectionIntoEntity(node, prevSibling, diff);
             }
+            const entityNode = prevSibling;
+            INTERNAL_$recordTextMove2(node, entityNode, diff, () => {
+              entityNode.setTextContent(newTextContent);
+              if (diff === text.length) {
+                node.remove();
+              } else {
+                const remainingText = text.slice(diff);
+                node.setTextContent(remainingText);
+              }
+            });
             return;
           }
         }
       } else if (prevMatch === null || prevMatch.start < previousText.length) {
+        $checkNextSibling(node, text);
         return;
       }
     }
@@ -44170,7 +45207,9 @@ function registerLexicalTextEntity(editor, getMatch, targetNode, createNode) {
           const nextMatch = getMatch(combinedText);
           if (nextMatch === null) {
             if (isTargetNode(nextSibling)) {
-              $replaceWithSimpleText(nextSibling);
+              if (!isEntityAfter(remainingText, nextSibling, false)) {
+                $replaceWithSimpleText(nextSibling);
+              }
             } else {
               nextSibling.markDirty();
             }
@@ -44183,22 +45222,37 @@ function registerLexicalTextEntity(editor, getMatch, targetNode, createNode) {
       if (match === null) {
         return;
       }
-      if (match.start === 0 && $isTextNode2(prevSibling) && prevSibling.isTextEntity()) {
+      if (match.start === 0 && $isTextNode2(prevSibling) && (prevSibling.isTextEntity() || // The transform of a simple text node checks the entity after it
+      // with its own text in front, and turns it back into text if that
+      // is no match. Leave a match there as text (and any match right
+      // after it) rather than make an entity that check undoes, which
+      // would make the two transforms undo each other forever (#9637).
+      prevSibling.isSimpleText() && match.end > 0 && (prevMatchLengthToSkip > 0 || getMatch(prevSibling.getTextContent() + remainingText.slice(0, match.end)) === null && // Unless it is this match with the text after it too.
+      !(firstMatch !== null && firstMatch.start === prevSibling.getTextContentSize() && firstMatch.end === prevSibling.getTextContentSize() + match.end)))) {
         prevMatchLengthToSkip += match.end;
         continue;
       }
+      const base = nodeText.length - currentNode.getTextContentSize();
+      const [matchStart, matchEnd] = match.start === 0 ? [base, base + match.end] : [base + match.start + prevMatchLengthToSkip, base + match.end + prevMatchLengthToSkip];
       let nodeToReplace;
       if (match.start === 0) {
         [nodeToReplace, currentNode] = currentNode.splitText(match.end);
       } else {
         [, nodeToReplace, currentNode] = currentNode.splitText(match.start + prevMatchLengthToSkip, match.end + prevMatchLengthToSkip);
       }
+      if (splitOff !== null && currentNode !== void 0) {
+        splitOff.add(currentNode.getKey());
+      }
       if (!(nodeToReplace !== void 0)) {
         formatDevErrorMessage4(`${"nodeToReplace"} should not be undefined. You may want to check splitOffsets passed to the splitText.`);
       }
       const replacementNode = createNode(nodeToReplace);
       replacementNode.setFormat(nodeToReplace.getFormat()).setStyle(nodeToReplace.getStyle()).setDetail(nodeToReplace.getDetail());
+      if (splitOff === null && !$isInsertedText(editor, node, nodeText, matchStart, matchEnd)) {
+        $carryNodeState2(nodeToReplace, replacementNode);
+      }
       nodeToReplace.replace(replacementNode);
+      INTERNAL_$recordTextRetype2(nodeToReplace, replacementNode);
       if (currentNode == null) {
         return;
       }
@@ -44214,16 +45268,34 @@ function registerLexicalTextEntity(editor, getMatch, targetNode, createNode) {
       return;
     }
     if (text.length > match.end) {
-      node.splitText(match.end);
+      const [, rest] = node.splitText(match.end);
+      if (rest !== void 0) {
+        $splitOff(editor).add(rest.getKey());
+      }
       return;
     }
     const prevSibling = node.getPreviousSibling();
-    if ($isTextNode2(prevSibling) && prevSibling.isTextEntity()) {
+    if ($isTextNode2(prevSibling) && prevSibling.isSimpleText() && // The text node before it checks it on its own while it is a match
+    // after its text.
+    !isNextTextEntity(node) && !isEntityAfter(prevSibling.getTextContent(), node, true)) {
+      const updateState = INTERNAL_getActiveEditorState2() || editor.getEditorState();
+      let marked = markedInUpdate.get(updateState);
+      if (marked === void 0) {
+        marked = /* @__PURE__ */ new Set();
+        markedInUpdate.set(updateState, marked);
+      }
+      if (!marked.has(prevSibling.getKey())) {
+        marked.add(prevSibling.getKey());
+        prevSibling.markDirty();
+      }
+    }
+    if ($isTextNode2(prevSibling) && prevSibling.isTextEntity() && !$wasTurnedIntoText(node, "adjacent:")) {
       $replaceWithSimpleText(prevSibling);
       $replaceWithSimpleText(node);
     }
     const nextSibling = node.getNextSibling();
-    if ($isTextNode2(nextSibling) && nextSibling.isTextEntity()) {
+    if ($isTextNode2(nextSibling) && nextSibling.isTextEntity() && // This may have already been converted in the previous block
+    (!isTargetNode(node) || !$wasTurnedIntoText(node, "adjacent:"))) {
       $replaceWithSimpleText(nextSibling);
       if (isTargetNode(node)) {
         $replaceWithSimpleText(node);
@@ -44235,7 +45307,7 @@ function registerLexicalTextEntity(editor, getMatch, targetNode, createNode) {
   return [removePlainTextTransform, removeReverseNodeTransform];
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/text/dist/LexicalText.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/text/dist/LexicalText.js
 var mod10 = true ? LexicalText_dev_exports : LexicalText_prod_exports;
 var $canShowPlaceholder2 = mod10.$canShowPlaceholder;
 var $canShowPlaceholderCurry2 = mod10.$canShowPlaceholderCurry;
@@ -44245,7 +45317,7 @@ var $isRootTextContentEmptyCurry2 = mod10.$isRootTextContentEmptyCurry;
 var $rootTextContent2 = mod10.$rootTextContent;
 var registerLexicalTextEntity2 = mod10.registerLexicalTextEntity;
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/dragon/dist/LexicalDragon.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/dragon/dist/LexicalDragon.dev.js
 var LexicalDragon_dev_exports = {};
 __export(LexicalDragon_dev_exports, {
   DragonExtension: () => DragonExtension,
@@ -44253,7 +45325,7 @@ __export(LexicalDragon_dev_exports, {
   registerDragonSupport: () => registerDragonSupport
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/extension/dist/LexicalExtensionSignals.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/extension/dist/LexicalExtensionSignals.dev.js
 var LexicalExtensionSignals_dev_exports = {};
 __export(LexicalExtensionSignals_dev_exports, {
   batch: () => r,
@@ -44263,7 +45335,7 @@ __export(LexicalExtensionSignals_dev_exports, {
   untracked: () => f
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@preact/signals-core/dist/signals-core.module.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@preact/signals-core/dist/signals-core.module.js
 var i = /* @__PURE__ */ Symbol.for("preact-signals");
 function t() {
   if (!(v > 1)) {
@@ -44656,7 +45728,7 @@ function x(i2, t2) {
   return n2;
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/extension/dist/LexicalExtensionSignals.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/extension/dist/LexicalExtensionSignals.js
 var mod11 = true ? LexicalExtensionSignals_dev_exports : LexicalExtensionSignals_prod_exports;
 var batch = mod11.batch;
 var computed = mod11.computed;
@@ -44664,7 +45736,7 @@ var effect = mod11.effect;
 var signal = mod11.signal;
 var untracked = mod11.untracked;
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/extension/dist/LexicalExtensionNamedSignals.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/extension/dist/LexicalExtensionNamedSignals.dev.js
 var LexicalExtensionNamedSignals_dev_exports = {};
 __export(LexicalExtensionNamedSignals_dev_exports, {
   namedSignals: () => namedSignals
@@ -44679,11 +45751,11 @@ function namedSignals(defaults, opts = {}) {
   return initial;
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/extension/dist/LexicalExtensionNamedSignals.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/extension/dist/LexicalExtensionNamedSignals.js
 var mod12 = true ? LexicalExtensionNamedSignals_dev_exports : LexicalExtensionNamedSignals_prod_exports;
 var namedSignals2 = mod12.namedSignals;
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/extension/dist/LexicalExtensionWatchedSignal.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/extension/dist/LexicalExtensionWatchedSignal.dev.js
 var LexicalExtensionWatchedSignal_dev_exports = {};
 __export(LexicalExtensionWatchedSignal_dev_exports, {
   watchedSignal: () => watchedSignal
@@ -44704,11 +45776,11 @@ function watchedSignal(getSnapshot, register) {
   });
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/extension/dist/LexicalExtensionWatchedSignal.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/extension/dist/LexicalExtensionWatchedSignal.js
 var mod13 = true ? LexicalExtensionWatchedSignal_dev_exports : LexicalExtensionWatchedSignal_prod_exports;
 var watchedSignal2 = mod13.watchedSignal;
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/dragon/dist/LexicalDragon.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/dragon/dist/LexicalDragon.dev.js
 var TEXT_FORMAT_BY_EXEC_COMMAND = {
   bold: "bold",
   italic: "italic",
@@ -44862,20 +45934,20 @@ var DragonExtension = {
   register: (editor, config, state) => effect(() => state.getOutput().disabled.value ? void 0 : registerDragonSupport(editor))
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/dragon/dist/LexicalDragon.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/dragon/dist/LexicalDragon.js
 var mod14 = true ? LexicalDragon_dev_exports : LexicalDragon_prod_exports;
 var DragonExtension2 = mod14.DragonExtension;
 var installDragonSupport2 = mod14.installDragonSupport;
 var registerDragonSupport2 = mod14.registerDragonSupport;
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/plain-text/dist/LexicalPlainText.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/plain-text/dist/LexicalPlainText.dev.js
 var LexicalPlainText_dev_exports = {};
 __export(LexicalPlainText_dev_exports, {
   PlainTextExtension: () => PlainTextExtension,
   registerPlainText: () => registerPlainText
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/clipboard/dist/LexicalClipboard.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/clipboard/dist/LexicalClipboard.dev.js
 var LexicalClipboard_dev_exports = {};
 __export(LexicalClipboard_dev_exports, {
   $exportMimeTypeFromSelection: () => $exportMimeTypeFromSelection,
@@ -44900,7 +45972,7 @@ __export(LexicalClipboard_dev_exports, {
   setLexicalClipboardDataTransfer: () => setLexicalClipboardDataTransfer
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/extension/dist/LexicalExtensionGetPeerDependencyFromEditor.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/extension/dist/LexicalExtensionGetPeerDependencyFromEditor.dev.js
 var LexicalExtensionGetPeerDependencyFromEditor_dev_exports = {};
 __export(LexicalExtensionGetPeerDependencyFromEditor_dev_exports, {
   getPeerDependencyFromEditor: () => getPeerDependencyFromEditor,
@@ -44923,12 +45995,12 @@ function getPeerDependencyFromEditorOrThrow(editor, extensionName) {
   return dep;
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/extension/dist/LexicalExtensionGetPeerDependencyFromEditor.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/extension/dist/LexicalExtensionGetPeerDependencyFromEditor.js
 var mod15 = true ? LexicalExtensionGetPeerDependencyFromEditor_dev_exports : LexicalExtensionGetPeerDependencyFromEditor_prod_exports;
 var getPeerDependencyFromEditor2 = mod15.getPeerDependencyFromEditor;
 var getPeerDependencyFromEditorOrThrow2 = mod15.getPeerDependencyFromEditorOrThrow;
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/html/dist/LexicalHtml.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/html/dist/LexicalHtml.dev.js
 var LexicalHtml_dev_exports = {};
 __export(LexicalHtml_dev_exports, {
   $appendNodeToHTML: () => $appendNodeToHTML,
@@ -44979,7 +46051,7 @@ __export(LexicalHtml_dev_exports, {
   sel: () => sel
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/selection/dist/LexicalSelection.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/selection/dist/LexicalSelection.dev.js
 var LexicalSelection_dev_exports = {};
 __export(LexicalSelection_dev_exports, {
   $addNodeStyle: () => $addNodeStyle,
@@ -45121,7 +46193,7 @@ function $isParentRTL(node) {
 }
 function $sliceSelectedTextNodeContent(selection, textNode, mutates = "self") {
   const points = selection.getStartEndPoints();
-  if (points !== null && textNode.isSelected(selection) && !$isTokenOrSegmented2(textNode)) {
+  if (points !== null && (points[0].key === textNode.__key || points[1].key === textNode.__key) && textNode.isSelected(selection) && !$isTokenOrSegmented2(textNode)) {
     const [start, end] = selection.isBackward() ? [points[1], points[0]] : points;
     const slice = $isRangeSelection2(selection) && (start.type === "element" || end.type === "element") ? $getTextPointCaretSliceForNode2($caretRangeFromSelection2(selection).getTextSlices(), textNode) : void 0;
     const [startOffset, endOffset] = slice ? slice.getSliceIndices() : [textNode.__key === start.key ? start.offset : 0, textNode.__key === end.key ? end.offset : void 0];
@@ -45401,6 +46473,26 @@ function $setBlocksType(selection, $createElement, $afterCreateElement = $copyBl
     if ($getSlotHost2(prevNode) !== null) {
       continue;
     }
+    if ($isBlockContainer2(prevNode)) {
+      const points = [];
+      for (const s2 of /* @__PURE__ */ new Set([selection, $getSelection2()])) {
+        if ($isRangeSelection2(s2)) {
+          for (const point of [s2.anchor, s2.focus]) {
+            if (point.key === prevNode.getKey()) {
+              points.push(point);
+            }
+          }
+        }
+      }
+      if (points.length > 0 && prevNode.isEmpty()) {
+        const element2 = $createElement();
+        prevNode.append(element2);
+        for (const point of points) {
+          point.set(element2.getKey(), 0, "element");
+        }
+      }
+      continue;
+    }
     const element = $createElement();
     $afterCreateElement(prevNode, element);
     prevNode.replace(element, true);
@@ -45411,7 +46503,7 @@ function isPointAttached(point) {
 }
 function $removeParentEmptyElements(startingNode) {
   let node = startingNode;
-  while (node !== null && !$isRootOrShadowRoot2(node)) {
+  while (node !== null && !$isBlockContainer2(node)) {
     const latest = node.getLatest();
     const parentNode = node.getParent();
     if (latest.getChildrenSize() === 0) {
@@ -45420,6 +46512,73 @@ function $removeParentEmptyElements(startingNode) {
     node = parentNode;
   }
 }
+function $wrappedBlock(node, cache = /* @__PURE__ */ new Map()) {
+  const walked = [];
+  let block = node;
+  let found;
+  while (found === void 0) {
+    if (block === null) {
+      found = null;
+    } else if (cache.has(block.getKey())) {
+      found = cache.get(block.getKey());
+    } else if ($isBlockContainer2(block) || $isElementNode2(block) && !INTERNAL_isInlineContent2(block)) {
+      found = block;
+    } else {
+      walked.push(block.getKey());
+      block = block.getParent();
+    }
+  }
+  for (const key of walked) {
+    cache.set(key, found);
+  }
+  return found;
+}
+function $isBlockLeafInElement(node, cache = /* @__PURE__ */ new Map()) {
+  const parent = node.getParent();
+  if (parent === null || !$isLeafNode2(node) || INTERNAL_isInlineContent2(node) || $isBlockContainer2(parent)) {
+    return false;
+  }
+  let blocksOnly = cache.get(parent.getKey());
+  if (blocksOnly === void 0) {
+    blocksOnly = parent.getChildren().every((child) => !INTERNAL_isInlineContent2(child));
+    cache.set(parent.getKey(), blocksOnly);
+  }
+  return blocksOnly;
+}
+function $isEmptyBlock(node) {
+  return $isElementNode2(node) && node.getChildrenSize() === 0 && !INTERNAL_isInlineContent2(node);
+}
+function $childIn(container, node, cache = /* @__PURE__ */ new Map()) {
+  const walked = [];
+  let child = node;
+  let found = cache.get(child.getKey());
+  while (found === void 0) {
+    const parent = child.getParent();
+    if (parent === null || parent.is(container)) {
+      found = child;
+      break;
+    }
+    walked.push(child.getKey());
+    child = parent;
+    found = cache.get(child.getKey());
+  }
+  for (const key of walked) {
+    cache.set(key, found);
+  }
+  cache.set(node.getKey(), found);
+  return found;
+}
+function $inlineRun(child) {
+  let first = child;
+  for (let prev = first.getPreviousSibling(); prev !== null && INTERNAL_isInlineContent2(prev); prev = prev.getPreviousSibling()) {
+    first = prev;
+  }
+  const run = [];
+  for (let it = first; it !== null && INTERNAL_isInlineContent2(it); it = it.getNextSibling()) {
+    run.push(it);
+  }
+  return run;
+}
 function $wrapNodes(selection, createElement2, wrappingElement = null) {
   const anchorAndFocus = selection.getStartEndPoints();
   const anchor = anchorAndFocus ? anchorAndFocus[0] : null;
@@ -45427,28 +46586,39 @@ function $wrapNodes(selection, createElement2, wrappingElement = null) {
   const nodesLength = nodes.length;
   if (anchor !== null) {
     const slotFrame = $getSlotFrame2(anchor.getNode());
-    if (slotFrame !== null && !$isRootOrShadowRoot2(slotFrame)) {
+    if (slotFrame !== null && !$isBlockContainer2(slotFrame)) {
       return;
     }
   }
   if (anchor !== null && (nodesLength === 0 || nodesLength === 1 && anchor.type === "element" && anchor.getNode().getChildrenSize() === 0)) {
-    const target = anchor.type === "text" ? anchor.getNode().getParentOrThrow() : anchor.getNode();
+    const target = $wrappedBlock(anchor.getNode());
+    if (target === null) {
+      return;
+    }
     const children = target.getChildren();
     let element = createElement2();
-    element.setFormat(target.getFormatType());
-    element.setIndent(target.getIndent());
+    const intoContainer = $isBlockContainer2(target);
+    if (!intoContainer) {
+      element.setFormat(target.getFormatType());
+      element.setIndent(target.getIndent());
+    }
     children.forEach((child) => element.append(child));
     if (wrappingElement) {
       element = wrappingElement.append(element);
     }
-    target.replace(element);
+    if (intoContainer) {
+      target.append(element);
+      element.selectStart();
+    } else {
+      target.replace(element);
+    }
     return;
   }
   let topLevelNode = null;
   let descendants = [];
   for (let i2 = 0; i2 < nodesLength; i2++) {
     const node = nodes[i2];
-    if ($isRootOrShadowRoot2(node)) {
+    if ($isBlockContainer2(node)) {
       $wrapNodesImpl(selection, descendants, descendants.length, createElement2, wrappingElement);
       descendants = [];
       topLevelNode = node;
@@ -45465,11 +46635,23 @@ function $wrapNodesImpl(selection, nodes, nodesLength, createElement2, wrappingE
   if (nodes.length === 0) {
     return;
   }
-  const firstNode = nodes[0];
+  const firstNode = nodes.find((node, i2) => i2 < nodesLength && ($isLeafNode2(node) && node.getParent() !== null || $isEmptyBlock(node))) ?? nodes[0];
   const elementMapping = /* @__PURE__ */ new Map();
   const elements = [];
-  const firstNodeBlock = $isElementNode2(firstNode) ? firstNode : firstNode.getParentOrThrow();
-  let target = firstNodeBlock.isInline() ? firstNodeBlock.getParentOrThrow() : firstNodeBlock;
+  const blockOf = /* @__PURE__ */ new Map();
+  const childOf = /* @__PURE__ */ new Map();
+  const blockLeafParents = /* @__PURE__ */ new Map();
+  const firstNodeBlock = $wrappedBlock(firstNode, blockOf);
+  if (firstNodeBlock === null) {
+    return;
+  }
+  let target = firstNodeBlock;
+  if ($isBlockContainer2(firstNodeBlock)) {
+    const child = $childIn(firstNodeBlock, firstNode, childOf);
+    target = INTERNAL_isInlineContent2(child) ? $inlineRun(child)[0] : child;
+  } else if ($isBlockLeafInElement(firstNode, blockLeafParents)) {
+    target = firstNode;
+  }
   let targetIsPrevSibling = false;
   while (target !== null) {
     const prevSibling = target.getPreviousSibling();
@@ -45479,33 +46661,75 @@ function $wrapNodesImpl(selection, nodes, nodesLength, createElement2, wrappingE
       break;
     }
     target = target.getParentOrThrow();
-    if ($isRootOrShadowRoot2(target)) {
+    if ($isBlockContainer2(target)) {
       break;
     }
   }
   const emptyElements = /* @__PURE__ */ new Set();
   for (let i2 = 0; i2 < nodesLength; i2++) {
     const node = nodes[i2];
-    if ($isElementNode2(node) && node.getChildrenSize() === 0) {
+    if ($isEmptyBlock(node)) {
       emptyElements.add(node.getKey());
     }
   }
   const movedNodes = /* @__PURE__ */ new Set();
+  const removals = [];
+  const units = [];
+  const runOf = /* @__PURE__ */ new Map();
+  for (let i2 = 0; i2 < nodesLength; i2++) {
+    const nodeParent = nodes[i2].getParent();
+    if (nodeParent !== null && $isBlockLeafInElement(nodes[i2], blockLeafParents)) {
+      units.push({
+        block: nodeParent,
+        key: nodes[i2].getKey(),
+        run: [nodes[i2]]
+      });
+      continue;
+    }
+    const block = nodeParent === null ? null : $wrappedBlock(nodeParent, blockOf);
+    if (block === null || !$isBlockContainer2(block)) {
+      units.push(block && {
+        block,
+        key: block.getKey(),
+        run: null
+      });
+      continue;
+    }
+    const child = $childIn(block, nodes[i2], childOf);
+    const inline = INTERNAL_isInlineContent2(child);
+    if (!inline && !$isLeafNode2(child)) {
+      units.push(null);
+      continue;
+    }
+    let unit = runOf.get(child.getKey());
+    if (unit === void 0) {
+      const run = inline ? $inlineRun(child) : [child];
+      unit = {
+        block,
+        key: run[0].getKey(),
+        run
+      };
+      for (const node of run) {
+        runOf.set(node.getKey(), unit);
+      }
+    }
+    units.push(unit);
+  }
   for (let i2 = 0; i2 < nodesLength; i2++) {
     const node = nodes[i2];
-    let parent = node.getParent();
-    if (parent !== null && parent.isInline()) {
-      parent = parent.getParent();
-    }
-    if (parent !== null && $isLeafNode2(node) && !movedNodes.has(node.getKey())) {
-      const parentKey = parent.getKey();
+    const unit = units[i2];
+    if (unit !== null && $isLeafNode2(node) && !movedNodes.has(node.getKey())) {
+      const parent = unit.block;
+      const parentKey = unit.key;
       if (elementMapping.get(parentKey) === void 0) {
         const targetElement = createElement2();
-        targetElement.setFormat(parent.getFormatType());
-        targetElement.setIndent(parent.getIndent());
+        if (unit.run === null) {
+          targetElement.setFormat(parent.getFormatType());
+          targetElement.setIndent(parent.getIndent());
+        }
         elements.push(targetElement);
         elementMapping.set(parentKey, targetElement);
-        const children = parent.getChildren();
+        const children = unit.run ?? parent.getChildren();
         targetElement.splice(targetElement.getChildrenSize(), 0, children);
         for (const child of children) {
           movedNodes.add(child.getKey());
@@ -45515,7 +46739,7 @@ function $wrapNodesImpl(selection, nodes, nodesLength, createElement2, wrappingE
             }
           }
         }
-        $removeParentEmptyElements(parent);
+        removals.push(() => $removeParentEmptyElements(parent));
       }
     } else if (emptyElements.has(node.getKey())) {
       if (!$isElementNode2(node)) {
@@ -45525,7 +46749,7 @@ function $wrapNodesImpl(selection, nodes, nodesLength, createElement2, wrappingE
       targetElement.setFormat(node.getFormatType());
       targetElement.setIndent(node.getIndent());
       elements.push(targetElement);
-      node.remove(true);
+      removals.push(() => node.remove(true));
     }
   }
   if (wrappingElement !== null) {
@@ -45535,7 +46759,7 @@ function $wrapNodesImpl(selection, nodes, nodesLength, createElement2, wrappingE
     }
   }
   let lastElement = null;
-  if ($isRootOrShadowRoot2(target)) {
+  if ($isBlockContainer2(target)) {
     if (targetIsPrevSibling) {
       if (wrappingElement !== null) {
         target.insertAfter(wrappingElement);
@@ -45583,6 +46807,9 @@ function $wrapNodesImpl(selection, nodes, nodesLength, createElement2, wrappingE
         lastElement = element;
       }
     }
+  }
+  for (const removal of removals) {
+    removal();
   }
   const prevSelection = $getPreviousSelection2();
   if ($isRangeSelection2(prevSelection) && isPointAttached(prevSelection.anchor) && isPointAttached(prevSelection.focus)) {
@@ -45705,7 +46932,7 @@ function $getSelectionStyleValueForProperty(selection, styleProperty, defaultVal
 var getStyleObjectFromCSS3 = getStyleObjectFromCSS2;
 var trimTextContentFromAnchor = $trimTextContentFromAnchor;
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/selection/dist/LexicalSelection.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/selection/dist/LexicalSelection.js
 var mod16 = true ? LexicalSelection_dev_exports : LexicalSelection_prod_exports;
 var $addNodeStyle2 = mod16.$addNodeStyle;
 var $cloneWithProperties3 = mod16.$cloneWithProperties;
@@ -45734,7 +46961,7 @@ var getCSSFromStyleObject2 = mod16.getCSSFromStyleObject;
 var getStyleObjectFromCSS4 = mod16.getStyleObjectFromCSS;
 var trimTextContentFromAnchor2 = mod16.trimTextContentFromAnchor;
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/utils/dist/LexicalUtils.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/utils/dist/LexicalUtils.dev.js
 var LexicalUtils_dev_exports = {};
 __export(LexicalUtils_dev_exports, {
   $descendantsMatching: () => $descendantsMatching,
@@ -46403,7 +47630,19 @@ function $restoreEditorState(editor, editorState) {
   $setSelection2(selection === null ? null : selection.clone());
 }
 function $hasContentAfter(caret) {
-  return $isExtendableTextPointCaret2(caret) || $getAdjacentSiblingOrParentSiblingCaret2($isTextPointCaret2(caret) ? caret.getSiblingCaret() : caret, "shadowRoot") !== null;
+  if ($isExtendableTextPointCaret2(caret)) {
+    return true;
+  }
+  for (let c2 = $isTextPointCaret2(caret) ? caret.getSiblingCaret() : caret; c2 !== null; c2 = c2.getParentCaret("shadowRoot")) {
+    if (c2.getNodeAtCaret() !== null) {
+      return true;
+    }
+    const parent = $isChildCaret2(c2) ? c2.origin : c2.origin.getParent();
+    if ($isBlockContainer2(parent)) {
+      return false;
+    }
+  }
+  return false;
 }
 function $insertNodeToNearestRoot(node) {
   const selection = $getSelection2() || $getPreviousSelection2();
@@ -46667,7 +47906,7 @@ function $isAtEndOfNode(point, node) {
   return $isAtEdgeOfElement2(point, node, "next");
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/utils/dist/LexicalUtils.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/utils/dist/LexicalUtils.js
 var mod17 = true ? LexicalUtils_dev_exports : LexicalUtils_prod_exports;
 var $descendantsMatching2 = mod17.$descendantsMatching;
 var $dfs2 = mod17.$dfs;
@@ -46735,7 +47974,7 @@ var registerNestedElementResolver2 = mod17.registerNestedElementResolver;
 var removeClassNamesFromElement3 = mod17.removeClassNamesFromElement;
 var selectionAlwaysOnDisplay2 = mod17.selectionAlwaysOnDisplay;
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/extension/dist/LexicalExtensionHorizontalRuleExtension.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/extension/dist/LexicalExtensionHorizontalRuleExtension.dev.js
 var LexicalExtensionHorizontalRuleExtension_dev_exports = {};
 __export(LexicalExtensionHorizontalRuleExtension_dev_exports, {
   $createHorizontalRuleNode: () => $createHorizontalRuleNode,
@@ -46745,7 +47984,7 @@ __export(LexicalExtensionHorizontalRuleExtension_dev_exports, {
   INSERT_HORIZONTAL_RULE_COMMAND: () => INSERT_HORIZONTAL_RULE_COMMAND
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/extension/dist/LexicalExtensionEditorStateExtension.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/extension/dist/LexicalExtensionEditorStateExtension.dev.js
 var LexicalExtensionEditorStateExtension_dev_exports = {};
 __export(LexicalExtensionEditorStateExtension_dev_exports, {
   EditorStateExtension: () => EditorStateExtension
@@ -46759,11 +47998,11 @@ var EditorStateExtension = {
   name: "@lexical/extension/EditorState"
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/extension/dist/LexicalExtensionEditorStateExtension.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/extension/dist/LexicalExtensionEditorStateExtension.js
 var mod18 = true ? LexicalExtensionEditorStateExtension_dev_exports : LexicalExtensionEditorStateExtension_prod_exports;
 var EditorStateExtension2 = mod18.EditorStateExtension;
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/extension/dist/LexicalExtensionNodeSelectionExtension.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/extension/dist/LexicalExtensionNodeSelectionExtension.dev.js
 var LexicalExtensionNodeSelectionExtension_dev_exports = {};
 __export(LexicalExtensionNodeSelectionExtension_dev_exports, {
   NodeSelectionExtension: () => NodeSelectionExtension
@@ -46782,7 +48021,7 @@ var NodeSelectionExtension = {
       } = watchedNodeStore.value;
       let nextSelectedNodeKeys;
       let didChange = false;
-      editorStateStore.value.read(() => {
+      editor.read(editorStateStore.value, () => {
         const selection = $getSelection2();
         if (selection) {
           for (const [key, listeners] of watchedNodeKeys.entries()) {
@@ -46829,11 +48068,11 @@ var NodeSelectionExtension = {
   name: "@lexical/extension/NodeSelection"
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/extension/dist/LexicalExtensionNodeSelectionExtension.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/extension/dist/LexicalExtensionNodeSelectionExtension.js
 var mod19 = true ? LexicalExtensionNodeSelectionExtension_dev_exports : LexicalExtensionNodeSelectionExtension_prod_exports;
 var NodeSelectionExtension2 = mod19.NodeSelectionExtension;
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/extension/dist/LexicalExtensionHorizontalRuleExtension.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/extension/dist/LexicalExtensionHorizontalRuleExtension.dev.js
 var INSERT_HORIZONTAL_RULE_COMMAND = /* @__PURE__ */ createCommand2("INSERT_HORIZONTAL_RULE_COMMAND");
 var HorizontalRuleNode = class extends DecoratorNode2 {
   $config() {
@@ -46980,7 +48219,7 @@ var HorizontalRuleExtension = {
   }
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/extension/dist/LexicalExtensionHorizontalRuleExtension.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/extension/dist/LexicalExtensionHorizontalRuleExtension.js
 var mod20 = true ? LexicalExtensionHorizontalRuleExtension_dev_exports : LexicalExtensionHorizontalRuleExtension_prod_exports;
 var $createHorizontalRuleNode2 = mod20.$createHorizontalRuleNode;
 var $isHorizontalRuleNode2 = mod20.$isHorizontalRuleNode;
@@ -46988,7 +48227,7 @@ var HorizontalRuleExtension2 = mod20.HorizontalRuleExtension;
 var HorizontalRuleNode2 = mod20.HorizontalRuleNode;
 var INSERT_HORIZONTAL_RULE_COMMAND2 = mod20.INSERT_HORIZONTAL_RULE_COMMAND;
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/extension/dist/LexicalExtensionGetExtensionDependency.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/extension/dist/LexicalExtensionGetExtensionDependency.dev.js
 var LexicalExtensionGetExtensionDependency_dev_exports = {};
 __export(LexicalExtensionGetExtensionDependency_dev_exports, {
   $getExtensionDependency: () => $getExtensionDependency,
@@ -46996,7 +48235,7 @@ __export(LexicalExtensionGetExtensionDependency_dev_exports, {
   $getPeerDependency: () => $getPeerDependency
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/extension/dist/LexicalExtensionGetExtensionDependencyFromEditor.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/extension/dist/LexicalExtensionGetExtensionDependencyFromEditor.dev.js
 var LexicalExtensionGetExtensionDependencyFromEditor_dev_exports = {};
 __export(LexicalExtensionGetExtensionDependencyFromEditor_dev_exports, {
   getExtensionDependencyFromEditor: () => getExtensionDependencyFromEditor
@@ -47013,11 +48252,11 @@ function getExtensionDependencyFromEditor(editor, extension) {
   return rep.getExtensionDependency();
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/extension/dist/LexicalExtensionGetExtensionDependencyFromEditor.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/extension/dist/LexicalExtensionGetExtensionDependencyFromEditor.js
 var mod21 = true ? LexicalExtensionGetExtensionDependencyFromEditor_dev_exports : LexicalExtensionGetExtensionDependencyFromEditor_prod_exports;
 var getExtensionDependencyFromEditor2 = mod21.getExtensionDependencyFromEditor;
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/extension/dist/LexicalExtensionGetExtensionDependency.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/extension/dist/LexicalExtensionGetExtensionDependency.dev.js
 function $getExtensionDependency(extension) {
   return getExtensionDependencyFromEditor2($getEditor2(), extension);
 }
@@ -47028,13 +48267,13 @@ function $getPeerDependency(extensionName) {
   return getPeerDependencyFromEditor2($getEditor2(), extensionName);
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/extension/dist/LexicalExtensionGetExtensionDependency.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/extension/dist/LexicalExtensionGetExtensionDependency.js
 var mod22 = true ? LexicalExtensionGetExtensionDependency_dev_exports : LexicalExtensionGetExtensionDependency_prod_exports;
 var $getExtensionDependency2 = mod22.$getExtensionDependency;
 var $getExtensionOutput2 = mod22.$getExtensionOutput;
 var $getPeerDependency2 = mod22.$getPeerDependency;
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/html/dist/LexicalHtml.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/html/dist/LexicalHtml.dev.js
 function formatDevErrorMessage9(message) {
   throw new Error(message);
 }
@@ -49035,27 +50274,40 @@ function $createNodesFromDOM(node, editor, allArtificialNodes, hasBlockAncestorL
         }
       }
       if (currentLexicalNode) {
-        lexicalNodes.push(...Array.isArray(transformNodes) ? transformNodes : [currentLexicalNode]);
+        if (Array.isArray(transformNodes)) {
+          for (const transformNode of transformNodes) {
+            lexicalNodes.push(transformNode);
+          }
+        } else {
+          lexicalNodes.push(currentLexicalNode);
+        }
       }
     }
     if (transformOutput.forChild != null) {
-      forChildMap.set(node.nodeName, transformOutput.forChild);
+      const forChild = transformOutput.forChild;
+      const enclosingForChild = forChildMap.get(node.nodeName);
+      forChildMap.set(node.nodeName, enclosingForChild ? (lexicalNode, parentNode) => {
+        const result = enclosingForChild(lexicalNode, parentNode);
+        return result ? forChild(result, parentNode) : result;
+      } : forChild);
     }
   }
   const children = node.childNodes;
   let childLexicalNodes = [];
   const hasBlockAncestorLexicalNodeForChildren = currentLexicalNode != null && $isRootOrShadowRoot2(currentLexicalNode) ? false : currentLexicalNode != null && $isBlockElementNode2(currentLexicalNode) || hasBlockAncestorLexicalNode;
   for (let i2 = 0; i2 < children.length; i2++) {
-    childLexicalNodes.push(...$createNodesFromDOM(children[i2], editor, allArtificialNodes, hasBlockAncestorLexicalNodeForChildren, new Map(forChildMap), currentLexicalNode));
+    for (const childLexicalNode of $createNodesFromDOM(children[i2], editor, allArtificialNodes, hasBlockAncestorLexicalNodeForChildren, new Map(forChildMap), currentLexicalNode)) {
+      childLexicalNodes.push(childLexicalNode);
+    }
   }
   if (postTransform != null) {
     childLexicalNodes = postTransform(childLexicalNodes);
   }
   if (isBlockDomNode2(node)) {
     if (!hasBlockAncestorLexicalNodeForChildren) {
-      childLexicalNodes = wrapContinuousInlines(node, childLexicalNodes, $createParagraphNode2);
+      childLexicalNodes = $wrapContinuousInlines(node, childLexicalNodes, $createParagraphNode2);
     } else {
-      childLexicalNodes = wrapContinuousInlines(node, childLexicalNodes, () => {
+      childLexicalNodes = $wrapContinuousInlines(node, childLexicalNodes, () => {
         const artificialNode = new ArtificialNode__DO_NOT_USE2();
         allArtificialNodes.push(artificialNode);
         return artificialNode;
@@ -49074,12 +50326,12 @@ function $createNodesFromDOM(node, editor, allArtificialNodes, hasBlockAncestorL
     }
   } else {
     if ($isElementNode2(currentLexicalNode)) {
-      currentLexicalNode.append(...childLexicalNodes);
+      $appendAll2(currentLexicalNode, childLexicalNodes);
     }
   }
   return lexicalNodes;
 }
-function wrapContinuousInlines(domNode, nodes, createWrapperFn) {
+function $wrapContinuousInlines(domNode, nodes, createWrapperFn) {
   const textAlign = domNode.style.textAlign;
   const out = [];
   let continuousInlines = [];
@@ -49095,7 +50347,7 @@ function wrapContinuousInlines(domNode, nodes, createWrapperFn) {
       if (i2 === nodes.length - 1 || i2 < nodes.length - 1 && $isBlockElementNode2(nodes[i2 + 1])) {
         const wrapper = createWrapperFn();
         wrapper.setFormat(textAlign);
-        wrapper.append(...continuousInlines);
+        $appendAll2(wrapper, continuousInlines);
         out.push(wrapper);
         continuousInlines = [];
       }
@@ -49123,7 +50375,7 @@ function isDomNodeBetweenTwoInlineNodes(node) {
   return isInlineDomNode2(node.nextSibling) && isInlineDomNode2(node.previousSibling);
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/html/dist/LexicalHtml.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/html/dist/LexicalHtml.js
 var mod23 = true ? LexicalHtml_dev_exports : LexicalHtml_prod_exports;
 var $appendNodeToHTML2 = mod23.$appendNodeToHTML;
 var $distributeInlineWrapper2 = mod23.$distributeInlineWrapper;
@@ -49172,7 +50424,7 @@ var isElementOfTag2 = mod23.isElementOfTag;
 var parseSelector2 = mod23.parseSelector;
 var sel2 = mod23.sel;
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/clipboard/dist/LexicalClipboard.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/clipboard/dist/LexicalClipboard.dev.js
 function isWithinComposedTree(node, rootElement) {
   for (let current = node; current !== null; ) {
     if (current === rootElement) {
@@ -49724,10 +50976,12 @@ function $generateJSONFromSelectedNodes(editor, selection) {
   const root = $getRoot2();
   const slotFrame = $getSelectionSlotFrame2(selection);
   const topLevelChildren = ($isElementNode2(slotFrame) ? slotFrame : root).getChildren();
-  for (let i2 = 0; i2 < topLevelChildren.length; i2++) {
-    const topLevelNode = topLevelChildren[i2];
-    $appendNodesToJSON(editor, selection, topLevelNode, nodes);
-  }
+  INTERNAL_$withExportMemo2(() => {
+    for (let i2 = 0; i2 < topLevelChildren.length; i2++) {
+      const topLevelNode = topLevelChildren[i2];
+      $appendNodesToJSON(editor, selection, topLevelNode, nodes);
+    }
+  });
   return {
     namespace: editor._config.namespace,
     nodes
@@ -49890,7 +51144,7 @@ var GetClipboardDataExtension = {
   name: "@lexical/clipboard/GetClipboardData"
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/clipboard/dist/LexicalClipboard.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/clipboard/dist/LexicalClipboard.js
 var mod24 = true ? LexicalClipboard_dev_exports : LexicalClipboard_prod_exports;
 var $exportMimeTypeFromSelection2 = mod24.$exportMimeTypeFromSelection;
 var $generateJSONFromSelectedNodes2 = mod24.$generateJSONFromSelectedNodes;
@@ -49913,7 +51167,7 @@ var caretFromPoint2 = mod24.caretFromPoint;
 var copyToClipboard2 = mod24.copyToClipboard;
 var setLexicalClipboardDataTransfer2 = mod24.setLexicalClipboardDataTransfer;
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/extension/dist/LexicalExtensionNormalizeInlineElementsExtension.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/extension/dist/LexicalExtensionNormalizeInlineElementsExtension.dev.js
 var LexicalExtensionNormalizeInlineElementsExtension_dev_exports = {};
 __export(LexicalExtensionNormalizeInlineElementsExtension_dev_exports, {
   NormalizeInlineElementsExtension: () => NormalizeInlineElementsExtension
@@ -49952,11 +51206,11 @@ var NormalizeInlineElementsExtension = {
   }
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/extension/dist/LexicalExtensionNormalizeInlineElementsExtension.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/extension/dist/LexicalExtensionNormalizeInlineElementsExtension.js
 var mod25 = true ? LexicalExtensionNormalizeInlineElementsExtension_dev_exports : LexicalExtensionNormalizeInlineElementsExtension_prod_exports;
 var NormalizeInlineElementsExtension2 = mod25.NormalizeInlineElementsExtension;
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/extension/dist/LexicalExtensionNormalizeTripleClickSelectionExtension.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/extension/dist/LexicalExtensionNormalizeTripleClickSelectionExtension.dev.js
 var LexicalExtensionNormalizeTripleClickSelectionExtension_dev_exports = {};
 __export(LexicalExtensionNormalizeTripleClickSelectionExtension_dev_exports, {
   NormalizeTripleClickSelectionExtension: () => NormalizeTripleClickSelectionExtension
@@ -50095,11 +51349,11 @@ var NormalizeTripleClickSelectionExtension = {
   })
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/extension/dist/LexicalExtensionNormalizeTripleClickSelectionExtension.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/extension/dist/LexicalExtensionNormalizeTripleClickSelectionExtension.js
 var mod26 = true ? LexicalExtensionNormalizeTripleClickSelectionExtension_dev_exports : LexicalExtensionNormalizeTripleClickSelectionExtension_prod_exports;
 var NormalizeTripleClickSelectionExtension2 = mod26.NormalizeTripleClickSelectionExtension;
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/plain-text/dist/LexicalPlainText.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/plain-text/dist/LexicalPlainText.dev.js
 function onCopyForPlainText(event, editor) {
   editor.update(() => {
     if (event !== null) {
@@ -50306,12 +51560,12 @@ var PlainTextExtension = {
   register: registerPlainText
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/plain-text/dist/LexicalPlainText.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/plain-text/dist/LexicalPlainText.js
 var mod27 = true ? LexicalPlainText_dev_exports : LexicalPlainText_prod_exports;
 var PlainTextExtension2 = mod27.PlainTextExtension;
 var registerPlainText2 = mod27.registerPlainText;
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/react/dist/LexicalPlainTextPlugin.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/react/dist/LexicalPlainTextPlugin.dev.js
 function formatDevErrorMessage11(message) {
   throw new Error(message);
 }
@@ -50428,11 +51682,11 @@ function Placeholder({
   }
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/react/dist/LexicalPlainTextPlugin.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/react/dist/LexicalPlainTextPlugin.js
 var mod28 = true ? LexicalPlainTextPlugin_dev_exports : LexicalPlainTextPlugin_prod_exports;
 var PlainTextPlugin2 = mod28.PlainTextPlugin;
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/react/dist/LexicalContentEditable.dev.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/react/dist/LexicalContentEditable.dev.js
 var LexicalContentEditable_dev_exports = {};
 __export(LexicalContentEditable_dev_exports, {
   ContentEditable: () => ContentEditable,
@@ -50605,7 +51859,7 @@ function Placeholder2({
   });
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@lexical/react/dist/LexicalContentEditable.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@lexical/react/dist/LexicalContentEditable.js
 var mod29 = true ? LexicalContentEditable_dev_exports : LexicalContentEditable_prod_exports;
 var ContentEditable2 = mod29.ContentEditable;
 var ContentEditableElement2 = mod29.ContentEditableElement;

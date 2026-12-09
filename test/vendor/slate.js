@@ -28,9 +28,9 @@ var __toESM = (mod, isNodeMode, target) => (target = mod != null ? __create(__ge
   mod
 ));
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/react/cjs/react.development.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/react/cjs/react.development.js
 var require_react_development = __commonJS({
-  "../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/react/cjs/react.development.js"(exports, module) {
+  "../../../../../tmp/tmp.JoUVoOWWHu/node_modules/react/cjs/react.development.js"(exports, module) {
     "use strict";
     (function() {
       function defineDeprecationWarning(methodName, info) {
@@ -1025,9 +1025,9 @@ var require_react_development = __commonJS({
   }
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/react/index.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/react/index.js
 var require_react = __commonJS({
-  "../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/react/index.js"(exports, module) {
+  "../../../../../tmp/tmp.JoUVoOWWHu/node_modules/react/index.js"(exports, module) {
     "use strict";
     if (false) {
       module.exports = null;
@@ -1037,9 +1037,9 @@ var require_react = __commonJS({
   }
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/scheduler/cjs/scheduler.development.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/scheduler/cjs/scheduler.development.js
 var require_scheduler_development = __commonJS({
-  "../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/scheduler/cjs/scheduler.development.js"(exports) {
+  "../../../../../tmp/tmp.JoUVoOWWHu/node_modules/scheduler/cjs/scheduler.development.js"(exports) {
     "use strict";
     (function() {
       function performWorkUntilDeadline() {
@@ -1296,9 +1296,9 @@ var require_scheduler_development = __commonJS({
   }
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/scheduler/index.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/scheduler/index.js
 var require_scheduler = __commonJS({
-  "../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/scheduler/index.js"(exports, module) {
+  "../../../../../tmp/tmp.JoUVoOWWHu/node_modules/scheduler/index.js"(exports, module) {
     "use strict";
     if (false) {
       module.exports = null;
@@ -1308,9 +1308,9 @@ var require_scheduler = __commonJS({
   }
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/react-dom/cjs/react-dom.development.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/react-dom/cjs/react-dom.development.js
 var require_react_dom_development = __commonJS({
-  "../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/react-dom/cjs/react-dom.development.js"(exports) {
+  "../../../../../tmp/tmp.JoUVoOWWHu/node_modules/react-dom/cjs/react-dom.development.js"(exports) {
     "use strict";
     (function() {
       function noop() {
@@ -1563,9 +1563,9 @@ var require_react_dom_development = __commonJS({
   }
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/react-dom/index.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/react-dom/index.js
 var require_react_dom = __commonJS({
-  "../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/react-dom/index.js"(exports, module) {
+  "../../../../../tmp/tmp.JoUVoOWWHu/node_modules/react-dom/index.js"(exports, module) {
     "use strict";
     if (false) {
       checkDCE();
@@ -1576,9 +1576,9 @@ var require_react_dom = __commonJS({
   }
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/react-dom/cjs/react-dom-client.development.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/react-dom/cjs/react-dom-client.development.js
 var require_react_dom_client_development = __commonJS({
-  "../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/react-dom/cjs/react-dom-client.development.js"(exports) {
+  "../../../../../tmp/tmp.JoUVoOWWHu/node_modules/react-dom/cjs/react-dom-client.development.js"(exports) {
     "use strict";
     (function() {
       function findHook(fiber, id) {
@@ -23537,9 +23537,9 @@ var require_react_dom_client_development = __commonJS({
   }
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/react-dom/client.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/react-dom/client.js
 var require_client = __commonJS({
-  "../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/react-dom/client.js"(exports, module) {
+  "../../../../../tmp/tmp.JoUVoOWWHu/node_modules/react-dom/client.js"(exports, module) {
     "use strict";
     if (false) {
       checkDCE();
@@ -23550,9 +23550,9 @@ var require_client = __commonJS({
   }
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/direction/index.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/direction/index.js
 var require_direction = __commonJS({
-  "../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/direction/index.js"(exports, module) {
+  "../../../../../tmp/tmp.JoUVoOWWHu/node_modules/direction/index.js"(exports, module) {
     "use strict";
     module.exports = direction;
     var RTL = "\u0591-\u07FF\uFB1D-\uFDFD\uFE70-\uFEFC";
@@ -23572,9 +23572,9 @@ var require_direction = __commonJS({
   }
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/lodash/isObject.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/lodash/isObject.js
 var require_isObject = __commonJS({
-  "../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/lodash/isObject.js"(exports, module) {
+  "../../../../../tmp/tmp.JoUVoOWWHu/node_modules/lodash/isObject.js"(exports, module) {
     function isObject2(value) {
       var type = typeof value;
       return value != null && (type == "object" || type == "function");
@@ -23583,17 +23583,17 @@ var require_isObject = __commonJS({
   }
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/lodash/_freeGlobal.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/lodash/_freeGlobal.js
 var require_freeGlobal = __commonJS({
-  "../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/lodash/_freeGlobal.js"(exports, module) {
+  "../../../../../tmp/tmp.JoUVoOWWHu/node_modules/lodash/_freeGlobal.js"(exports, module) {
     var freeGlobal = typeof global == "object" && global && global.Object === Object && global;
     module.exports = freeGlobal;
   }
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/lodash/_root.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/lodash/_root.js
 var require_root = __commonJS({
-  "../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/lodash/_root.js"(exports, module) {
+  "../../../../../tmp/tmp.JoUVoOWWHu/node_modules/lodash/_root.js"(exports, module) {
     var freeGlobal = require_freeGlobal();
     var freeSelf = typeof self == "object" && self && self.Object === Object && self;
     var root = freeGlobal || freeSelf || Function("return this")();
@@ -23601,9 +23601,9 @@ var require_root = __commonJS({
   }
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/lodash/now.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/lodash/now.js
 var require_now = __commonJS({
-  "../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/lodash/now.js"(exports, module) {
+  "../../../../../tmp/tmp.JoUVoOWWHu/node_modules/lodash/now.js"(exports, module) {
     var root = require_root();
     var now = function() {
       return root.Date.now();
@@ -23612,9 +23612,9 @@ var require_now = __commonJS({
   }
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/lodash/_trimmedEndIndex.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/lodash/_trimmedEndIndex.js
 var require_trimmedEndIndex = __commonJS({
-  "../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/lodash/_trimmedEndIndex.js"(exports, module) {
+  "../../../../../tmp/tmp.JoUVoOWWHu/node_modules/lodash/_trimmedEndIndex.js"(exports, module) {
     var reWhitespace = /\s/;
     function trimmedEndIndex(string2) {
       var index = string2.length;
@@ -23626,9 +23626,9 @@ var require_trimmedEndIndex = __commonJS({
   }
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/lodash/_baseTrim.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/lodash/_baseTrim.js
 var require_baseTrim = __commonJS({
-  "../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/lodash/_baseTrim.js"(exports, module) {
+  "../../../../../tmp/tmp.JoUVoOWWHu/node_modules/lodash/_baseTrim.js"(exports, module) {
     var trimmedEndIndex = require_trimmedEndIndex();
     var reTrimStart = /^\s+/;
     function baseTrim(string2) {
@@ -23638,18 +23638,18 @@ var require_baseTrim = __commonJS({
   }
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/lodash/_Symbol.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/lodash/_Symbol.js
 var require_Symbol = __commonJS({
-  "../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/lodash/_Symbol.js"(exports, module) {
+  "../../../../../tmp/tmp.JoUVoOWWHu/node_modules/lodash/_Symbol.js"(exports, module) {
     var root = require_root();
     var Symbol2 = root.Symbol;
     module.exports = Symbol2;
   }
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/lodash/_getRawTag.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/lodash/_getRawTag.js
 var require_getRawTag = __commonJS({
-  "../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/lodash/_getRawTag.js"(exports, module) {
+  "../../../../../tmp/tmp.JoUVoOWWHu/node_modules/lodash/_getRawTag.js"(exports, module) {
     var Symbol2 = require_Symbol();
     var objectProto = Object.prototype;
     var hasOwnProperty = objectProto.hasOwnProperty;
@@ -23676,9 +23676,9 @@ var require_getRawTag = __commonJS({
   }
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/lodash/_objectToString.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/lodash/_objectToString.js
 var require_objectToString = __commonJS({
-  "../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/lodash/_objectToString.js"(exports, module) {
+  "../../../../../tmp/tmp.JoUVoOWWHu/node_modules/lodash/_objectToString.js"(exports, module) {
     var objectProto = Object.prototype;
     var nativeObjectToString = objectProto.toString;
     function objectToString(value) {
@@ -23688,9 +23688,9 @@ var require_objectToString = __commonJS({
   }
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/lodash/_baseGetTag.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/lodash/_baseGetTag.js
 var require_baseGetTag = __commonJS({
-  "../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/lodash/_baseGetTag.js"(exports, module) {
+  "../../../../../tmp/tmp.JoUVoOWWHu/node_modules/lodash/_baseGetTag.js"(exports, module) {
     var Symbol2 = require_Symbol();
     var getRawTag = require_getRawTag();
     var objectToString = require_objectToString();
@@ -23707,9 +23707,9 @@ var require_baseGetTag = __commonJS({
   }
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/lodash/isObjectLike.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/lodash/isObjectLike.js
 var require_isObjectLike = __commonJS({
-  "../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/lodash/isObjectLike.js"(exports, module) {
+  "../../../../../tmp/tmp.JoUVoOWWHu/node_modules/lodash/isObjectLike.js"(exports, module) {
     function isObjectLike(value) {
       return value != null && typeof value == "object";
     }
@@ -23717,9 +23717,9 @@ var require_isObjectLike = __commonJS({
   }
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/lodash/isSymbol.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/lodash/isSymbol.js
 var require_isSymbol = __commonJS({
-  "../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/lodash/isSymbol.js"(exports, module) {
+  "../../../../../tmp/tmp.JoUVoOWWHu/node_modules/lodash/isSymbol.js"(exports, module) {
     var baseGetTag = require_baseGetTag();
     var isObjectLike = require_isObjectLike();
     var symbolTag = "[object Symbol]";
@@ -23730,9 +23730,9 @@ var require_isSymbol = __commonJS({
   }
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/lodash/toNumber.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/lodash/toNumber.js
 var require_toNumber = __commonJS({
-  "../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/lodash/toNumber.js"(exports, module) {
+  "../../../../../tmp/tmp.JoUVoOWWHu/node_modules/lodash/toNumber.js"(exports, module) {
     var baseTrim = require_baseTrim();
     var isObject2 = require_isObject();
     var isSymbol = require_isSymbol();
@@ -23763,9 +23763,9 @@ var require_toNumber = __commonJS({
   }
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/lodash/debounce.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/lodash/debounce.js
 var require_debounce = __commonJS({
-  "../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/lodash/debounce.js"(exports, module) {
+  "../../../../../tmp/tmp.JoUVoOWWHu/node_modules/lodash/debounce.js"(exports, module) {
     var isObject2 = require_isObject();
     var now = require_now();
     var toNumber = require_toNumber();
@@ -23857,9 +23857,9 @@ var require_debounce = __commonJS({
   }
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/lodash/throttle.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/lodash/throttle.js
 var require_throttle = __commonJS({
-  "../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/lodash/throttle.js"(exports, module) {
+  "../../../../../tmp/tmp.JoUVoOWWHu/node_modules/lodash/throttle.js"(exports, module) {
     var debounce2 = require_debounce();
     var isObject2 = require_isObject();
     var FUNC_ERROR_TEXT = "Expected a function";
@@ -23882,9 +23882,9 @@ var require_throttle = __commonJS({
   }
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/is-hotkey/lib/index.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/is-hotkey/lib/index.js
 var require_lib = __commonJS({
-  "../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/is-hotkey/lib/index.js"(exports) {
+  "../../../../../tmp/tmp.JoUVoOWWHu/node_modules/is-hotkey/lib/index.js"(exports) {
     "use strict";
     Object.defineProperty(exports, "__esModule", {
       value: true
@@ -24079,11 +24079,11 @@ var require_lib = __commonJS({
   }
 });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/slate-entry.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/slate-entry.js
 var import_react2 = __toESM(require_react());
 var import_client = __toESM(require_client());
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/slate/dist/index.es.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/slate/dist/index.es.js
 var PathRef = {
   transform(ref, op) {
     const {
@@ -24495,7 +24495,11 @@ var Range = {
     if (!intersectionRange) {
       return false;
     }
-    return Range.equals(intersectionRange, target);
+    const [start2, end2] = Range.edges(target);
+    return Range.equals(intersectionRange, {
+      anchor: start2,
+      focus: end2
+    });
   },
   includes(range2, target) {
     if (Location.isRange(target)) {
@@ -24504,7 +24508,7 @@ var Range = {
       }
       const [rs, re] = Range.edges(range2);
       const [ts, te] = Range.edges(target);
-      return Point.isBefore(rs, ts) && Point.isAfter(re, te);
+      return Point.isBefore(ts, rs) && Point.isAfter(te, re);
     }
     const [start2, end2] = Range.edges(range2);
     let isAfterStart = false;
@@ -25158,7 +25162,9 @@ var isDeepEqual = (a, b) => {
       if (!isDeepEqual(valueA, valueB)) return false;
     }
     for (const key in b) {
-      if (a[key] === void 0 && b[key] !== void 0) return false;
+      const valueA = Object.hasOwn(a, key) ? a[key] : void 0;
+      const valueB = Object.hasOwn(b, key) ? b[key] : void 0;
+      if (valueA === void 0 && valueB !== void 0) return false;
     }
     return true;
   }
@@ -30302,13 +30308,13 @@ var createEditor = () => {
   return editor;
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/slate-react/dist/index.es.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/slate-react/dist/index.es.js
 var import_direction = __toESM(require_direction());
 var import_debounce = __toESM(require_debounce());
 var import_throttle = __toESM(require_throttle());
 var import_react = __toESM(require_react());
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/compute-scroll-into-view/dist/index.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/compute-scroll-into-view/dist/index.js
 var t = (t2) => "object" == typeof t2 && null != t2 && 1 === t2.nodeType;
 var e = (t2, e3) => (!e3 || "hidden" !== t2) && ("visible" !== t2 && "clip" !== t2);
 var n = (t2, n3) => {
@@ -30370,7 +30376,7 @@ var r = (e3, r2) => {
   return L;
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/scroll-into-view-if-needed/dist/index.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/scroll-into-view-if-needed/dist/index.js
 var o2 = (t2) => false === t2 ? { block: "end", inline: "nearest" } : ((t3) => t3 === Object(t3) && 0 !== Object.keys(t3).length)(t2) ? t2 : { block: "start", inline: "nearest" };
 function e2(e3, r2) {
   if (!e3.isConnected || !((t2) => {
@@ -30393,7 +30399,7 @@ function e2(e3, r2) {
   }
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/slate-dom/dist/index.es.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/slate-dom/dist/index.es.js
 var import_is_hotkey = __toESM(require_lib());
 function _typeof2(o3) {
   "@babel/helpers - typeof";
@@ -32459,27 +32465,27 @@ var splitDecorationsByChild = (editor, node2, decorations) => {
   return decorationsByChild;
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/slate-react/dist/index.es.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/slate-react/dist/index.es.js
 var import_react_dom = __toESM(require_react_dom());
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@juggle/resize-observer/lib/utils/resizeObservers.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@juggle/resize-observer/lib/utils/resizeObservers.js
 var resizeObservers = [];
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@juggle/resize-observer/lib/algorithms/hasActiveObservations.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@juggle/resize-observer/lib/algorithms/hasActiveObservations.js
 var hasActiveObservations = function() {
   return resizeObservers.some(function(ro) {
     return ro.activeTargets.length > 0;
   });
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@juggle/resize-observer/lib/algorithms/hasSkippedObservations.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@juggle/resize-observer/lib/algorithms/hasSkippedObservations.js
 var hasSkippedObservations = function() {
   return resizeObservers.some(function(ro) {
     return ro.skippedTargets.length > 0;
   });
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@juggle/resize-observer/lib/algorithms/deliverResizeLoopError.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@juggle/resize-observer/lib/algorithms/deliverResizeLoopError.js
 var msg = "ResizeObserver loop completed with undelivered notifications.";
 var deliverResizeLoopError = function() {
   var event;
@@ -32495,7 +32501,7 @@ var deliverResizeLoopError = function() {
   window.dispatchEvent(event);
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@juggle/resize-observer/lib/ResizeObserverBoxOptions.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@juggle/resize-observer/lib/ResizeObserverBoxOptions.js
 var ResizeObserverBoxOptions;
 (function(ResizeObserverBoxOptions2) {
   ResizeObserverBoxOptions2["BORDER_BOX"] = "border-box";
@@ -32503,12 +32509,12 @@ var ResizeObserverBoxOptions;
   ResizeObserverBoxOptions2["DEVICE_PIXEL_CONTENT_BOX"] = "device-pixel-content-box";
 })(ResizeObserverBoxOptions || (ResizeObserverBoxOptions = {}));
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@juggle/resize-observer/lib/utils/freeze.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@juggle/resize-observer/lib/utils/freeze.js
 var freeze = function(obj) {
   return Object.freeze(obj);
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@juggle/resize-observer/lib/ResizeObserverSize.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@juggle/resize-observer/lib/ResizeObserverSize.js
 var ResizeObserverSize = /* @__PURE__ */ (function() {
   function ResizeObserverSize2(inlineSize, blockSize) {
     this.inlineSize = inlineSize;
@@ -32518,7 +32524,7 @@ var ResizeObserverSize = /* @__PURE__ */ (function() {
   return ResizeObserverSize2;
 })();
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@juggle/resize-observer/lib/DOMRectReadOnly.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@juggle/resize-observer/lib/DOMRectReadOnly.js
 var DOMRectReadOnly = (function() {
   function DOMRectReadOnly2(x, y, width, height) {
     this.x = x;
@@ -32541,7 +32547,7 @@ var DOMRectReadOnly = (function() {
   return DOMRectReadOnly2;
 })();
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@juggle/resize-observer/lib/utils/element.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@juggle/resize-observer/lib/utils/element.js
 var isSVG = function(target) {
   return target instanceof SVGElement && "getBBox" in target;
 };
@@ -32579,10 +32585,10 @@ var isReplacedElement = function(target) {
   return false;
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@juggle/resize-observer/lib/utils/global.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@juggle/resize-observer/lib/utils/global.js
 var global2 = typeof window !== "undefined" ? window : {};
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@juggle/resize-observer/lib/algorithms/calculateBoxSize.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@juggle/resize-observer/lib/algorithms/calculateBoxSize.js
 var cache = /* @__PURE__ */ new WeakMap();
 var scrollRegexp = /auto|scroll/;
 var verticalRegexp = /^tb|vertical/;
@@ -32666,7 +32672,7 @@ var calculateBoxSize = function(target, observedBox, forceRecalculation) {
   }
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@juggle/resize-observer/lib/ResizeObserverEntry.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@juggle/resize-observer/lib/ResizeObserverEntry.js
 var ResizeObserverEntry = /* @__PURE__ */ (function() {
   function ResizeObserverEntry2(target) {
     var boxes = calculateBoxSizes(target);
@@ -32679,7 +32685,7 @@ var ResizeObserverEntry = /* @__PURE__ */ (function() {
   return ResizeObserverEntry2;
 })();
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@juggle/resize-observer/lib/algorithms/calculateDepthForNode.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@juggle/resize-observer/lib/algorithms/calculateDepthForNode.js
 var calculateDepthForNode = function(node2) {
   if (isHidden(node2)) {
     return Infinity;
@@ -32693,7 +32699,7 @@ var calculateDepthForNode = function(node2) {
   return depth;
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@juggle/resize-observer/lib/algorithms/broadcastActiveObservations.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@juggle/resize-observer/lib/algorithms/broadcastActiveObservations.js
 var broadcastActiveObservations = function() {
   var shallowestDepth = Infinity;
   var callbacks2 = [];
@@ -32723,7 +32729,7 @@ var broadcastActiveObservations = function() {
   return shallowestDepth;
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@juggle/resize-observer/lib/algorithms/gatherActiveObservationsAtDepth.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@juggle/resize-observer/lib/algorithms/gatherActiveObservationsAtDepth.js
 var gatherActiveObservationsAtDepth = function(depth) {
   resizeObservers.forEach(function processObserver(ro) {
     ro.activeTargets.splice(0, ro.activeTargets.length);
@@ -32740,7 +32746,7 @@ var gatherActiveObservationsAtDepth = function(depth) {
   });
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@juggle/resize-observer/lib/utils/process.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@juggle/resize-observer/lib/utils/process.js
 var process2 = function() {
   var depth = 0;
   gatherActiveObservationsAtDepth(depth);
@@ -32754,7 +32760,7 @@ var process2 = function() {
   return depth > 0;
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@juggle/resize-observer/lib/utils/queueMicroTask.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@juggle/resize-observer/lib/utils/queueMicroTask.js
 var trigger;
 var callbacks = [];
 var notify = function() {
@@ -32778,14 +32784,14 @@ var queueMicroTask = function(callback) {
   trigger();
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@juggle/resize-observer/lib/utils/queueResizeObserver.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@juggle/resize-observer/lib/utils/queueResizeObserver.js
 var queueResizeObserver = function(cb) {
   queueMicroTask(function ResizeObserver2() {
     requestAnimationFrame(cb);
   });
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@juggle/resize-observer/lib/utils/scheduler.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@juggle/resize-observer/lib/utils/scheduler.js
 var watching = 0;
 var isWatching = function() {
   return !!watching;
@@ -32894,7 +32900,7 @@ var updateCount = function(n3) {
   !watching && scheduler.stop();
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@juggle/resize-observer/lib/ResizeObservation.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@juggle/resize-observer/lib/ResizeObservation.js
 var skipNotifyOnElement = function(target) {
   return !isSVG(target) && !isReplacedElement(target) && getComputedStyle(target).display === "inline";
 };
@@ -32920,7 +32926,7 @@ var ResizeObservation = (function() {
   return ResizeObservation2;
 })();
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@juggle/resize-observer/lib/ResizeObserverDetail.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@juggle/resize-observer/lib/ResizeObserverDetail.js
 var ResizeObserverDetail = /* @__PURE__ */ (function() {
   function ResizeObserverDetail2(resizeObserver, callback) {
     this.activeTargets = [];
@@ -32932,7 +32938,7 @@ var ResizeObserverDetail = /* @__PURE__ */ (function() {
   return ResizeObserverDetail2;
 })();
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@juggle/resize-observer/lib/ResizeObserverController.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@juggle/resize-observer/lib/ResizeObserverController.js
 var observerMap = /* @__PURE__ */ new WeakMap();
 var getObservationIndex = function(observationTargets, target) {
   for (var i = 0; i < observationTargets.length; i += 1) {
@@ -32980,7 +32986,7 @@ var ResizeObserverController = (function() {
   return ResizeObserverController2;
 })();
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/@juggle/resize-observer/lib/ResizeObserver.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/@juggle/resize-observer/lib/ResizeObserver.js
 var ResizeObserver = (function() {
   function ResizeObserver2(callback) {
     if (arguments.length === 0) {
@@ -33018,7 +33024,7 @@ var ResizeObserver = (function() {
   return ResizeObserver2;
 })();
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/slate-react/dist/index.es.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/slate-react/dist/index.es.js
 function _objectWithoutPropertiesLoose3(r2, e3) {
   if (null == r2) return {};
   var t2 = {};
@@ -35248,6 +35254,9 @@ function useSelectorContext() {
     eventListeners.current.add(callback);
     return () => {
       eventListeners.current.delete(callback);
+      if (_deferred) {
+        deferredEventListeners.current.delete(callbackProp);
+      }
     };
   }, []);
   const selectorContext = (0, import_react.useMemo)(() => ({
@@ -35886,10 +35895,7 @@ var Editable = /* @__PURE__ */ (0, import_react.forwardRef)((props, forwardedRef
         }
       }
       if (selection && !ReactEditor.hasRange(editor, selection)) {
-        editor.selection = ReactEditor.toSlateRange(editor, domSelection, {
-          exactMatch: false,
-          suppressThrow: true
-        });
+        editor.selection = ReactEditor.resolveSlateRange(editor, domSelection);
         return;
       }
       const pending = state.pendingSelection;

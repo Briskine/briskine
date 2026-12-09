@@ -1,4 +1,4 @@
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/squire-rte/dist/squire.mjs
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/squire-rte/dist/squire.mjs
 var gt = () => true;
 var _ = class {
   constructor(t, e, n) {

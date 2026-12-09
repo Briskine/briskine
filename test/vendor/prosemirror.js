@@ -1,4 +1,4 @@
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/orderedmap/dist/index.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/orderedmap/dist/index.js
 function OrderedMap(content) {
   this.content = content;
 }
@@ -117,7 +117,7 @@ OrderedMap.from = function(value) {
 };
 var dist_default = OrderedMap;
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/prosemirror-model/dist/index.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/prosemirror-model/dist/index.js
 function findDiffStart(a, b, pos) {
   for (let i = 0; ; i++) {
     if (i == a.childCount || i == b.childCount)
@@ -3337,7 +3337,7 @@ function renderSpec(doc3, structure, xmlNS, blockArraysIn) {
   return { dom, contentDOM };
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/prosemirror-transform/dist/index.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/prosemirror-transform/dist/index.js
 var lower16 = 65535;
 var factor16 = Math.pow(2, 16);
 function makeRecover(index, offset) {
@@ -3543,9 +3543,11 @@ var Mapping = class _Mapping {
   mirroring information).
   */
   appendMapping(mapping) {
-    for (let i = 0, startSize = this._maps.length; i < mapping._maps.length; i++) {
+    for (let i = mapping.from, startSize = this._maps.length; i < mapping.to; i++) {
       let mirr = mapping.getMirror(i);
-      this.appendMap(mapping._maps[i], mirr != null && mirr < i ? startSize + mirr : void 0);
+      if (mirr != null)
+        mirr = mirr < i && mirr >= mapping.from ? startSize + (mirr - mapping.from) : void 0;
+      this.appendMap(mapping._maps[i], mirr);
     }
   }
   /**
@@ -3572,9 +3574,11 @@ var Mapping = class _Mapping {
   Append the inverse of the given mapping to this one.
   */
   appendMappingInverted(mapping) {
-    for (let i = mapping.maps.length - 1, totalSize = this._maps.length + mapping._maps.length; i >= 0; i--) {
+    for (let i = mapping.to - 1, totalSize = this._maps.length + (mapping.to - mapping.from); i >= mapping.from; i--) {
       let mirr = mapping.getMirror(i);
-      this.appendMap(mapping._maps[i].invert(), mirr != null && mirr > i ? totalSize - mirr - 1 : void 0);
+      if (mirr != null)
+        mirr = mirr > i && mirr < mapping.to ? totalSize - (mirr - mapping.from) - 1 : void 0;
+      this.appendMap(mapping._maps[i].invert(), mirr);
     }
   }
   /**
@@ -3856,7 +3860,15 @@ var MarkSetStep = class _MarkSetStep extends Step {
     return new StepResult(doc3, null);
   }
   invert(doc3) {
-    return new _MarkSetStep(this.steps.map((s) => s.invert(doc3)));
+    let steps = [];
+    for (let step of this.steps) {
+      let inv = step.invert(doc3);
+      if (inv instanceof _MarkSetStep)
+        inv.steps.forEach((s) => steps.push(s));
+      else
+        steps.push(inv);
+    }
+    return new _MarkSetStep(steps);
   }
   map(mapping) {
     let result = [];
@@ -4372,16 +4384,23 @@ function dropPoint(doc3, pos, slice) {
   for (let pass = 1; pass <= (slice.openStart == 0 && slice.size ? 2 : 1); pass++) {
     for (let d = $pos.depth; d >= 0; d--) {
       let bias = d == $pos.depth ? 0 : $pos.pos <= ($pos.start(d + 1) + $pos.end(d + 1)) / 2 ? -1 : 1;
-      let insertPos = $pos.index(d) + (bias > 0 ? 1 : 0);
-      let parent = $pos.node(d), fits = false;
-      if (pass == 1) {
-        fits = parent.canReplace(insertPos, insertPos, content);
-      } else {
-        let wrapping = parent.contentMatchAt(insertPos).findWrapping(content.firstChild.type);
-        fits = wrapping && parent.canReplaceWith(insertPos, insertPos, wrapping[0]);
+      for (let attempt = 0; attempt < 2; attempt++) {
+        if (attempt) {
+          if (!bias)
+            break;
+          bias = -bias;
+        }
+        let insertPos = $pos.index(d) + (bias > 0 ? 1 : 0);
+        let parent = $pos.node(d), fits = false;
+        if (pass == 1) {
+          fits = parent.canReplace(insertPos, insertPos, content);
+        } else {
+          let wrapping = parent.contentMatchAt(insertPos).findWrapping(content.firstChild.type);
+          fits = wrapping && parent.canReplaceWith(insertPos, insertPos, wrapping[0]);
+        }
+        if (fits)
+          return bias == 0 ? $pos.pos : bias < 0 ? $pos.before(d + 1) : $pos.after(d + 1);
       }
-      if (fits)
-        return bias == 0 ? $pos.pos : bias < 0 ? $pos.before(d + 1) : $pos.after(d + 1);
     }
   }
   return null;
@@ -5137,7 +5156,7 @@ var Transform = class {
   }
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/prosemirror-state/dist/index.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/prosemirror-state/dist/index.js
 var classesById = /* @__PURE__ */ Object.create(null);
 var Selection = class {
   /**
@@ -6006,7 +6025,7 @@ var EditorState = class _EditorState {
   }
 };
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/prosemirror-view/dist/index.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/prosemirror-view/dist/index.js
 var domIndex = function(node) {
   for (var index = 0; ; index++) {
     node = node.previousSibling;
@@ -6014,23 +6033,23 @@ var domIndex = function(node) {
       return index;
   }
 };
-var parentNode = function(node) {
+function parentNode(node) {
   let parent = node.assignedSlot || node.parentNode;
   return parent && parent.nodeType == 11 ? parent.host : parent;
-};
+}
 var reusedRange = null;
-var textRange = function(node, from, to) {
+function textRange(node, from, to) {
   let range = reusedRange || (reusedRange = document.createRange());
   range.setEnd(node, to == null ? node.nodeValue.length : to);
   range.setStart(node, from || 0);
   return range;
-};
-var clearReusedRange = function() {
+}
+function clearReusedRange() {
   reusedRange = null;
-};
-var isEquivalentPosition = function(node, off, targetNode, targetOff) {
+}
+function isEquivalentPosition(node, off, targetNode, targetOff) {
   return targetNode && (scanFor(node, off, targetNode, targetOff, -1) || scanFor(node, off, targetNode, targetOff, 1));
-};
+}
 var atomElements = /^(img|br|input|textarea|hr)$/i;
 function scanFor(node, off, targetNode, targetOff, dir) {
   var _a;
@@ -6039,7 +6058,7 @@ function scanFor(node, off, targetNode, targetOff, dir) {
       return true;
     if (off == (dir < 0 ? 0 : nodeSize(node))) {
       let parent = node.parentNode;
-      if (!parent || !isElt(parent) || hasBlockDesc(node) || atomElements.test(node.nodeName) || node.contentEditable == "false")
+      if (!parent || !isElt(parent) || hasNodeDesc(node) || atomElements.test(node.nodeName) || node.contentEditable == "false")
         return false;
       off = domIndex(node) + (dir < 0 ? 0 : 1);
       node = parent;
@@ -6050,6 +6069,8 @@ function scanFor(node, off, targetNode, targetOff, dir) {
           off += dir;
         else
           return false;
+      } else if (hasNodeDesc(child) || atomElements.test(child.nodeName)) {
+        return false;
       } else {
         node = child;
         off = dir < 0 ? nodeSize(node) : 0;
@@ -6071,7 +6092,7 @@ function isText(node) {
 function contains(parent, child) {
   return child ? parent.contains(isElt(child) ? child : child.parentNode) : false;
 }
-function textNodeBefore$1(node, offset) {
+function textNodeBefore(node, offset) {
   for (; ; ) {
     if (isText(node) && offset)
       return node;
@@ -6080,7 +6101,7 @@ function textNodeBefore$1(node, offset) {
         return null;
       node = node.childNodes[offset - 1];
       offset = nodeSize(node);
-    } else if (node.parentNode && !hasBlockDesc(node)) {
+    } else if (node.parentNode && !hasNodeDesc(node, true)) {
       offset = domIndex(node);
       node = node.parentNode;
     } else {
@@ -6088,7 +6109,7 @@ function textNodeBefore$1(node, offset) {
     }
   }
 }
-function textNodeAfter$1(node, offset) {
+function textNodeAfter(node, offset) {
   for (; ; ) {
     if (isText(node) && offset < node.nodeValue.length)
       return node;
@@ -6097,7 +6118,7 @@ function textNodeAfter$1(node, offset) {
         return null;
       node = node.childNodes[offset];
       offset = 0;
-    } else if (node.parentNode && !hasBlockDesc(node)) {
+    } else if (node.parentNode && !hasNodeDesc(node, true)) {
       offset = domIndex(node) + 1;
       node = node.parentNode;
     } else {
@@ -6117,16 +6138,21 @@ function isOnEdge(node, offset, parent) {
     atEnd = atEnd && index == nodeSize(node);
   }
 }
-function hasBlockDesc(dom) {
+function hasNodeDesc(dom, isBlock = false) {
   let desc;
   for (let cur = dom; cur; cur = cur.parentNode)
     if (desc = cur.pmViewDesc)
       break;
-  return desc && desc.node && desc.node.isBlock && (desc.dom == dom || desc.contentDOM == dom);
+  return desc && desc.node && (!isBlock || desc.node.isBlock) && (desc.dom == dom || desc.contentDOM == dom);
 }
-var selectionCollapsed = function(domSel) {
+function selectionCollapsed(domSel) {
   return domSel.focusNode && isEquivalentPosition(domSel.focusNode, domSel.focusOffset, domSel.anchorNode, domSel.anchorOffset);
-};
+}
+function writeSelection(sel, range) {
+  sel.collapse(range.anchorNode, range.anchorOffset);
+  if (range.focusNode != range.anchorNode || range.focusOffset != range.anchorOffset)
+    sel.extend(range.focusNode, range.focusOffset);
+}
 function keyEvent(keyCode, key) {
   let event = document.createEvent("Event");
   event.initEvent("keydown", true, true);
@@ -6158,17 +6184,12 @@ function caretFromPoint(doc3, x, y) {
 var nav = typeof navigator != "undefined" ? navigator : null;
 var doc2 = typeof document != "undefined" ? document : null;
 var agent = nav && nav.userAgent || "";
-var ie_edge = /Edge\/(\d+)/.exec(agent);
-var ie_upto10 = /MSIE \d/.exec(agent);
-var ie_11up = /Trident\/(?:[7-9]|\d{2,})\..*rv:(\d+)/.exec(agent);
-var ie = !!(ie_upto10 || ie_11up || ie_edge);
-var ie_version = ie_upto10 ? document.documentMode : ie_11up ? +ie_11up[1] : ie_edge ? +ie_edge[1] : 0;
-var gecko = !ie && /gecko\/(\d+)/i.test(agent);
+var gecko = /gecko\/(\d+)/i.test(agent) && !/edge?\//i.test(agent);
 gecko && +(/Firefox\/(\d+)/.exec(agent) || [0, 0])[1];
-var _chrome = !ie && /Chrome\/(\d+)/.exec(agent);
+var _chrome = /Chrome\/(\d+)/.exec(agent);
 var chrome = !!_chrome;
 var chrome_version = _chrome ? +_chrome[1] : 0;
-var safari = !ie && !!nav && /Apple Computer/.test(nav.vendor);
+var safari = !!nav && /Apple Computer/.test(nav.vendor);
 var ios = safari && (/Mobile\/\w+/.test(agent) || !!nav && nav.maxTouchPoints > 2);
 var mac = ios || (nav ? /Mac/.test(nav.platform) : false);
 var windows = nav ? /Win/.test(nav.platform) : false;
@@ -6204,6 +6225,27 @@ function clientRect(node) {
     top: rect.top,
     bottom: rect.top + node.clientHeight * scaleY
   };
+}
+function rectNextTo(node, offset, dir) {
+  for (; ; ) {
+    if (dir < 0 ? offset : offset < nodeSize(node)) {
+      if (isText(node))
+        return singleRect(textRange(node, offset + (dir < 0 ? -1 : 0), offset + (dir > 0 ? 1 : 0)), -dir);
+      let next = node.childNodes[dir < 0 ? offset - 1 : offset];
+      if (isText(next)) {
+        node = next;
+        offset = dir < 0 ? next.nodeValue.length : 0;
+      } else if (isElt(next))
+        return singleRect(next, -dir);
+      else
+        return null;
+    } else if (hasNodeDesc(node, true) || !node.parentNode) {
+      return null;
+    } else {
+      offset = domIndex(node) + (dir < 0 ? 0 : 1);
+      node = node.parentNode;
+    }
+  }
 }
 function scrollRectIntoView(view, rect, startDOM) {
   if (!nonZero(rect) && rect.left == 0)
@@ -6384,33 +6426,44 @@ function posFromElement(view, elt, coords) {
     let rect = node.getBoundingClientRect();
     bias = rect.left != rect.right && coords.left > (rect.left + rect.right) / 2 ? 1 : -1;
   }
-  return view.docView.posFromDOM(node, offset, bias);
+  return { pos: view.docView.posFromDOM(node, offset, bias), affinity: affinityFromCoords(node, offset, coords) };
+}
+function horizDist(x, rect) {
+  return x < rect.left ? rect.left - x : x > rect.right ? x - rect.right : 0;
+}
+function affinityFromCoords(node, offset, coords) {
+  let before = rectNextTo(node, offset, -1), after = rectNextTo(node, offset, 1);
+  if (!before)
+    return 1;
+  if (!after)
+    return -1;
+  if (before.bottom <= after.top)
+    return coords.top > (before.bottom + after.top) / 2 ? 1 : -1;
+  return horizDist(coords.left, before) < horizDist(coords.left, after) ? -1 : 1;
 }
 function posFromCaret(view, node, offset, coords) {
-  let outsideBlock = -1;
-  for (let cur = node, sawBlock = false; ; ) {
-    if (cur == view.dom)
-      break;
+  let outsideBlock = -1, outsideAffinity = 0;
+  for (let cur = node; cur != view.dom; ) {
     let desc = view.docView.nearestDesc(cur, true), rect;
     if (!desc)
       return null;
-    if (isElt(desc.dom) && (desc.node.isBlock && desc.parent || !desc.contentDOM) && // Ignore elements with zero-size bounding rectangles
-    ((rect = desc.dom.getBoundingClientRect()).width || rect.height)) {
-      if (desc.node.isBlock && desc.parent && !/^T(R|BODY|HEAD|FOOT)$/.test(desc.dom.nodeName)) {
-        if (!sawBlock && rect.left > coords.left || rect.top > coords.top)
-          outsideBlock = desc.posBefore;
-        else if (!sawBlock && rect.right < coords.left || rect.bottom < coords.top)
-          outsideBlock = desc.posAfter;
-        sawBlock = true;
-      }
-      if (!desc.contentDOM && outsideBlock < 0 && !desc.node.isText) {
+    if (isElt(desc.dom) && ((rect = desc.dom.getBoundingClientRect()).width || rect.height)) {
+      if (!desc.contentDOM && !desc.node.isText && coords.left >= rect.left && coords.left <= rect.right && coords.top >= rect.top && coords.top <= rect.bottom) {
         let before = desc.node.isBlock ? coords.top < (rect.top + rect.bottom) / 2 : coords.left < (rect.left + rect.right) / 2;
-        return before ? desc.posBefore : desc.posAfter;
+        return { pos: before ? desc.posBefore : desc.posAfter, affinity: before ? 1 : -1 };
+      }
+      if (desc.node.isBlock && desc.parent && !/^T(R|BODY|HEAD|FOOT)$/.test(desc.dom.nodeName) && (coords.top < rect.top || coords.top > rect.bottom)) {
+        [outsideBlock, outsideAffinity] = coords.top < rect.top ? [desc.posBefore, 1] : [desc.posAfter, -1];
       }
     }
     cur = desc.dom.parentNode;
   }
-  return outsideBlock > -1 ? outsideBlock : view.docView.posFromDOM(node, offset, -1);
+  if (outsideBlock > -1)
+    return { pos: outsideBlock, affinity: outsideAffinity };
+  return {
+    pos: view.docView.posFromDOM(node, offset, -1),
+    affinity: affinityFromCoords(node, offset, coords)
+  };
 }
 function elementFromPoint(element, coords, box) {
   let len = element.childNodes.length;
@@ -6437,7 +6490,7 @@ function posAtCoords(view, coords) {
   if (caret)
     ({ node, offset } = caret);
   let elt = (view.root.elementFromPoint ? view.root : doc3).elementFromPoint(coords.left, coords.top);
-  let pos;
+  let pos, affinity = 0;
   if (!elt || !view.dom.contains(elt)) {
     let box = view.dom.getBoundingClientRect();
     if (!inRect(coords, box))
@@ -6464,15 +6517,18 @@ function posAtCoords(view, coords) {
     let prev;
     if (webkit && offset && isElt(node) && isElt(prev = node.childNodes[offset - 1]) && prev.contentEditable == "false" && prev.getBoundingClientRect().top >= coords.top)
       offset--;
-    if (node == view.dom && offset == node.childNodes.length - 1 && isElt(node.lastChild) && coords.top > node.lastChild.getBoundingClientRect().bottom)
+    if (node == view.dom && offset == node.childNodes.length - 1 && isElt(node.lastChild) && coords.top > node.lastChild.getBoundingClientRect().bottom) {
       pos = view.state.doc.content.size;
-    else if (offset == 0 || !isElt(node) || node.childNodes[offset - 1].nodeName != "BR")
-      pos = posFromCaret(view, node, offset, coords);
+    } else if (offset == 0 || !isElt(node) || node.childNodes[offset - 1].nodeName != "BR") {
+      let found2 = posFromCaret(view, node, offset, coords);
+      if (found2)
+        ({ pos, affinity } = found2);
+    }
   }
   if (pos == null)
-    pos = posFromElement(view, elt, coords);
+    ({ pos, affinity } = posFromElement(view, elt, coords));
   let desc = view.docView.nearestDesc(elt, true);
-  return { pos, inside: desc ? desc.posAtStart - desc.border : -1 };
+  return { pos, inside: desc ? desc.posAtStart - desc.border : -1, affinity };
 }
 function nonZero(rect) {
   return rect.top < rect.bottom || rect.left < rect.right;
@@ -6620,18 +6676,13 @@ function endOfTextblockHorizontal(view, state, dir) {
   if (!maybeRTL.test($head.parent.textContent) || !sel.modify)
     return dir == "left" || dir == "backward" ? atStart : atEnd;
   return withFlushedState(view, state, () => {
-    let { focusNode: oldNode, focusOffset: oldOff, anchorNode, anchorOffset } = view.domSelectionRange();
+    let range = view.domSel.readRange();
     let oldBidiLevel = sel.caretBidiLevel;
     sel.modify("move", dir, "character");
     let parentDOM = $head.depth ? view.docView.domAfterPos($head.before()) : view.dom;
-    let { focusNode: newNode, focusOffset: newOff } = view.domSelectionRange();
-    let result = newNode && !contains(parentDOM, newNode) || oldNode == newNode && oldOff == newOff;
-    try {
-      sel.collapse(anchorNode, anchorOffset);
-      if (oldNode && (oldNode != anchorNode || oldOff != anchorOffset) && sel.extend)
-        sel.extend(oldNode, oldOff);
-    } catch (_) {
-    }
+    let { focusNode: newNode, focusOffset: newOff } = view.domSel.readRange();
+    let result = newNode && !contains(parentDOM, newNode) || range.focusNode == newNode && range.focusOffset == newOff;
+    writeSelection(sel, range);
     if (oldBidiLevel != null)
       sel.caretBidiLevel = oldBidiLevel;
     return result;
@@ -6647,17 +6698,13 @@ function endOfTextblock(view, state, dir) {
   cachedDir = dir;
   return cachedResult = dir == "up" || dir == "down" ? endOfTextblockVertical(view, state, dir) : endOfTextblockHorizontal(view, state, dir);
 }
-var NOT_DIRTY = 0;
-var CHILD_DIRTY = 1;
-var CONTENT_DIRTY = 2;
-var NODE_DIRTY = 3;
 var ViewDesc = class {
   constructor(parent, children, dom, contentDOM) {
     this.parent = parent;
     this.children = children;
     this.dom = dom;
     this.contentDOM = contentDOM;
-    this.dirty = NOT_DIRTY;
+    this.damage = 0;
     dom.pmViewDesc = this;
   }
   // Used to check whether a given description corresponds to a
@@ -6926,109 +6973,25 @@ var ViewDesc = class {
       throw new RangeError("No node after pos " + pos);
     return node.childNodes[offset];
   }
-  // View descs are responsible for setting any selection that falls
-  // entirely inside of them, so that custom implementations can do
-  // custom things with the selection. Note that this falls apart when
-  // a selection starts in such a node and ends in another, in which
-  // case we just use whatever domFromPos produces as a best effort.
-  setSelection(anchor, head, view, force = false) {
-    let from = Math.min(anchor, head), to = Math.max(anchor, head);
-    for (let i = 0, offset = 0; i < this.children.length; i++) {
-      let child = this.children[i], end = offset + child.size;
-      if (from > offset && to < end)
-        return child.setSelection(anchor - offset - child.border, head - offset - child.border, view, force);
-      offset = end;
-    }
-    let anchorDOM = this.domFromPos(anchor, anchor ? -1 : 1);
-    let headDOM = head == anchor ? anchorDOM : this.domFromPos(head, head ? -1 : 1);
-    let domSel = view.root.getSelection();
-    let selRange = view.domSelectionRange();
-    let brKludge = false;
-    if ((gecko || safari) && anchor == head) {
-      let { node, offset } = anchorDOM;
-      if (isText(node)) {
-        brKludge = !!(offset && node.nodeValue[offset - 1] == "\n");
-        if (brKludge && offset == node.nodeValue.length) {
-          for (let scan = node, after; scan; scan = scan.parentNode) {
-            if (after = scan.nextSibling) {
-              if (after.nodeName == "BR")
-                anchorDOM = headDOM = { node: after.parentNode, offset: domIndex(after) + 1 };
-              break;
-            }
-            let desc = scan.pmViewDesc;
-            if (desc && desc.node && desc.node.isBlock)
-              break;
-          }
-        }
-      } else {
-        let prev = node.childNodes[offset - 1];
-        brKludge = prev && (prev.nodeName == "BR" || prev.contentEditable == "false");
-      }
-    }
-    if (gecko && selRange.focusNode && selRange.focusNode != headDOM.node && isElt(selRange.focusNode)) {
-      let after = selRange.focusNode.childNodes[selRange.focusOffset];
-      if (after && after.contentEditable == "false")
-        force = true;
-    }
-    if (!(force || brKludge && safari) && isEquivalentPosition(anchorDOM.node, anchorDOM.offset, selRange.anchorNode, selRange.anchorOffset) && isEquivalentPosition(headDOM.node, headDOM.offset, selRange.focusNode, selRange.focusOffset))
-      return;
-    let domSelExtended = false;
-    if ((domSel.extend || anchor == head) && !(brKludge && gecko)) {
-      domSel.collapse(anchorDOM.node, anchorDOM.offset);
-      try {
-        if (anchor != head)
-          domSel.extend(headDOM.node, headDOM.offset);
-        domSelExtended = true;
-      } catch (_) {
-      }
-    }
-    if (!domSelExtended) {
-      if (anchor > head) {
-        let tmp = anchorDOM;
-        anchorDOM = headDOM;
-        headDOM = tmp;
-      }
-      let range = document.createRange();
-      range.setEnd(headDOM.node, headDOM.offset);
-      range.setStart(anchorDOM.node, anchorDOM.offset);
-      domSel.removeAllRanges();
-      domSel.addRange(range);
-    }
-  }
   ignoreMutation(mutation) {
     return !this.contentDOM && mutation.type != "selection";
   }
   get contentLost() {
     return this.contentDOM && this.contentDOM != this.dom && !this.dom.contains(this.contentDOM);
   }
-  // Remove a subtree of the element tree that has been touched
-  // by a DOM change, so that the next update will redraw it.
-  markDirty(from, to) {
-    for (let offset = 0, i = 0; i < this.children.length; i++) {
-      let child = this.children[i], end = offset + child.size;
-      if (offset == end ? from <= end && to >= offset : from < end && to > offset) {
-        let startInside = offset + child.border, endInside = end - child.border;
-        if (from >= startInside && to <= endInside) {
-          this.dirty = from == offset || to == end ? CONTENT_DIRTY : CHILD_DIRTY;
-          if (from == startInside && to == endInside && (child.contentLost || child.dom.parentNode != this.contentDOM))
-            child.dirty = NODE_DIRTY;
-          else
-            child.markDirty(from - startInside, to - startInside);
-          return;
-        } else {
-          child.dirty = child.dom == child.contentDOM && child.dom.parentNode == this.contentDOM && !child.children.length ? CONTENT_DIRTY : NODE_DIRTY;
-        }
-      }
-      offset = end;
+  markDamage(damage) {
+    if (damage) {
+      this.damage |= damage;
+      this.markParentDamage();
     }
-    this.dirty = CONTENT_DIRTY;
   }
-  markParentsDirty() {
-    let level = 1;
-    for (let node = this.parent; node; node = node.parent, level++) {
-      let dirty = level == 1 ? CONTENT_DIRTY : CHILD_DIRTY;
-      if (node.dirty < dirty)
-        node.dirty = dirty;
+  markParentDamage() {
+    for (let cur = this; ; ) {
+      let { parent } = cur;
+      if (!parent || parent.damage & 1)
+        break;
+      parent.damage |= 1;
+      cur = parent;
     }
   }
   get domAtom() {
@@ -7070,7 +7033,7 @@ var WidgetViewDesc = class extends ViewDesc {
     self = this;
   }
   matchesWidget(widget) {
-    return this.dirty == NOT_DIRTY && widget.type.eq(this.widget.type);
+    return !this.damage && widget.type.eq(this.widget.type);
   }
   parseRule() {
     return { ignore: true };
@@ -7131,23 +7094,20 @@ var MarkViewDesc = class _MarkViewDesc extends ViewDesc {
     return new _MarkViewDesc(parent, mark, spec.dom, spec.contentDOM || spec.dom, spec);
   }
   parseRule() {
-    if (this.dirty & NODE_DIRTY || this.mark.type.spec.reparseInView)
+    if (this.damage & 4 || this.mark.type.spec.reparseInView)
       return null;
     return { mark: this.mark.type.name, attrs: this.mark.attrs, contentElement: this.contentDOM };
   }
   matchesMark(mark) {
-    return this.dirty != NODE_DIRTY && this.mark.eq(mark);
+    return !(this.damage & 4) && this.mark.eq(mark);
   }
-  markDirty(from, to) {
-    super.markDirty(from, to);
-    if (this.dirty != NOT_DIRTY) {
-      let parent = this.parent;
-      while (!parent.node)
-        parent = parent.parent;
-      if (parent.dirty < this.dirty)
-        parent.dirty = this.dirty;
-      this.dirty = NOT_DIRTY;
-    }
+  markDamage(damage) {
+    var _a;
+    this.damage |= damage;
+    (_a = this.parent) === null || _a === void 0 ? void 0 : _a.markDamage(
+      2
+      /* Damage.ChildList */
+    );
   }
   slice(from, to, view) {
     let copy2 = _MarkViewDesc.create(this.parent, this.mark, true, view);
@@ -7249,7 +7209,7 @@ var NodeViewDesc = class _NodeViewDesc extends ViewDesc {
     return rule;
   }
   matchesNode(node, outerDeco, innerDeco) {
-    return this.dirty == NOT_DIRTY && node.eq(this.node) && sameOuterDeco(outerDeco, this.outerDeco) && innerDeco.eq(this.innerDeco);
+    return !this.damage && node.eq(this.node) && sameOuterDeco(outerDeco, this.outerDeco) && innerDeco.eq(this.innerDeco);
   }
   get size() {
     return this.node.nodeSize;
@@ -7280,7 +7240,7 @@ var NodeViewDesc = class _NodeViewDesc extends ViewDesc {
         updater.addHackNode("IMG", updater.top);
       let compIndex;
       if (updater.findNodeMatch(child, outerDeco, innerDeco, i)) ;
-      else if (compositionInChild && view.state.selection.from > off && view.state.selection.to < off + child.nodeSize && (compIndex = updater.findIndexWithChild(composition.node)) > -1 && updater.updateNodeAt(child, outerDeco, innerDeco, compIndex, view)) ;
+      else if (compositionInChild && view.state.selection.from > off && view.state.selection.to < off + child.nodeSize && (compIndex = updater.findIndexWithChild(composition.node)) > -1 && updater.updateNodeAt(child, outerDeco, innerDeco, compIndex, view, off)) ;
       else if (updater.updateNextNode(child, outerDeco, innerDeco, view, i, off)) ;
       else {
         updater.addNode(child, outerDeco, innerDeco, view, off);
@@ -7293,7 +7253,7 @@ var NodeViewDesc = class _NodeViewDesc extends ViewDesc {
     if (this.node.isTextblock)
       updater.addTextblockHacks();
     updater.destroyRest();
-    if (updater.changed || this.dirty == CONTENT_DIRTY) {
+    if (updater.changed || this.damage & 2) {
       if (localComposition)
         this.protectLocalComposition(view, localComposition);
       renderDescs(this.contentDOM, this.children, view);
@@ -7335,20 +7295,21 @@ var NodeViewDesc = class _NodeViewDesc extends ViewDesc {
     this.children = replaceNodes(this.children, pos, pos + text.length, view, desc);
   }
   // If this desc must be updated to match the given node decoration,
-  // do so and return true.
-  update(node, outerDeco, innerDeco, view) {
-    if (this.dirty == NODE_DIRTY || !node.sameMarkup(this.node))
+  // do so and return true. pos is the position before the node, or -1
+  // for the document.
+  update(node, outerDeco, innerDeco, view, pos) {
+    if (this.damage & 4 || !node.sameMarkup(this.node))
       return false;
-    this.updateInner(node, outerDeco, innerDeco, view);
+    this.updateInner(node, outerDeco, innerDeco, view, pos);
     return true;
   }
-  updateInner(node, outerDeco, innerDeco, view) {
+  updateInner(node, outerDeco, innerDeco, view, pos) {
     this.updateOuterDeco(outerDeco);
     this.node = node;
     this.innerDeco = innerDeco;
     if (this.contentDOM)
-      this.updateChildren(view, this.posAtStart);
-    this.dirty = NOT_DIRTY;
+      this.updateChildren(view, pos + 1);
+    this.damage = 0;
   }
   updateOuterDeco(outerDeco) {
     if (sameOuterDeco(outerDeco, this.outerDeco))
@@ -7382,8 +7343,11 @@ var NodeViewDesc = class _NodeViewDesc extends ViewDesc {
     return this.node.isAtom;
   }
 };
-function docViewDesc(doc3, outerDeco, innerDeco, dom, view) {
-  applyOuterDeco(dom, outerDeco, doc3);
+function docViewDesc(doc3, outerDeco, innerDeco, dom, view, prevOuterDeco) {
+  if (!prevOuterDeco)
+    applyOuterDeco(dom, outerDeco, doc3);
+  else
+    patchOuterDeco(dom, dom, computeOuterDeco(prevOuterDeco, doc3, false), computeOuterDeco(outerDeco, doc3, false));
   let docView = new NodeViewDesc(void 0, doc3, outerDeco, innerDeco, dom, dom, dom);
   if (docView.contentDOM)
     docView.updateChildren(view, 0);
@@ -7400,16 +7364,16 @@ var TextViewDesc = class _TextViewDesc extends NodeViewDesc {
     return { skip: skip || true };
   }
   update(node, outerDeco, innerDeco, view) {
-    if (this.dirty == NODE_DIRTY || this.dirty != NOT_DIRTY && !this.inParent() || !node.sameMarkup(this.node))
+    if (this.damage & 4 || this.damage && !this.inParent() || !node.sameMarkup(this.node))
       return false;
     this.updateOuterDeco(outerDeco);
-    if ((this.dirty != NOT_DIRTY || node.text != this.node.text) && node.text != this.nodeDOM.nodeValue) {
+    if ((this.damage & 8 || node.text != this.node.text) && node.text != this.nodeDOM.nodeValue) {
       this.nodeDOM.nodeValue = node.text;
       if (view.trackWrites == this.nodeDOM)
         view.trackWrites = null;
     }
     this.node = node;
-    this.dirty = NOT_DIRTY;
+    this.damage = 0;
     return true;
   }
   inParent() {
@@ -7428,16 +7392,11 @@ var TextViewDesc = class _TextViewDesc extends NodeViewDesc {
     return super.localPosFromDOM(dom, offset, bias);
   }
   ignoreMutation(mutation) {
-    return mutation.type != "characterData" && mutation.type != "selection";
+    return false;
   }
   slice(from, to, _view) {
     let node = this.node.cut(from, to), dom = document.createTextNode(node.text);
     return new _TextViewDesc(this.parent, node, this.outerDeco, this.innerDeco, dom, dom);
-  }
-  markDirty(from, to) {
-    super.markDirty(from, to);
-    if (this.dom != this.nodeDOM && (from == 0 || to == this.nodeDOM.nodeValue.length))
-      this.dirty = NODE_DIRTY;
   }
   get domAtom() {
     return false;
@@ -7451,7 +7410,7 @@ var BufferHackViewDesc = class extends ViewDesc {
     return { ignore: true };
   }
   matchesHack(nodeName) {
-    return this.dirty == NOT_DIRTY && this.dom.nodeName == nodeName;
+    return !this.damage && this.dom.nodeName == nodeName;
   }
   get domAtom() {
     return true;
@@ -7468,18 +7427,18 @@ var CustomNodeViewDesc = class extends NodeViewDesc {
   // A custom `update` method gets to decide whether the update goes
   // through. If it does, and there's a `contentDOM` node, our logic
   // updates the children.
-  update(node, outerDeco, innerDeco, view) {
-    if (this.dirty == NODE_DIRTY)
+  update(node, outerDeco, innerDeco, view, pos) {
+    if (this.damage & 4)
       return false;
     if (this.spec.update && (this.node.type == node.type || this.spec.multiType)) {
       let result = this.spec.update(node, outerDeco, innerDeco);
       if (result)
-        this.updateInner(node, outerDeco, innerDeco, view);
+        this.updateInner(node, outerDeco, innerDeco, view, pos);
       return result;
     } else if (!this.contentDOM && !node.isLeaf) {
       return false;
     } else {
-      return super.update(node, outerDeco, innerDeco, view);
+      return super.update(node, outerDeco, innerDeco, view, pos);
     }
   }
   selectNode() {
@@ -7487,9 +7446,6 @@ var CustomNodeViewDesc = class extends NodeViewDesc {
   }
   deselectNode() {
     this.spec.deselectNode ? this.spec.deselectNode() : super.deselectNode();
-  }
-  setSelection(anchor, head, view, force) {
-    this.spec.setSelection ? this.spec.setSelection(anchor, head, view.root) : super.setSelection(anchor, head, view, force);
   }
   destroy() {
     if (this.spec.destroy)
@@ -7662,7 +7618,7 @@ var ViewTreeUpdater = class {
       keep++;
     while (keep < depth) {
       this.destroyRest();
-      this.top.dirty = NOT_DIRTY;
+      this.top.damage = 0;
       this.index = this.stack.pop();
       this.top = this.stack.pop();
       depth--;
@@ -7681,7 +7637,7 @@ var ViewTreeUpdater = class {
       }
       if (found2 < 0 && this.index < this.top.children.length) {
         let cur = this.top.children[this.index];
-        if (cur instanceof MarkViewDesc && cur.dirty != NODE_DIRTY && cur.mark.type == marks2[depth].type && cur.spec.update && !this.isLocked(cur.dom) && cur.spec.update(marks2[depth])) {
+        if (cur instanceof MarkViewDesc && !(cur.damage & 4) && cur.mark.type == marks2[depth].type && cur.spec.update && !this.isLocked(cur.dom) && cur.spec.update(marks2[depth])) {
           cur.mark = marks2[depth];
           found2 = this.index;
           this.changed = true;
@@ -7724,11 +7680,11 @@ var ViewTreeUpdater = class {
     this.index++;
     return true;
   }
-  updateNodeAt(node, outerDeco, innerDeco, index, view) {
+  updateNodeAt(node, outerDeco, innerDeco, index, view, pos) {
     let child = this.top.children[index];
-    if (child.dirty == NODE_DIRTY && child.dom == child.contentDOM)
-      child.dirty = CONTENT_DIRTY;
-    if (!child.update(node, outerDeco, innerDeco, view))
+    if (child.damage & 4 && child.dom == child.contentDOM)
+      child.damage = 2;
+    if (!child.update(node, outerDeco, innerDeco, view, pos))
       return false;
     this.destroyBetween(this.index, index);
     this.index++;
@@ -7761,8 +7717,8 @@ var ViewTreeUpdater = class {
         if (preMatch2 != null && preMatch2 != index)
           return false;
         let nextDOM = next.dom, updated;
-        let locked = this.isLocked(nextDOM) && !(node.isText && next.node && next.node.isText && next.nodeDOM.nodeValue == node.text && next.dirty != NODE_DIRTY && sameOuterDeco(outerDeco, next.outerDeco));
-        if (!locked && next.update(node, outerDeco, innerDeco, view)) {
+        let locked = this.isLocked(nextDOM) && !(node.isText && next.node && next.node.isText && next.nodeDOM.nodeValue == node.text && !(next.damage & 4) && sameOuterDeco(outerDeco, next.outerDeco));
+        if (!locked && next.update(node, outerDeco, innerDeco, view, pos)) {
           this.destroyBetween(this.index, i);
           if (next.dom != nextDOM)
             this.changed = true;
@@ -7772,9 +7728,9 @@ var ViewTreeUpdater = class {
           this.destroyBetween(this.index, i);
           this.top.children[this.index] = updated;
           if (updated.contentDOM) {
-            updated.dirty = CONTENT_DIRTY;
+            updated.damage |= 2;
             updated.updateChildren(view, pos + 1);
-            updated.dirty = NOT_DIRTY;
+            updated.damage = 0;
           }
           this.changed = true;
           this.index++;
@@ -7788,7 +7744,7 @@ var ViewTreeUpdater = class {
   // When a node with content is replaced by a different node with
   // identical content, move over its children.
   recreateWrapper(next, node, outerDeco, innerDeco, view, pos) {
-    if (next.dirty || node.isAtom || !next.children.length || !next.node.content.eq(node.content) || !sameOuterDeco(outerDeco, next.outerDeco) || !innerDeco.eq(next.innerDeco))
+    if (next.damage & (2 | 1) || node.isAtom || !next.children.length || !next.node.content.eq(node.content) || !sameOuterDeco(outerDeco, next.outerDeco) || !innerDeco.eq(next.innerDeco))
       return null;
     let wrapper = NodeViewDesc.create(this.top, node, outerDeco, innerDeco, view, pos);
     if (wrapper.contentDOM) {
@@ -7857,7 +7813,7 @@ var ViewTreeUpdater = class {
   }
 };
 function preMatch(frag, parentDesc) {
-  let curDesc = parentDesc, descI = curDesc.children.length;
+  let curDesc = parentDesc, descI = curDesc.children.length, stack = [];
   let fI = frag.childCount, matched = /* @__PURE__ */ new Map(), matches2 = [];
   outer: while (fI > 0) {
     let desc;
@@ -7865,6 +7821,7 @@ function preMatch(frag, parentDesc) {
       if (descI) {
         let next = curDesc.children[descI - 1];
         if (next instanceof MarkViewDesc) {
+          stack.push(descI - 1);
           curDesc = next;
           descI = next.children.length;
         } else {
@@ -7875,7 +7832,7 @@ function preMatch(frag, parentDesc) {
       } else if (curDesc == parentDesc) {
         break outer;
       } else {
-        descI = curDesc.parent.children.indexOf(curDesc);
+        descI = stack.pop();
         curDesc = curDesc.parent;
       }
     }
@@ -8016,203 +7973,6 @@ function replaceNodes(nodes2, from, to, view, replacement) {
   }
   return result;
 }
-function selectionFromDOM(view, origin = null) {
-  let domSel = view.domSelectionRange(), doc3 = view.state.doc;
-  if (!domSel.focusNode)
-    return null;
-  let nearestDesc = view.docView.nearestDesc(domSel.focusNode), inWidget = nearestDesc && nearestDesc.size == 0;
-  let head = view.docView.posFromDOM(domSel.focusNode, domSel.focusOffset, 1);
-  if (head < 0)
-    return null;
-  let $head = doc3.resolve(head), anchor, selection;
-  if (selectionCollapsed(domSel)) {
-    anchor = head;
-    while (nearestDesc && !nearestDesc.node)
-      nearestDesc = nearestDesc.parent;
-    if (nearestDesc && nearestDesc.node.isAtom && NodeSelection.isSelectable(nearestDesc.node) && nearestDesc.parent && !(nearestDesc.node.isInline && isOnEdge(domSel.focusNode, domSel.focusOffset, nearestDesc.dom))) {
-      let pos = nearestDesc.posBefore;
-      selection = new NodeSelection(head == pos ? $head : doc3.resolve(pos));
-    } else if (gecko && origin == "key" && head > view.state.selection.to && isElt(domSel.focusNode) && domSel.focusOffset == domSel.focusNode.childNodes.length && nearestDesc && nearestDesc.posAtStart > view.state.selection.to) {
-      for (let scan = domSel.focusNode; ; scan = scan.parentNode) {
-        if (getComputedStyle(scan).overflow != "visible") {
-          selection = Selection.findFrom(doc3.resolve(nearestDesc.posAtStart), 1);
-          break;
-        }
-        if (scan == nearestDesc.dom || scan.nextSibling || !scan.parentNode || !isElt(scan.parentNode))
-          break;
-      }
-    }
-  } else {
-    if (domSel instanceof view.dom.ownerDocument.defaultView.Selection && domSel.rangeCount > 1) {
-      let min = head, max = head;
-      for (let i = 0; i < domSel.rangeCount; i++) {
-        let range = domSel.getRangeAt(i);
-        min = Math.min(min, view.docView.posFromDOM(range.startContainer, range.startOffset, 1));
-        max = Math.max(max, view.docView.posFromDOM(range.endContainer, range.endOffset, -1));
-      }
-      if (min < 0)
-        return null;
-      [anchor, head] = max == view.state.selection.anchor ? [max, min] : [min, max];
-      $head = doc3.resolve(head);
-    } else {
-      anchor = view.docView.posFromDOM(domSel.anchorNode, domSel.anchorOffset, 1);
-    }
-    if (anchor < 0)
-      return null;
-  }
-  let $anchor = doc3.resolve(anchor);
-  if (!selection) {
-    let bias = origin == "pointer" || view.state.selection.head < $head.pos && !inWidget ? 1 : -1;
-    selection = selectionBetween(view, $anchor, $head, bias);
-  }
-  return selection;
-}
-function editorOwnsSelection(view) {
-  return view.editable ? view.hasFocus() : hasSelection(view) && document.activeElement && document.activeElement.contains(view.dom);
-}
-function selectionToDOM(view, force = false) {
-  let sel = view.state.selection;
-  syncNodeSelection(view, sel);
-  if (!editorOwnsSelection(view))
-    return;
-  let mouseDown = view.input.mouseDown;
-  if (!force && chrome && mouseDown) {
-    let domSel = view.domSelectionRange(), curSel = view.domObserver.currentSelection;
-    if (domSel.anchorNode && curSel.anchorNode && isEquivalentPosition(domSel.anchorNode, domSel.anchorOffset, curSel.anchorNode, curSel.anchorOffset) && mouseDown.delaySelUpdate()) {
-      view.domObserver.setCurSelection();
-      return;
-    }
-  }
-  view.domObserver.disconnectSelection();
-  if (view.cursorWrapper) {
-    selectCursorWrapper(view);
-  } else {
-    let { anchor, head } = sel, resetEditableFrom, resetEditableTo;
-    if (brokenSelectBetweenUneditable && !(sel instanceof TextSelection)) {
-      if (!sel.$from.parent.inlineContent)
-        resetEditableFrom = temporarilyEditableNear(view, sel.from);
-      if (!sel.empty && !sel.$from.parent.inlineContent)
-        resetEditableTo = temporarilyEditableNear(view, sel.to);
-    }
-    view.docView.setSelection(anchor, head, view, force);
-    if (brokenSelectBetweenUneditable) {
-      if (resetEditableFrom)
-        resetEditable(resetEditableFrom);
-      if (resetEditableTo)
-        resetEditable(resetEditableTo);
-    }
-    if (sel.visible) {
-      view.dom.classList.remove("ProseMirror-hideselection");
-    } else {
-      view.dom.classList.add("ProseMirror-hideselection");
-      if ("onselectionchange" in document)
-        removeClassOnSelectionChange(view);
-    }
-  }
-  view.domObserver.setCurSelection();
-  view.domObserver.connectSelection();
-}
-var brokenSelectBetweenUneditable = safari || chrome && chrome_version < 63;
-function temporarilyEditableNear(view, pos) {
-  let { node, offset } = view.docView.domFromPos(pos, 0);
-  let after = offset < node.childNodes.length ? node.childNodes[offset] : null;
-  let before = offset ? node.childNodes[offset - 1] : null;
-  if (safari && after && after.contentEditable == "false")
-    return setEditable(after);
-  if ((!after || after.contentEditable == "false") && (!before || before.contentEditable == "false")) {
-    if (after)
-      return setEditable(after);
-    else if (before)
-      return setEditable(before);
-  }
-}
-function setEditable(element) {
-  element.contentEditable = "true";
-  if (safari && element.draggable) {
-    element.draggable = false;
-    element.wasDraggable = true;
-  }
-  return element;
-}
-function resetEditable(element) {
-  element.contentEditable = "false";
-  if (element.wasDraggable) {
-    element.draggable = true;
-    element.wasDraggable = null;
-  }
-}
-function removeClassOnSelectionChange(view) {
-  let doc3 = view.dom.ownerDocument;
-  doc3.removeEventListener("selectionchange", view.input.hideSelectionGuard);
-  let domSel = view.domSelectionRange();
-  let node = domSel.anchorNode, offset = domSel.anchorOffset;
-  doc3.addEventListener("selectionchange", view.input.hideSelectionGuard = () => {
-    if (domSel.anchorNode != node || domSel.anchorOffset != offset) {
-      doc3.removeEventListener("selectionchange", view.input.hideSelectionGuard);
-      setTimeout(() => {
-        if (!editorOwnsSelection(view) || view.state.selection.visible)
-          view.dom.classList.remove("ProseMirror-hideselection");
-      }, 20);
-    }
-  });
-}
-function selectCursorWrapper(view) {
-  let domSel = view.domSelection();
-  if (!domSel)
-    return;
-  let node = view.cursorWrapper.dom, img = node.nodeName == "IMG";
-  if (img)
-    domSel.collapse(node.parentNode, domIndex(node) + 1);
-  else
-    domSel.collapse(node, 0);
-  if (!img && !view.state.selection.visible && ie && ie_version <= 11) {
-    node.disabled = true;
-    node.disabled = false;
-  }
-}
-function syncNodeSelection(view, sel) {
-  if (sel instanceof NodeSelection) {
-    let desc = view.docView.descAt(sel.from);
-    if (desc != view.lastSelectedViewDesc) {
-      clearNodeSelection(view);
-      if (desc)
-        desc.selectNode();
-      view.lastSelectedViewDesc = desc;
-    }
-  } else {
-    clearNodeSelection(view);
-  }
-}
-function clearNodeSelection(view) {
-  if (view.lastSelectedViewDesc) {
-    if (view.lastSelectedViewDesc.parent)
-      view.lastSelectedViewDesc.deselectNode();
-    view.lastSelectedViewDesc = void 0;
-  }
-}
-function selectionBetween(view, $anchor, $head, bias) {
-  return view.someProp("createSelectionBetween", (f) => f(view, $anchor, $head)) || TextSelection.between($anchor, $head, bias);
-}
-function hasFocusAndSelection(view) {
-  if (view.editable && !view.hasFocus())
-    return false;
-  return hasSelection(view);
-}
-function hasSelection(view) {
-  let sel = view.domSelectionRange();
-  if (!sel.anchorNode)
-    return false;
-  try {
-    return contains(view.dom, sel.anchorNode) && (view.editable || contains(view.dom, sel.focusNode));
-  } catch (_) {
-    return false;
-  }
-}
-function anchorInRightPlace(view) {
-  let anchorDOM = view.docView.domFromPos(view.state.selection.anchor, 0);
-  let domSel = view.domSelectionRange();
-  return isEquivalentPosition(anchorDOM.node, anchorDOM.offset, domSel.anchorNode, domSel.anchorOffset);
-}
 function moveSelectionBlock(state, dir) {
   let { $anchor, $head } = state.selection;
   let $side = dir > 0 ? $anchor.max($head) : $anchor.min($head);
@@ -8269,7 +8029,7 @@ function skipIgnoredNodes(view, dir) {
   return dir < 0 ? skipIgnoredNodesBefore(view) : skipIgnoredNodesAfter(view);
 }
 function skipIgnoredNodesBefore(view) {
-  let sel = view.domSelectionRange();
+  let sel = view.domSel.readRange();
   let node = sel.focusNode, offset = sel.focusOffset;
   if (!node)
     return;
@@ -8316,7 +8076,7 @@ function skipIgnoredNodesBefore(view) {
     setSelFocus(view, moveNode, moveOffset);
 }
 function skipIgnoredNodesAfter(view) {
-  let sel = view.domSelectionRange();
+  let sel = view.domSel.readRange();
   let node = sel.focusNode, offset = sel.focusOffset;
   if (!node)
     return;
@@ -8358,38 +8118,12 @@ function skipIgnoredNodesAfter(view) {
     setSelFocus(view, moveNode, moveOffset);
 }
 function isBlockNode(dom) {
-  let desc = dom.pmViewDesc;
-  return desc && desc.node && desc.node.isBlock;
-}
-function textNodeAfter(node, offset) {
-  while (node && offset == node.childNodes.length && !hasBlockDesc(node)) {
-    offset = domIndex(node) + 1;
-    node = node.parentNode;
+  for (let scan = dom; scan; scan = scan.parentNode) {
+    let desc = scan.pmViewDesc;
+    if (desc)
+      return desc.node ? desc.node.isBlock : false;
   }
-  while (node && offset < node.childNodes.length) {
-    let next = node.childNodes[offset];
-    if (isText(next))
-      return next;
-    if (isElt(next) && next.contentEditable == "false")
-      break;
-    node = next;
-    offset = 0;
-  }
-}
-function textNodeBefore(node, offset) {
-  while (node && !offset && !hasBlockDesc(node)) {
-    offset = domIndex(node);
-    node = node.parentNode;
-  }
-  while (node && offset) {
-    let next = node.childNodes[offset - 1];
-    if (isText(next))
-      return next;
-    if (isElt(next) && next.contentEditable == "false")
-      break;
-    node = next;
-    offset = node.childNodes.length;
-  }
+  return false;
 }
 function setSelFocus(view, node, offset) {
   if (!isText(node)) {
@@ -8402,7 +8136,7 @@ function setSelFocus(view, node, offset) {
       offset = before.nodeValue.length;
     }
   }
-  let sel = view.domSelection(), range = view.domSelectionRange();
+  let sel = view.domSelection(), range = view.domSel.readRange();
   if (!sel)
     return;
   if (selectionCollapsed(range)) {
@@ -8411,11 +8145,11 @@ function setSelFocus(view, node, offset) {
     sel.collapse(range.anchorNode, range.anchorOffset);
     sel.extend(node, offset);
   }
-  view.domObserver.setCurSelection();
+  view.domSel.ignore();
   let { state } = view;
   setTimeout(() => {
     if (view.state == state)
-      selectionToDOM(view);
+      view.domSel.sync();
   }, 50);
 }
 function findDirection(view, pos) {
@@ -8486,14 +8220,12 @@ function stopNativeHorizontalDelete(view, dir) {
   return false;
 }
 function switchEditable(view, node, state) {
-  view.domObserver.stop();
-  node.contentEditable = state;
-  view.domObserver.start();
+  view.domObserver.stopped(() => node.contentEditable = state);
 }
 function safariDownArrowBug(view) {
   if (!safari || view.state.selection.$head.parentOffset > 0)
     return false;
-  let { focusNode, focusOffset } = view.domSelectionRange();
+  let { focusNode, focusOffset } = view.domSel.readRange();
   if (focusNode && isElt(focusNode) && focusOffset == 0 && focusNode.firstChild && isElt(focusNode.firstChild) && focusNode.firstChild.contentEditable == "false") {
     let child = focusNode.firstChild;
     switchEditable(view, child, "true");
@@ -8642,7 +8374,7 @@ function parseFromClipboard(view, text, html, plainText, $context) {
     }
   }
   view.someProp("transformPasted", (f) => {
-    slice = f(slice, view, asText);
+    slice = f(slice, view, plainText);
   });
   return slice;
 }
@@ -8789,7 +8521,7 @@ function addContext(slice, context) {
   let { content, openStart, openEnd } = slice;
   for (let i = array.length - 2; i >= 0; i -= 2) {
     let type = schema2.nodes[array[i]];
-    if (!type || type.hasRequiredAttrs())
+    if (!type || type.hasRequiredAttrs() || !type.createAndFill(null, content))
       break;
     try {
       content = Fragment.from(type.create(array[i + 1], content));
@@ -8801,9 +8533,397 @@ function addContext(slice, context) {
   }
   return new Slice(content, openStart, openEnd);
 }
+var StoredDOMSel = class _StoredDOMSel {
+  constructor(anchorNode, anchorOffset, focusNode, focusOffset) {
+    this.anchorNode = anchorNode;
+    this.anchorOffset = anchorOffset;
+    this.focusNode = focusNode;
+    this.focusOffset = focusOffset;
+  }
+  static from(range) {
+    if (range instanceof _StoredDOMSel)
+      return range;
+    return new _StoredDOMSel(range.anchorNode, range.anchorOffset, range.focusNode, range.focusOffset);
+  }
+  eq(sel) {
+    return sel.anchorNode == this.anchorNode && sel.anchorOffset == this.anchorOffset && sel.focusNode == this.focusNode && sel.focusOffset == this.focusOffset;
+  }
+};
+StoredDOMSel.null = new StoredDOMSel(null, 0, null, 0);
+var DOMSelState = class {
+  constructor(view) {
+    this.view = view;
+    this.range = StoredDOMSel.null;
+    this.active = false;
+    this.synced = false;
+    this.suppress = false;
+    this.currentDocument = null;
+    this.onSelectionChange = this.onSelectionChange.bind(this);
+  }
+  ensureListener() {
+    let doc3 = this.view.dom.ownerDocument;
+    if (doc3 != this.currentDocument) {
+      if (this.currentDocument)
+        this.currentDocument.removeEventListener("selectionchange", this.onSelectionChange);
+      this.currentDocument = doc3;
+      doc3.addEventListener("selectionchange", this.onSelectionChange);
+    }
+  }
+  destroy() {
+    if (this.currentDocument) {
+      this.currentDocument.removeEventListener("selectionchange", this.onSelectionChange);
+      this.currentDocument = null;
+    }
+    this.active = false;
+    this.range = StoredDOMSel.null;
+  }
+  suppressChanges() {
+    this.suppress = true;
+    setTimeout(() => this.suppress = false, 50);
+  }
+  onSelectionChange() {
+    if (this.suppress && this.view.hasFocus())
+      return this.sync();
+    if (this.read())
+      this.view.domObserver.flush(false);
+  }
+  // Reads the active range from the DOM, if any.
+  readRange() {
+    let { view } = this;
+    let sel = view.dom.isConnected !== false && view.domSelection();
+    if (!sel)
+      return StoredDOMSel.null;
+    if (safari && view.root.nodeType === 11 && deepActiveElement(view.dom.ownerDocument) == view.dom)
+      return StoredDOMSel.from(safariShadowSelectionRange(view, sel) || sel);
+    return StoredDOMSel.from(sel);
+  }
+  read() {
+    this.ensureListener();
+    let sel = hasFocusAndSelection(this.view);
+    if (!sel) {
+      this.active = false;
+      this.range = StoredDOMSel.null;
+      return;
+    }
+    this.active = true;
+    if (this.range.eq(sel))
+      return false;
+    this.range = sel;
+    this.synced = false;
+    return true;
+  }
+  // Sync the DOM selection to the state selection
+  sync(force = false) {
+    let { view } = this;
+    if (!view.docView)
+      return;
+    this.ensureListener();
+    view.domObserver.stopped(() => {
+      syncNodeSelection(view, view.state.selection);
+      let sel = view.state.selection;
+      if (view.input.mouseSelecting || editorOwnsSelection(view)) {
+        let { desc, start } = innerViewDesc(view.docView, sel.from, sel.to, 0);
+        if (view.cursorWrapper) {
+          selectCursorWrapper(view);
+        } else if (desc instanceof CustomNodeViewDesc && desc.spec.setSelection) {
+          desc.spec.setSelection(sel.anchor - start, sel.head - start, view.root);
+        } else {
+          selectionToDOM(view, force, desc, start);
+        }
+        this.synced = this.active = true;
+      }
+      if (sel.visible == view.dom.classList.contains("ProseMirror-hideselection")) {
+        if (sel.visible) {
+          view.dom.classList.remove("ProseMirror-hideselection");
+        } else {
+          view.dom.classList.add("ProseMirror-hideselection");
+          removeClassOnSelectionChange(view);
+        }
+      }
+      this.range = this.readRange();
+    });
+  }
+  ignore(sel = this.readRange()) {
+    this.range = StoredDOMSel.from(sel);
+    this.synced = true;
+  }
+  // Called when the editor is blurred
+  deactivate() {
+    this.range = StoredDOMSel.null;
+    this.active = this.synced = false;
+  }
+};
+function safariShadowSelectionRange(view, selection) {
+  if (selection.getComposedRanges) {
+    let range = selection.getComposedRanges({ shadowRoots: [view.root] })[0];
+    if (range)
+      return rangeToSelectionRange(view, range);
+  }
+  let found2;
+  function read(event) {
+    event.preventDefault();
+    event.stopImmediatePropagation();
+    found2 = event.getTargetRanges()[0];
+  }
+  view.dom.addEventListener("beforeinput", read, true);
+  document.execCommand("indent");
+  view.dom.removeEventListener("beforeinput", read, true);
+  return found2 ? rangeToSelectionRange(view, found2) : null;
+}
+function rangeToSelectionRange(view, range) {
+  let anchorNode = range.startContainer, anchorOffset = range.startOffset;
+  let focusNode = range.endContainer, focusOffset = range.endOffset;
+  let currentAnchor = view.domAtPos(view.state.selection.anchor);
+  if (isEquivalentPosition(currentAnchor.node, currentAnchor.offset, focusNode, focusOffset))
+    [anchorNode, anchorOffset, focusNode, focusOffset] = [focusNode, focusOffset, anchorNode, anchorOffset];
+  return new StoredDOMSel(anchorNode, anchorOffset, focusNode, focusOffset);
+}
+function selectionFromDOM(view, domSel, origin = null) {
+  let doc3 = view.state.doc;
+  if (!domSel.focusNode)
+    return null;
+  let nearestDesc = view.docView.nearestDesc(domSel.focusNode), inWidget = nearestDesc && nearestDesc.size == 0;
+  let head = view.docView.posFromDOM(domSel.focusNode, domSel.focusOffset, 1);
+  if (head < 0)
+    return null;
+  let $head = doc3.resolve(head), anchor, selection;
+  if (selectionCollapsed(domSel)) {
+    anchor = head;
+    while (nearestDesc && !nearestDesc.node)
+      nearestDesc = nearestDesc.parent;
+    if (nearestDesc && nearestDesc.node.isAtom && NodeSelection.isSelectable(nearestDesc.node) && nearestDesc.parent && !(nearestDesc.node.isInline && isOnEdge(domSel.focusNode, domSel.focusOffset, nearestDesc.dom))) {
+      let pos = nearestDesc.posBefore;
+      selection = new NodeSelection(head == pos ? $head : doc3.resolve(pos));
+    } else if (gecko && origin == "key" && head > view.state.selection.to && isElt(domSel.focusNode) && domSel.focusOffset == domSel.focusNode.childNodes.length && nearestDesc && nearestDesc.posAtStart > view.state.selection.to) {
+      for (let scan = domSel.focusNode; ; scan = scan.parentNode) {
+        if (getComputedStyle(scan).overflow != "visible") {
+          selection = Selection.findFrom(doc3.resolve(nearestDesc.posAtStart), 1);
+          break;
+        }
+        if (scan == nearestDesc.dom || scan.nextSibling || !scan.parentNode || !isElt(scan.parentNode))
+          break;
+      }
+    }
+  } else {
+    if (domSel instanceof view.dom.ownerDocument.defaultView.Selection && domSel.rangeCount > 1) {
+      let min = head, max = head;
+      for (let i = 0; i < domSel.rangeCount; i++) {
+        let range = domSel.getRangeAt(i);
+        min = Math.min(min, view.docView.posFromDOM(range.startContainer, range.startOffset, 1));
+        max = Math.max(max, view.docView.posFromDOM(range.endContainer, range.endOffset, -1));
+      }
+      if (min < 0)
+        return null;
+      [anchor, head] = max == view.state.selection.anchor ? [max, min] : [min, max];
+      $head = doc3.resolve(head);
+    } else {
+      anchor = view.docView.posFromDOM(domSel.anchorNode, domSel.anchorOffset, 1);
+    }
+    if (anchor < 0)
+      return null;
+  }
+  let $anchor = doc3.resolve(anchor);
+  if (!selection) {
+    let bias = origin == "pointer" || view.state.selection.head < $head.pos && !inWidget ? 1 : -1;
+    selection = selectionBetween(view, $anchor, $head, bias);
+  }
+  return selection;
+}
+function editorOwnsSelection(view) {
+  return view.editable ? view.hasFocus() : hasSelection(view, view.domSel.readRange()) && (!document.activeElement || document.activeElement.contains(view.dom));
+}
+function selectionToDOM(view, force, desc, start) {
+  let sel = view.state.selection;
+  let { anchor, head } = sel, resetEditableFrom, resetEditableTo;
+  if (brokenSelectBetweenUneditable && !(sel instanceof TextSelection)) {
+    if (!sel.$from.parent.inlineContent)
+      resetEditableFrom = temporarilyEditableNear(view, sel.from);
+    if (!sel.empty && !sel.$from.parent.inlineContent)
+      resetEditableTo = temporarilyEditableNear(view, sel.to);
+  }
+  let anchorDOM = desc.domFromPos(anchor - start, anchor > start ? -1 : 1);
+  let headDOM = head == anchor ? anchorDOM : desc.domFromPos(head - start, head > start ? -1 : 1);
+  setSelection(anchor, head, anchorDOM, headDOM, view, force);
+  if (brokenSelectBetweenUneditable) {
+    if (resetEditableFrom)
+      resetEditable(resetEditableFrom);
+    if (resetEditableTo)
+      resetEditable(resetEditableTo);
+  }
+}
+function innerViewDesc(desc, from, to, start = 0) {
+  for (let i = 0, off = start; i < desc.children.length; i++) {
+    let child = desc.children[i], end = off + child.size;
+    if (from > off && to < end)
+      return innerViewDesc(child, from, to, off + child.border);
+    off = end;
+  }
+  return { desc, start };
+}
+function setSelection(anchor, head, anchorDOM, headDOM, view, force) {
+  let brKludge = false;
+  if ((gecko || safari) && anchor == head) {
+    let { node, offset } = anchorDOM;
+    if (isText(node)) {
+      brKludge = !!(offset && node.nodeValue[offset - 1] == "\n");
+      if (brKludge && offset == node.nodeValue.length) {
+        for (let scan = node, after; scan; scan = scan.parentNode) {
+          if (after = scan.nextSibling) {
+            if (after.nodeName == "BR")
+              anchorDOM = headDOM = { node: after.parentNode, offset: domIndex(after) + 1 };
+            break;
+          }
+          let desc = scan.pmViewDesc;
+          if (desc && desc.node && desc.node.isBlock)
+            break;
+        }
+      }
+    } else {
+      let prev = node.childNodes[offset - 1];
+      brKludge = prev && (prev.nodeName == "BR" || prev.contentEditable == "false");
+    }
+  }
+  let selRange = view.domSel.readRange();
+  if (gecko && selRange.focusNode && selRange.focusNode != headDOM.node && isElt(selRange.focusNode)) {
+    let after = selRange.focusNode.childNodes[selRange.focusOffset];
+    if (after && after.contentEditable == "false")
+      force = true;
+  }
+  if (!(force || brKludge && safari) && isEquivalentPosition(anchorDOM.node, anchorDOM.offset, selRange.anchorNode, selRange.anchorOffset) && isEquivalentPosition(headDOM.node, headDOM.offset, selRange.focusNode, selRange.focusOffset))
+    return;
+  let domSel = view.domSelection(), mouse = view.input.mouseSelecting;
+  if (mouse && mouse.affinity && anchor == head && mouse.pos == anchor) {
+    let { affinity } = mouse;
+    let { node, offset } = headDOM, targetNode, targetOffset = 0;
+    if (isText(node) && (affinity > 0 ? offset < nodeSize(node) : offset > 0)) {
+      targetNode = node;
+      targetOffset = offset + affinity;
+    } else {
+      targetNode = (affinity > 0 ? textNodeAfter : textNodeBefore)(node, offset);
+      if (targetNode)
+        targetOffset = affinity > 0 ? 1 : targetNode.nodeValue.length - 1;
+    }
+    if (targetNode) {
+      domSel.collapse(targetNode, targetOffset);
+      domSel.modify("move", affinity > 0 ? "backward" : "forward", "lineboundary");
+      let { focusNode, focusOffset } = domSel;
+      if (safari && view.root.nodeType == 11) {
+        let ranges = domSel.getComposedRanges({ shadowRoots: [view.root] });
+        if (ranges.length) {
+          focusNode = ranges[0].startContainer;
+          focusOffset = ranges[0].startOffset;
+        }
+      }
+      if (isEquivalentPosition(node, offset, focusNode, focusOffset))
+        return;
+    }
+  }
+  writeSelection(domSel, {
+    focusNode: headDOM.node,
+    focusOffset: headDOM.offset,
+    anchorNode: anchorDOM.node,
+    anchorOffset: anchorDOM.offset
+  });
+}
+var brokenSelectBetweenUneditable = safari || chrome && chrome_version < 63;
+function temporarilyEditableNear(view, pos) {
+  let { node, offset } = view.docView.domFromPos(pos, 0);
+  let after = offset < node.childNodes.length ? node.childNodes[offset] : null;
+  let before = offset ? node.childNodes[offset - 1] : null;
+  if (safari && after && after.contentEditable == "false")
+    return setEditable(after);
+  if ((!after || after.contentEditable == "false") && (!before || before.contentEditable == "false")) {
+    if (after)
+      return setEditable(after);
+    else if (before)
+      return setEditable(before);
+  }
+}
+function setEditable(element) {
+  element.contentEditable = "true";
+  if (safari && element.draggable) {
+    element.draggable = false;
+    element.wasDraggable = true;
+  }
+  return element;
+}
+function resetEditable(element) {
+  element.contentEditable = "false";
+  if (element.wasDraggable) {
+    element.draggable = true;
+    element.wasDraggable = null;
+  }
+}
+function removeClassOnSelectionChange(view) {
+  let doc3 = view.dom.ownerDocument;
+  doc3.removeEventListener("selectionchange", view.input.hideSelectionGuard);
+  let domSel = view.domSel.readRange();
+  let node = domSel.anchorNode, offset = domSel.anchorOffset;
+  doc3.addEventListener("selectionchange", view.input.hideSelectionGuard = () => {
+    if (domSel.anchorNode != node || domSel.anchorOffset != offset) {
+      doc3.removeEventListener("selectionchange", view.input.hideSelectionGuard);
+      setTimeout(() => {
+        if (!editorOwnsSelection(view) || view.state.selection.visible)
+          view.dom.classList.remove("ProseMirror-hideselection");
+      }, 20);
+    }
+  });
+}
+function selectCursorWrapper(view) {
+  let domSel = view.domSelection();
+  if (!domSel)
+    return;
+  let node = view.cursorWrapper.dom, img = node.nodeName == "IMG";
+  if (img)
+    domSel.collapse(node.parentNode, domIndex(node) + 1);
+  else
+    domSel.collapse(node, 0);
+}
+function syncNodeSelection(view, sel) {
+  if (sel instanceof NodeSelection) {
+    let desc = view.docView.descAt(sel.from);
+    if (desc != view.lastSelectedViewDesc) {
+      clearNodeSelection(view);
+      if (desc)
+        desc.selectNode();
+      view.lastSelectedViewDesc = desc;
+    }
+  } else {
+    clearNodeSelection(view);
+  }
+}
+function clearNodeSelection(view) {
+  if (view.lastSelectedViewDesc) {
+    if (view.lastSelectedViewDesc.parent)
+      view.lastSelectedViewDesc.deselectNode();
+    view.lastSelectedViewDesc = void 0;
+  }
+}
+function selectionBetween(view, $anchor, $head, bias) {
+  let sel = view.someProp("createSelectionBetween", (f) => f(view, $anchor, $head)) || TextSelection.between($anchor, $head, bias);
+  view.someProp("adjustSelectionFromDOM", (f) => {
+    sel = f(view, sel);
+  });
+  return sel;
+}
+function hasFocusAndSelection(view) {
+  if (view.editable && !view.hasFocus())
+    return null;
+  let sel = view.domSel.readRange();
+  return sel && hasSelection(view, sel) ? sel : null;
+}
+function hasSelection(view, sel) {
+  if (!sel.anchorNode)
+    return false;
+  try {
+    return contains(view.dom, sel.anchorNode) && (view.editable || contains(view.dom, sel.focusNode));
+  } catch (_) {
+    return false;
+  }
+}
 var handlers = {};
 var editHandlers = {};
-var passiveHandlers = { touchstart: true, touchmove: true };
+var passiveHandlers = { touchstart: true, touchmove: true, touchend: true, touchcancel: true };
 var InputState = class {
   constructor() {
     this.shiftKey = false;
@@ -8818,13 +8938,15 @@ var InputState = class {
     this.lastIOSEnterFallbackTimeout = -1;
     this.lastFocus = 0;
     this.lastTouch = 0;
+    this.activeTouch = null;
     this.lastChromeDelete = 0;
     this.composing = false;
     this.compositionNode = null;
     this.composingTimeout = -1;
     this.compositionNodes = [];
-    this.compositionEndedAt = -2e8;
+    this.compositionEndedAt = 0;
     this.compositionID = 1;
+    this.mouseSelecting = null;
     this.badSafariComposition = false;
     this.compositionPendingChanges = 0;
     this.domChangeCount = 0;
@@ -8836,7 +8958,14 @@ function initInput(view) {
   for (let event in handlers) {
     let handler = handlers[event];
     view.dom.addEventListener(event, view.input.eventHandlers[event] = (event2) => {
-      if (eventBelongsToView(view, event2) && !runCustomHandler(view, event2) && (view.editable || !(event2.type in editHandlers)))
+      if (!eventBelongsToView(view, event2))
+        return;
+      let { type } = event2;
+      if (safari && (type == "keydown" || type == "keypress") && event2.key == "Enter" && view.input.compositionEndedAt > Date.now() - 200)
+        return;
+      if (view.input.composing && (event2.type == "keydown" || event2.type == "beforeinput") && event2.isComposing === false)
+        leaveComposition(view, true);
+      if (!runCustomHandler(view, event2) && (view.editable || !(event2.type in editHandlers)))
         handler(view, event2);
     }, passiveHandlers[event] ? { passive: true } : void 0);
   }
@@ -8896,15 +9025,11 @@ function dispatchKey(view, event) {
 editHandlers.keydown = (view, _event) => {
   let event = _event;
   view.input.shiftKey = event.keyCode == 16 || event.shiftKey;
-  if (inOrNearComposition(view))
-    return;
   view.input.lastKeyCode = event.keyCode;
   view.input.lastKeyCodeTime = Date.now();
   view.input.lastKeyDispatched = false;
   if (android && chrome && event.keyCode == 13)
     return;
-  if (event.keyCode != 229)
-    view.domObserver.forceFlush();
   if (ios && event.keyCode == 13 && !event.ctrlKey && !event.altKey && !event.metaKey) {
     let now = Date.now();
     view.input.lastIOSEnter = now;
@@ -8914,11 +9039,14 @@ editHandlers.keydown = (view, _event) => {
         view.input.lastIOSEnter = 0;
       }
     }, 200);
-  } else if (dispatchKey(view, event) || captureKeyDown(view, event)) {
-    event.preventDefault();
-  } else {
-    setSelectionOrigin(view, "key");
+    return;
   }
+  if (event.keyCode != 229)
+    view.domObserver.forceFlush(true);
+  if (dispatchKey(view, event) || captureKeyDown(view, event))
+    event.preventDefault();
+  else
+    setSelectionOrigin(view, "key");
 };
 editHandlers.keyup = (view, event) => {
   if (event.keyCode == 16)
@@ -8926,7 +9054,7 @@ editHandlers.keyup = (view, event) => {
 };
 editHandlers.keypress = (view, _event) => {
   let event = _event;
-  if (inOrNearComposition(view) || !event.charCode || event.ctrlKey && !event.altKey || mac && event.metaKey)
+  if (!event.charCode || event.ctrlKey && !event.altKey || mac && event.metaKey)
     return;
   if (view.someProp("handleKeyPress", (f) => f(view, event))) {
     event.preventDefault();
@@ -8943,6 +9071,12 @@ editHandlers.keypress = (view, _event) => {
 };
 function eventCoords(event) {
   return { left: event.clientX, top: event.clientY };
+}
+function touchCoords(event) {
+  if (event.touches.length != 1)
+    return null;
+  let touch = event.touches[0];
+  return { left: touch.clientX, top: touch.clientY };
 }
 function isNear(event, click) {
   let dx = click.x - event.clientX, dy = click.y - event.clientY;
@@ -9008,21 +9142,9 @@ function handleDoubleClick(view, pos, inside, event) {
   return runHandlerOnContext(view, "handleDoubleClickOn", pos, inside, event) || view.someProp("handleDoubleClick", (f) => f(view, pos, event));
 }
 function handleTripleClick(view, pos, inside, event) {
-  return runHandlerOnContext(view, "handleTripleClickOn", pos, inside, event) || view.someProp("handleTripleClick", (f) => f(view, pos, event)) || defaultTripleClick(view, inside, event);
+  return runHandlerOnContext(view, "handleTripleClickOn", pos, inside, event) || view.someProp("handleTripleClick", (f) => f(view, pos, event));
 }
-function defaultTripleClick(view, inside, event) {
-  if (event.button != 0)
-    return false;
-  let selection = selectionForTripleClick(view, inside, true), doc3 = view.state.doc;
-  if (!selection)
-    return false;
-  updateSelection(view, selection);
-  if (selection instanceof TextSelection && doc3.eq(view.state.doc))
-    view.input.mouseDown = new TripleClickDrag(view, selection);
-  return true;
-}
-function selectionForTripleClick(view, inside, selectNodes) {
-  let doc3 = view.state.doc;
+function selectionForTripleClick(doc3, inside, selectNodes) {
   if (inside == -1)
     return doc3.inlineContent ? TextSelection.create(doc3, 0, doc3.content.size) : null;
   let $pos = doc3.resolve(inside);
@@ -9036,15 +9158,98 @@ function selectionForTripleClick(view, inside, selectNodes) {
   }
   return null;
 }
-function forceDOMFlush(view) {
-  return endComposition(view);
+var wordRE = /[\w_\u00a1-\uffff]+/g;
+try {
+  wordRE = new RegExp("[\\p{L}\\p{N}_]+", "gu");
+} catch (_a) {
+}
+function getWordAt(doc3, pos) {
+  let $pos = doc3.resolve(pos), parent = $pos.node();
+  if (!parent.inlineContent)
+    return null;
+  let context = "", from = pos, to = pos;
+  for (let i = $pos.indexAfter(), sawNonWS = false; i > 0; i--) {
+    let prev = parent.child(i - 1);
+    if (!prev.text)
+      break;
+    let end = from == pos ? pos - $pos.posAtIndex(i - 1) : prev.text.length, start = end;
+    for (; start > 0; start--) {
+      if (/\S/.test(prev.text[start - 1]))
+        sawNonWS = true;
+      else if (sawNonWS)
+        break;
+    }
+    context = prev.text.slice(start, end) + context;
+    from -= end - start;
+    if (start || from < pos - 50)
+      break;
+  }
+  for (let i = $pos.index(), sawNonWS = false; i < parent.childCount; i++) {
+    let next = parent.child(i);
+    if (!next.text)
+      break;
+    let start = to == pos ? pos - $pos.posAtIndex(i) : 0, end = start;
+    for (; end < next.text.length; end++) {
+      if (/\S/.test(next.text[end]))
+        sawNonWS = true;
+      else if (sawNonWS)
+        break;
+    }
+    context += next.text.slice(start, end);
+    to += end - start;
+    if (end < next.text.length || to > pos + 50)
+      break;
+  }
+  let lastBefore = from, firstAfter = to;
+  if (Intl.Segmenter) {
+    for (let segment of new Intl.Segmenter(void 0, { granularity: "word" }).segment(context)) {
+      if (segment.isWordLike) {
+        let start = segment.index + from, end = start + segment.segment.length;
+        if (end < pos)
+          lastBefore = end;
+        else if (start > pos) {
+          firstAfter = start;
+          break;
+        } else
+          return TextSelection.create(doc3, start, end);
+      }
+    }
+  } else {
+    wordRE.lastIndex = 0;
+    for (let m; m = wordRE.exec(context); ) {
+      let start = m.index + from, end = start + m[0].length;
+      if (end < pos)
+        lastBefore = end;
+      else if (start > pos) {
+        firstAfter = start;
+        break;
+      } else
+        return TextSelection.create(doc3, start, end);
+    }
+  }
+  let before = context.slice(lastBefore - from, pos - from), after = context.slice(pos - from, firstAfter - from);
+  let nonSpaceBefore = /\S*$/.exec(before)[0].length, nonSpaceAfter = /^\S*/.exec(after)[0].length;
+  if (nonSpaceBefore || nonSpaceAfter)
+    return TextSelection.create(doc3, pos - nonSpaceBefore, pos + nonSpaceAfter);
+  let spaceBefore = /\s*$/.exec(before)[0].length, spaceAfter = /^\s*/.exec(after)[0].length;
+  return TextSelection.create(doc3, pos - spaceBefore, pos + spaceAfter);
 }
 var selectNodeModifier = mac ? "metaKey" : "ctrlKey";
 handlers.mousedown = (view, _event) => {
-  let event = _event;
+  let event = _event, now = Date.now(), coords = eventCoords(event);
   view.input.shiftKey = event.shiftKey;
-  let flushed = forceDOMFlush(view);
-  let now = Date.now(), type = "singleClick";
+  endComposition(view);
+  if (view.input.lastTouch > now - 300) {
+    let active = view.input.activeTouch;
+    view.input.activeTouch = null;
+    if (active && active.start > now - 400 && Math.max(Math.abs(active.left - coords.left), Math.abs(active.top - coords.top)) < 10) {
+      let pos2 = view.posAtCoords(coords);
+      if (pos2 != null && handleSingleClick(view, pos2.pos, pos2.inside, event, false))
+        event.preventDefault();
+    }
+    return;
+  }
+  let type = "singleClick";
   if (now - view.input.lastClick.time < 500 && isNear(event, view.input.lastClick) && !event[selectNodeModifier] && view.input.lastClick.button == event.button) {
     if (view.input.lastClick.type == "singleClick")
       type = "doubleClick";
@@ -9054,184 +9259,214 @@ handlers.mousedown = (view, _event) => {
   view.input.lastClick = { time: now, x: event.clientX, y: event.clientY, type, button: event.button };
   if (view.input.mouseDown)
     view.input.mouseDown.done();
-  let pos = view.posAtCoords(eventCoords(event));
+  let pos = view.posAtCoords(coords);
   if (!pos)
     return;
-  if (type == "singleClick") {
-    view.input.mouseDown = new LeftMouseDown(view, pos, event, !!flushed);
-  } else if ((type == "doubleClick" ? handleDoubleClick : handleTripleClick)(view, pos.pos, pos.inside, event)) {
-    event.preventDefault();
+  if (event.button == 0) {
+    if (!view.hasFocus()) {
+      focusPreventScroll(view.dom);
+      let active = view.root.activeElement;
+      if (active && !active.contains(view.dom))
+        active.blur();
+    }
+    let mouseDown = view.input.mouseDown = new MouseDown(view, pos, event, type);
+    if (!mouseDown.mightDrag)
+      event.preventDefault();
   } else {
     setSelectionOrigin(view, "pointer");
   }
 };
 var MouseDown = class {
-  constructor(view) {
+  constructor(view, startPos, event, type) {
+    var _a;
     this.view = view;
-    this.mightDrag = null;
+    this.startPos = startPos;
+    this.event = event;
+    this.type = type;
+    this.didMove = false;
+    this.lastPos = -1;
+    this.anchorRange = null;
+    this.startDoc = view.state.doc;
+    this.selectNode = !!event[selectNodeModifier];
+    this.extend = event.shiftKey;
+    this.anchorDoc = this.startDoc;
+    let startBase = docBase(view);
+    if (this.extend) {
+      let sel = view.state.selection;
+      this.anchorRange = sel instanceof NodeSelection ? { from: sel.from, to: sel.to } : { from: sel.anchor, to: sel.anchor };
+      let rect = sel instanceof NodeSelection ? view.nodeDOM(sel.from).getBoundingClientRect() : view.coordsAtPos(sel.anchor);
+      this.anchorOffset = {
+        x: (rect.left + rect.right) / 2 - startBase.x,
+        y: (rect.top + rect.bottom) / 2 - startBase.y
+      };
+    } else {
+      this.anchorOffset = { x: event.clientX - startBase.x, y: event.clientY - startBase.y };
+    }
+    if (type == "singleClick") {
+      let { selection } = view.state;
+      let targetNode, targetPos, targetSelected = false;
+      if (selection instanceof NodeSelection && selection.from <= startPos.pos && selection.to >= startPos.pos) {
+        targetPos = selection.from;
+        targetNode = selection.node;
+        targetSelected = true;
+      } else if (startPos.inside > -1) {
+        targetNode = view.state.doc.nodeAt(startPos.inside);
+        targetPos = startPos.inside;
+      } else {
+        let $pos = view.state.doc.resolve(startPos.pos);
+        targetNode = $pos.parent;
+        targetPos = $pos.depth ? $pos.before() : -1;
+      }
+      if (targetSelected || targetPos > -1 && targetNode.type.spec.draggable && targetNode.type.spec.selectable !== false) {
+        let elt = (_a = view.docView.descAt(targetPos)) === null || _a === void 0 ? void 0 : _a.nodeDOM;
+        this.mightDrag = {
+          node: targetNode,
+          elt,
+          pos: targetPos,
+          addAttr: false
+        };
+        if (elt && !elt.draggable) {
+          this.mightDrag.addAttr = true;
+          view.domObserver.stopped(() => elt.draggable = true);
+        }
+      } else {
+        this.mightDrag = isInSelection(view, event);
+      }
+    } else {
+      this.mightDrag = false;
+    }
     view.root.addEventListener("mouseup", this.up = this.up.bind(this));
     view.root.addEventListener("mousemove", this.move = this.move.bind(this));
-  }
-  up(event) {
-    this.done();
-  }
-  move(event) {
-    if (event.buttons == 0)
-      this.done();
+    if (!this.mightDrag)
+      this.select(this.startPos, true);
   }
   done() {
     this.view.root.removeEventListener("mouseup", this.up);
     this.view.root.removeEventListener("mousemove", this.move);
     if (this.view.input.mouseDown == this)
       this.view.input.mouseDown = null;
-  }
-  delaySelUpdate() {
-    return false;
-  }
-};
-var LeftMouseDown = class extends MouseDown {
-  constructor(view, pos, event, flushed) {
-    super(view);
-    this.pos = pos;
-    this.event = event;
-    this.flushed = flushed;
-    this.delayedSelectionSync = false;
-    this.startDoc = view.state.doc;
-    this.selectNode = !!event[selectNodeModifier];
-    this.allowDefault = event.shiftKey;
-    let targetNode, targetPos;
-    if (pos.inside > -1) {
-      targetNode = view.state.doc.nodeAt(pos.inside);
-      targetPos = pos.inside;
-    } else {
-      let $pos = view.state.doc.resolve(pos.pos);
-      targetNode = $pos.parent;
-      targetPos = $pos.depth ? $pos.before() : 0;
+    if (typeof this.mightDrag == "object" && this.mightDrag.addAttr) {
+      this.view.domObserver.stopped(() => this.mightDrag.elt.removeAttribute("draggable"));
     }
-    const target = flushed ? null : event.target;
-    const targetDesc = target ? view.docView.nearestDesc(target, true) : null;
-    this.target = targetDesc && isElt(targetDesc.nodeDOM) ? targetDesc.nodeDOM : null;
-    let { selection } = view.state;
-    if (event.button == 0 && (targetNode.type.spec.draggable && targetNode.type.spec.selectable !== false || selection instanceof NodeSelection && selection.from <= targetPos && selection.to > targetPos))
-      this.mightDrag = {
-        node: targetNode,
-        pos: targetPos,
-        addAttr: !!(this.target && !this.target.draggable),
-        setUneditable: !!(this.target && gecko && !this.target.hasAttribute("contentEditable"))
-      };
-    if (this.target && this.mightDrag && (this.mightDrag.addAttr || this.mightDrag.setUneditable)) {
-      this.view.domObserver.stop();
-      if (this.mightDrag.addAttr)
-        this.target.draggable = true;
-      if (this.mightDrag.setUneditable)
-        setTimeout(() => {
-          if (this.view.input.mouseDown == this)
-            this.target.setAttribute("contentEditable", "false");
-        }, 20);
-      this.view.domObserver.start();
-    }
-    setSelectionOrigin(view, "pointer");
   }
-  done() {
-    super.done();
-    if (this.mightDrag && this.target) {
-      this.view.domObserver.stop();
-      if (this.mightDrag.addAttr)
-        this.target.removeAttribute("draggable");
-      if (this.mightDrag.setUneditable)
-        this.target.removeAttribute("contentEditable");
-      this.view.domObserver.start();
-    }
-    if (this.delayedSelectionSync)
-      setTimeout(() => {
-        if (!this.view.isDestroyed)
-          selectionToDOM(this.view);
-      });
+  maybeRunHandler(pos, event) {
+    let handler = this.type == "singleClick" ? handleSingleClick : this.type == "doubleClick" ? handleDoubleClick : handleTripleClick;
+    return handler(this.view, pos.pos, pos.inside, event, this.selectNode);
   }
   up(event) {
     this.done();
     if (!this.view.dom.contains(event.target))
       return;
-    let pos = this.pos;
+    let pos = this.startPos;
     if (this.view.state.doc != this.startDoc)
       pos = this.view.posAtCoords(eventCoords(event));
-    this.updateAllowDefault(event);
-    if (this.allowDefault || !pos) {
-      setSelectionOrigin(this.view, "pointer");
-    } else if (handleSingleClick(this.view, pos.pos, pos.inside, event, this.selectNode)) {
-      event.preventDefault();
-    } else if (event.button == 0 && (this.flushed || // Safari ignores clicks on draggable elements
-    safari && this.mightDrag && !this.mightDrag.node.isAtom || // Chrome will sometimes treat a node selection as a
-    // cursor, but still report that the node is selected
-    // when asked through getSelection. You'll then get a
-    // situation where clicking at the point where that
-    // (hidden) cursor is doesn't change the selection, and
-    // thus doesn't get a reaction from ProseMirror. This
-    // works around that.
-    chrome && !this.view.state.selection.visible && Math.min(Math.abs(pos.pos - this.view.state.selection.from), Math.abs(pos.pos - this.view.state.selection.to)) <= 2)) {
-      updateSelection(this.view, Selection.near(this.view.state.doc.resolve(pos.pos)));
-      event.preventDefault();
-    } else {
-      setSelectionOrigin(this.view, "pointer");
+    if (!pos)
+      return;
+    if (!this.didMove) {
+      this.maybeRunHandler(pos, event) || this.select(pos, true);
     }
+    event.preventDefault();
   }
   move(event) {
-    this.updateAllowDefault(event);
-    setSelectionOrigin(this.view, "pointer");
-    super.move(event);
-  }
-  updateAllowDefault(event) {
-    if (!this.allowDefault && (Math.abs(this.event.x - event.clientX) > 4 || Math.abs(this.event.y - event.clientY) > 4))
-      this.allowDefault = true;
-  }
-  delaySelUpdate() {
-    if (!this.allowDefault)
-      return false;
-    this.delayedSelectionSync = true;
-    return true;
-  }
-};
-var TripleClickDrag = class extends MouseDown {
-  constructor(view, startSelection) {
-    super(view);
-    this.startSelection = startSelection;
-    this.startDoc = view.state.doc;
-  }
-  move(event) {
-    if (event.buttons == 0 || this.view.isDestroyed || !this.view.state.doc.eq(this.startDoc)) {
+    if (event.buttons == 0) {
       this.done();
       return;
     }
+    if (!this.didMove && (Math.abs(this.event.x - event.clientX) > 8 || Math.abs(this.event.y - event.clientY) > 8)) {
+      this.didMove = true;
+      this.mightDrag = false;
+    }
+    if (!this.mightDrag) {
+      let pos = this.view.posAtCoords(eventCoords(event));
+      if (pos)
+        this.select(pos, false);
+    }
     event.preventDefault();
-    setSelectionOrigin(this.view, "pointer");
-    let pos = this.view.posAtCoords(eventCoords(event));
-    let target = pos && selectionForTripleClick(this.view, pos.inside, false);
-    if (!target)
+  }
+  select(pos, first) {
+    if (pos.pos == this.lastPos)
       return;
-    let { doc: doc3 } = this.view.state, start = this.startSelection;
-    let [anchor, head] = target.from < start.from ? [start.to, target.from] : [start.from, target.to];
-    updateSelection(this.view, TextSelection.create(doc3, anchor, head));
+    this.lastPos = pos.pos;
+    let { view } = this, { doc: doc3 } = view.state;
+    let selection = this.type == "singleClick" ? clickedRange(view, doc3, pos) : this.type == "doubleClick" ? getWordAt(doc3, pos.pos) : selectionForTripleClick(doc3, pos.inside, first);
+    if (!selection)
+      return;
+    if (first && !this.extend) {
+      this.anchorRange = selection;
+    } else if (!first || this.extend) {
+      if (!doc3.eq(this.anchorDoc))
+        this.restoreAnchor();
+      if (this.anchorRange && this.anchorRange.from < selection.from)
+        selection = selectionBetween(view, doc3.resolve(this.anchorRange.from), doc3.resolve(selection.to));
+      else if (this.anchorRange && this.anchorRange.to > selection.to)
+        selection = selectionBetween(view, doc3.resolve(this.anchorRange.to), doc3.resolve(selection.from));
+    }
+    if (first || !selection.eq(view.state.selection)) {
+      view.input.mouseSelecting = pos;
+      view.dispatch(view.state.tr.setSelection(selection).setMeta("pointer", true).scrollIntoView());
+      view.input.mouseSelecting = null;
+    }
+  }
+  restoreAnchor() {
+    let base = docBase(this.view);
+    let pos = this.view.posAtCoords({ left: this.anchorOffset.x + base.x, top: this.anchorOffset.y + base.y });
+    if (!pos) {
+      this.anchorRange = null;
+    } else {
+      let { doc: doc3 } = this.view.state;
+      this.anchorRange = this.type == "singleClick" ? clickedRange(this.view, doc3, pos) : this.type == "doubleClick" ? getWordAt(doc3, pos.pos) : selectionForTripleClick(doc3, pos.inside, false);
+      this.anchorDoc = this.view.state.doc;
+    }
   }
 };
-handlers.touchstart = (view) => {
+function docBase(view) {
+  let rect = view.dom.getBoundingClientRect();
+  return { x: rect.left - view.dom.scrollLeft, y: rect.top - view.dom.scrollTop };
+}
+function clickedRange(view, doc3, pos) {
+  if (pos.inside > -1) {
+    let target = doc3.nodeAt(pos.inside);
+    if (target.isAtom && NodeSelection.isSelectable(target))
+      return NodeSelection.create(doc3, pos.inside);
+  }
+  let $pos = doc3.resolve(pos.pos);
+  return selectionBetween(view, $pos, $pos, pos.affinity);
+}
+function isInSelection(view, event) {
+  let { selection } = view.state;
+  if (selection.empty)
+    return false;
+  let sel = view.domSelection();
+  if (!sel || sel.rangeCount == 0)
+    return true;
+  let rects = sel.getRangeAt(0).getClientRects();
+  for (let i = 0; i < rects.length; i++) {
+    let rect = rects[i];
+    if (rect.left <= event.clientX && rect.right >= event.clientX && rect.top <= event.clientY && rect.bottom >= event.clientY)
+      return true;
+  }
+  return false;
+}
+handlers.touchstart = (view, event) => {
   view.input.lastTouch = Date.now();
-  forceDOMFlush(view);
+  endComposition(view);
   setSelectionOrigin(view, "pointer");
+  let pos = touchCoords(event);
+  if (pos)
+    view.input.activeTouch = Object.assign({ start: Date.now() }, pos);
 };
 handlers.touchmove = (view) => {
   view.input.lastTouch = Date.now();
   setSelectionOrigin(view, "pointer");
 };
-handlers.contextmenu = (view) => forceDOMFlush(view);
-function inOrNearComposition(view, event) {
-  if (view.composing)
-    return true;
-  if (safari && Math.abs(Date.now() - view.input.compositionEndedAt) < 500) {
-    view.input.compositionEndedAt = -2e8;
-    return true;
-  }
-  return false;
-}
+handlers.touchend = (view) => {
+  view.input.lastTouch = Date.now();
+};
+handlers.touchcancel = (view) => {
+  view.input.lastTouch = Date.now();
+  view.input.activeTouch = null;
+};
+handlers.contextmenu = (view) => endComposition(view);
 var timeoutComposition = android ? 5e3 : -1;
 editHandlers.compositionstart = editHandlers.compositionupdate = (view) => {
   if (!view.composing) {
@@ -9243,16 +9478,15 @@ editHandlers.compositionstart = editHandlers.compositionupdate = (view) => {
       view.markCursor = null;
     } else {
       endComposition(view, !state.selection.empty);
-      if (gecko && state.selection.empty && $pos.parentOffset && !$pos.textOffset && $pos.nodeBefore.marks.length) {
-        let sel = view.domSelectionRange();
-        for (let node = sel.focusNode, offset = sel.focusOffset; node && isElt(node) && offset != 0; ) {
+      if (gecko && view.domSel.active && state.selection.empty && $pos.parentOffset && !$pos.textOffset && $pos.nodeBefore.marks.length) {
+        for (let { focusNode: node, focusOffset: offset } = view.domSel.range; node && isElt(node) && offset != 0; ) {
           let before = offset < 0 ? node.lastChild : node.childNodes[offset - 1];
           if (!before)
             break;
           if (isText(before)) {
-            let sel2 = view.domSelection();
-            if (sel2)
-              sel2.collapse(before, before.nodeValue.length);
+            let sel = view.domSelection();
+            if (sel)
+              sel.collapse(before, before.nodeValue.length);
             break;
           } else {
             node = before;
@@ -9266,26 +9500,31 @@ editHandlers.compositionstart = editHandlers.compositionupdate = (view) => {
   scheduleComposeEnd(view, timeoutComposition);
 };
 function selectionBeforeUneditable(view) {
-  let { focusNode, focusOffset } = view.domSelectionRange();
+  let { focusNode, focusOffset } = view.domSel.range;
   if (!focusNode || !isElt(focusNode) || focusOffset >= focusNode.childNodes.length)
     return false;
   let next = focusNode.childNodes[focusOffset];
   return isElt(next) && next.contentEditable == "false";
 }
 editHandlers.compositionend = (view, event) => {
-  if (view.composing) {
-    view.input.composing = false;
-    view.input.compositionEndedAt = Date.now();
-    view.input.compositionPendingChanges = view.domObserver.pendingRecords().length ? view.input.compositionID : 0;
-    view.input.compositionNode = null;
-    if (view.input.badSafariComposition)
-      view.domObserver.forceFlush();
-    else if (view.input.compositionPendingChanges)
-      Promise.resolve().then(() => view.domObserver.flush());
-    view.input.compositionID++;
-    scheduleComposeEnd(view, 20);
-  }
+  if (view.composing)
+    leaveComposition(view);
 };
+function leaveComposition(view, sync = false) {
+  view.input.composing = false;
+  view.input.compositionEndedAt = Date.now();
+  view.input.compositionPendingChanges = view.domObserver.pendingRecords().length ? view.input.compositionID : 0;
+  view.input.compositionNode = null;
+  if (view.input.badSafariComposition)
+    view.domObserver.forceFlush();
+  else if (view.input.compositionPendingChanges)
+    Promise.resolve().then(() => view.domObserver.flush());
+  view.input.compositionID++;
+  if (sync)
+    endComposition(view);
+  else
+    scheduleComposeEnd(view, 20);
+}
 function scheduleComposeEnd(view, delay) {
   clearTimeout(view.input.composingTimeout);
   if (delay > -1)
@@ -9296,15 +9535,15 @@ function clearComposition(view) {
     view.input.composing = false;
     view.input.compositionEndedAt = Date.now();
   }
-  while (view.input.compositionNodes.length > 0)
-    view.input.compositionNodes.pop().markParentsDirty();
+  for (let node; node = view.input.compositionNodes.pop(); )
+    node.markParentDamage();
 }
 function findCompositionNode(view) {
-  let sel = view.domSelectionRange();
-  if (!sel.focusNode)
+  let sel = view.domSel.range;
+  if (!view.domSel.active || !sel.focusNode)
     return null;
-  let textBefore = textNodeBefore$1(sel.focusNode, sel.focusOffset);
-  let textAfter = textNodeAfter$1(sel.focusNode, sel.focusOffset);
+  let textBefore = textNodeBefore(sel.focusNode, sel.focusOffset);
+  let textAfter = textNodeAfter(sel.focusNode, sel.focusOffset);
   if (textBefore && textAfter && textBefore != textAfter) {
     let descAfter = textAfter.pmViewDesc, lastChanged = view.domObserver.lastChangedTextNode;
     if (textBefore == lastChanged || textAfter == lastChanged)
@@ -9324,17 +9563,15 @@ function endComposition(view, restarting = false) {
     return;
   view.domObserver.forceFlush();
   clearComposition(view);
-  if (restarting || view.docView && view.docView.dirty) {
-    let sel = selectionFromDOM(view), cur = view.state.selection;
+  if (restarting || view.docView && view.docView.damage) {
+    let sel = selectionFromDOM(view, view.domSel.readRange()), cur = view.state.selection;
     if (sel && !sel.eq(cur))
       view.dispatch(view.state.tr.setSelection(sel));
     else if ((view.markCursor || restarting) && !cur.$from.node(cur.$from.sharedDepth(cur.to)).inlineContent)
       view.dispatch(view.state.tr.deleteSelection());
     else
       view.updateState(view.state);
-    return true;
   }
-  return false;
 }
 function captureCopy(view, dom) {
   if (!view.dom.parentNode)
@@ -9353,7 +9590,7 @@ function captureCopy(view, dom) {
     view.focus();
   }, 50);
 }
-var brokenClipboardAPI = ie && ie_version < 15 || ios && webkit_version < 604;
+var brokenClipboardAPI = ios && webkit_version < 604;
 handlers.copy = editHandlers.cut = (view, _event) => {
   let event = _event;
   let sel = view.state.selection, cut = event.type == "cut";
@@ -9450,7 +9687,7 @@ handlers.dragstart = (view, _event) => {
   let pos = sel.empty ? null : view.posAtCoords(eventCoords(event));
   let node;
   if (pos && pos.pos >= sel.from && pos.pos <= (sel instanceof NodeSelection ? sel.to - 1 : sel.to)) ;
-  else if (mouseDown && mouseDown.mightDrag) {
+  else if (mouseDown && typeof mouseDown.mightDrag == "object") {
     node = NodeSelection.create(view.state.doc, mouseDown.mightDrag.pos);
   } else if (event.target && isElt(event.target)) {
     let desc = view.docView.nearestDesc(event.target, true);
@@ -9539,17 +9776,15 @@ function handleDrop(view, event, dragging) {
 handlers.focus = (view) => {
   view.input.lastFocus = Date.now();
   if (!view.focused) {
-    view.domObserver.stop();
-    view.dom.classList.add("ProseMirror-focused");
-    view.domObserver.start();
+    view.domObserver.stopped(() => view.dom.classList.add("ProseMirror-focused"));
     view.focused = true;
-    let startSel = view.domSelectionRange();
-    if (!view.domObserver.currentSelection.eq(startSel)) {
-      let { focusNode, focusOffset } = startSel;
+    view.domSel.read();
+    if (!view.domSel.synced) {
+      let startSel = view.domSel.range;
       setTimeout(() => {
-        let newSel = view.domSelectionRange();
-        if (newSel.focusNode == focusNode && newSel.focusOffset == focusOffset && view.docView && view.hasFocus())
-          selectionToDOM(view);
+        let curSel = view.domSel.readRange();
+        if (curSel && startSel.eq(curSel))
+          view.domSel.sync();
       }, 20);
     }
   }
@@ -9557,11 +9792,9 @@ handlers.focus = (view) => {
 handlers.blur = (view, _event) => {
   let event = _event;
   if (view.focused) {
-    view.domObserver.stop();
-    view.dom.classList.remove("ProseMirror-focused");
-    view.domObserver.start();
+    view.domObserver.stopped(() => view.dom.classList.remove("ProseMirror-focused"));
     if (event.relatedTarget && view.dom.contains(event.relatedTarget))
-      view.domObserver.currentSelection.clear();
+      view.domSel.deactivate();
     view.focused = false;
   }
 };
@@ -9787,11 +10020,15 @@ var DecorationSet = class _DecorationSet {
   findInner(start, end, result, offset, predicate) {
     for (let i = 0; i < this.local.length; i++) {
       let span = this.local[i];
-      if (span.from <= end && span.to >= start && (!predicate || predicate(span.spec)))
+      if (span.from > end)
+        break;
+      if (span.to >= start && (!predicate || predicate(span.spec)))
         result.push(span.copy(span.from + offset, span.to + offset));
     }
     for (let i = 0; i < this.children.length; i += 3) {
-      if (this.children[i] < end && this.children[i + 1] > start) {
+      if (this.children[i] >= end)
+        break;
+      if (this.children[i + 1] > start) {
         let childOff = this.children[i] + 1;
         this.children[i + 2].findInner(start - childOff, end - childOff, result, offset + childOff, predicate);
       }
@@ -9855,7 +10092,7 @@ var DecorationSet = class _DecorationSet {
         children.splice(childIndex, 0, childOffset, childOffset + childNode.nodeSize, buildTree(found2, childNode, baseOffset + 1, noSpec));
       childIndex += 3;
     });
-    let local = moveSpans(childIndex ? withoutNulls(decorations) : decorations, -offset);
+    let local = moveSpans(childIndex ? withoutNulls(decorations) : decorations, -offset).sort(byPos);
     if (local.length) {
       let cur = new FragmentCursor(doc3.content);
       for (let i = 0; i < local.length; i++)
@@ -9918,12 +10155,18 @@ var DecorationSet = class _DecorationSet {
     if (node.isLeaf)
       return _DecorationSet.empty;
     let child, local;
-    for (let i = 0; i < this.children.length; i += 3)
-      if (this.children[i] >= offset) {
-        if (this.children[i] == offset)
-          child = this.children[i + 2];
+    let low = 0, high = this.children.length / 3;
+    while (low < high) {
+      let mid = low + high >>> 1, index = mid * 3, start2 = this.children[index];
+      if (start2 < offset) {
+        low = mid + 1;
+      } else if (start2 > offset) {
+        high = mid;
+      } else {
+        child = this.children[index + 2];
         break;
       }
+    }
     let start = offset + 1, end = start + node.content.size;
     for (let i = 0; i < this.local.length; i++) {
       let dec = this.local[i];
@@ -10236,355 +10479,9 @@ function viewDecorations(view) {
     found2.push(DecorationSet.create(view.state.doc, [view.cursorWrapper.deco]));
   return DecorationGroup.from(found2);
 }
-var observeOptions = {
-  childList: true,
-  characterData: true,
-  characterDataOldValue: true,
-  attributes: true,
-  attributeOldValue: true,
-  subtree: true
-};
-var useCharData = ie && ie_version <= 11;
-var SelectionState = class {
-  constructor() {
-    this.anchorNode = null;
-    this.anchorOffset = 0;
-    this.focusNode = null;
-    this.focusOffset = 0;
-  }
-  set(sel) {
-    this.anchorNode = sel.anchorNode;
-    this.anchorOffset = sel.anchorOffset;
-    this.focusNode = sel.focusNode;
-    this.focusOffset = sel.focusOffset;
-  }
-  clear() {
-    this.anchorNode = this.focusNode = null;
-  }
-  eq(sel) {
-    return sel.anchorNode == this.anchorNode && sel.anchorOffset == this.anchorOffset && sel.focusNode == this.focusNode && sel.focusOffset == this.focusOffset;
-  }
-};
-var DOMObserver = class {
-  constructor(view, handleDOMChange) {
-    this.view = view;
-    this.handleDOMChange = handleDOMChange;
-    this.queue = [];
-    this.flushingSoon = -1;
-    this.observer = null;
-    this.currentSelection = new SelectionState();
-    this.onCharData = null;
-    this.suppressingSelectionUpdates = false;
-    this.lastChangedTextNode = null;
-    this.observer = window.MutationObserver && new window.MutationObserver((mutations) => {
-      for (let i = 0; i < mutations.length; i++)
-        this.queue.push(mutations[i]);
-      if (ie && ie_version <= 11 && mutations.some((m) => m.type == "childList" && m.removedNodes.length || m.type == "characterData" && m.oldValue.length > m.target.nodeValue.length)) {
-        this.flushSoon();
-      } else if (safari && view.composing && mutations.some((m) => m.type == "childList" && m.target.nodeName == "TR")) {
-        view.input.badSafariComposition = true;
-        this.flushSoon();
-      } else {
-        this.flush();
-      }
-    });
-    if (useCharData) {
-      this.onCharData = (e) => {
-        this.queue.push({ target: e.target, type: "characterData", oldValue: e.prevValue });
-        this.flushSoon();
-      };
-    }
-    this.onSelectionChange = this.onSelectionChange.bind(this);
-  }
-  flushSoon() {
-    if (this.flushingSoon < 0)
-      this.flushingSoon = window.setTimeout(() => {
-        this.flushingSoon = -1;
-        this.flush();
-      }, 20);
-  }
-  forceFlush() {
-    if (this.flushingSoon > -1) {
-      window.clearTimeout(this.flushingSoon);
-      this.flushingSoon = -1;
-      this.flush();
-    }
-  }
-  start() {
-    if (this.observer) {
-      this.observer.takeRecords();
-      this.observer.observe(this.view.dom, observeOptions);
-    }
-    if (this.onCharData)
-      this.view.dom.addEventListener("DOMCharacterDataModified", this.onCharData);
-    this.connectSelection();
-  }
-  stop() {
-    if (this.observer) {
-      let take = this.observer.takeRecords();
-      if (take.length) {
-        for (let i = 0; i < take.length; i++)
-          this.queue.push(take[i]);
-        window.setTimeout(() => this.flush(), 20);
-      }
-      this.observer.disconnect();
-    }
-    if (this.onCharData)
-      this.view.dom.removeEventListener("DOMCharacterDataModified", this.onCharData);
-    this.disconnectSelection();
-  }
-  connectSelection() {
-    this.view.dom.ownerDocument.addEventListener("selectionchange", this.onSelectionChange);
-  }
-  disconnectSelection() {
-    this.view.dom.ownerDocument.removeEventListener("selectionchange", this.onSelectionChange);
-  }
-  suppressSelectionUpdates() {
-    this.suppressingSelectionUpdates = true;
-    setTimeout(() => this.suppressingSelectionUpdates = false, 50);
-  }
-  onSelectionChange() {
-    if (!hasFocusAndSelection(this.view))
-      return;
-    if (this.suppressingSelectionUpdates)
-      return selectionToDOM(this.view);
-    if (ie && ie_version <= 11 && !this.view.state.selection.empty) {
-      let sel = this.view.domSelectionRange();
-      if (sel.focusNode && isEquivalentPosition(sel.focusNode, sel.focusOffset, sel.anchorNode, sel.anchorOffset))
-        return this.flushSoon();
-    }
-    this.flush();
-  }
-  setCurSelection() {
-    this.currentSelection.set(this.view.domSelectionRange());
-  }
-  ignoreSelectionChange(sel) {
-    if (!sel.focusNode)
-      return true;
-    let ancestors = /* @__PURE__ */ new Set(), container;
-    for (let scan = sel.focusNode; scan; scan = parentNode(scan))
-      ancestors.add(scan);
-    for (let scan = sel.anchorNode; scan; scan = parentNode(scan))
-      if (ancestors.has(scan)) {
-        container = scan;
-        break;
-      }
-    let desc = container && this.view.docView.nearestDesc(container);
-    if (desc && desc.ignoreMutation({
-      type: "selection",
-      target: isText(container) ? container.parentNode : container
-    })) {
-      this.setCurSelection();
-      return true;
-    }
-  }
-  pendingRecords() {
-    if (this.observer)
-      for (let mut of this.observer.takeRecords())
-        this.queue.push(mut);
-    return this.queue;
-  }
-  flush() {
-    let { view } = this;
-    if (!view.docView || this.flushingSoon > -1)
-      return;
-    let mutations = this.pendingRecords();
-    if (mutations.length)
-      this.queue = [];
-    let selRange, newSel = false;
-    if (!this.suppressingSelectionUpdates && hasFocusAndSelection(view)) {
-      selRange = view.domSelectionRange();
-      newSel = !this.currentSelection.eq(selRange) && !this.ignoreSelectionChange(selRange);
-    }
-    let from = -1, to = -1, typeOver = false, added = [];
-    if (view.editable) {
-      for (let i = 0; i < mutations.length; i++) {
-        let result = this.registerMutation(mutations[i], added);
-        if (result) {
-          from = from < 0 ? result.from : Math.min(result.from, from);
-          to = to < 0 ? result.to : Math.max(result.to, to);
-          if (result.typeOver)
-            typeOver = true;
-        }
-      }
-    }
-    if (added.some((n) => n.nodeName == "BR") && (view.input.lastKeyCode == 8 || view.input.lastKeyCode == 46 || chrome && (view.composing || view.input.compositionEndedAt > Date.now() - 50) && mutations.some((m) => m.type == "childList" && m.removedNodes.length))) {
-      for (let node of added)
-        if (node.nodeName == "BR" && node.parentNode) {
-          let after = node.nextSibling;
-          while (after && isElt(after)) {
-            if (after.contentEditable == "false") {
-              node.parentNode.removeChild(node);
-              break;
-            }
-            after = after.firstChild;
-          }
-        }
-    } else if (gecko && added.length) {
-      let brs = added.filter((n) => n.nodeName == "BR");
-      if (brs.length == 2) {
-        let [a, b] = brs;
-        if (a.parentNode && a.parentNode.parentNode == b.parentNode)
-          b.remove();
-        else
-          a.remove();
-      } else {
-        let { focusNode } = this.currentSelection;
-        for (let br of brs) {
-          let parent = br.parentNode;
-          if (parent && parent.nodeName == "LI" && (!focusNode || blockParent(view, focusNode) != parent))
-            br.remove();
-        }
-      }
-    }
-    let readSel = null;
-    if (from < 0 && newSel && view.input.lastFocus > Date.now() - 200 && Math.max(view.input.lastTouch, view.input.lastClick.time) < Date.now() - 300 && selectionCollapsed(selRange) && (readSel = selectionFromDOM(view)) && readSel.eq(Selection.near(view.state.doc.resolve(0), 1))) {
-      view.input.lastFocus = 0;
-      selectionToDOM(view);
-      this.currentSelection.set(selRange);
-      view.scrollToSelection();
-    } else if (from > -1 || newSel) {
-      if (from > -1) {
-        view.docView.markDirty(from, to);
-        checkCSS(view);
-      }
-      if (view.input.badSafariComposition) {
-        view.input.badSafariComposition = false;
-        fixUpBadSafariComposition(view, added);
-      }
-      this.handleDOMChange(from, to, typeOver, added);
-      if (view.docView && view.docView.dirty)
-        view.updateState(view.state);
-      else if (selRange && !this.currentSelection.eq(selRange))
-        selectionToDOM(view);
-      if (selRange)
-        this.currentSelection.set(selRange);
-    }
-  }
-  registerMutation(mut, added) {
-    if (added.indexOf(mut.target) > -1)
-      return null;
-    let desc = this.view.docView.nearestDesc(mut.target);
-    if (mut.type == "attributes" && (desc == this.view.docView || mut.attributeName == "contenteditable" || // Firefox sometimes fires spurious events for null/empty styles
-    mut.attributeName == "style" && !mut.oldValue && !mut.target.getAttribute("style")))
-      return null;
-    if (!desc || desc.ignoreMutation(mut))
-      return null;
-    if (mut.type == "childList") {
-      for (let i = 0; i < mut.addedNodes.length; i++) {
-        let node = mut.addedNodes[i];
-        added.push(node);
-        if (isText(node))
-          this.lastChangedTextNode = node;
-      }
-      if (desc.contentDOM && desc.contentDOM != desc.dom && !desc.contentDOM.contains(mut.target))
-        return { from: desc.posBefore, to: desc.posAfter };
-      let prev = mut.previousSibling, next = mut.nextSibling;
-      if (ie && ie_version <= 11 && mut.addedNodes.length) {
-        for (let i = 0; i < mut.addedNodes.length; i++) {
-          let { previousSibling, nextSibling } = mut.addedNodes[i];
-          if (!previousSibling || Array.prototype.indexOf.call(mut.addedNodes, previousSibling) < 0)
-            prev = previousSibling;
-          if (!nextSibling || Array.prototype.indexOf.call(mut.addedNodes, nextSibling) < 0)
-            next = nextSibling;
-        }
-      }
-      let fromOffset = prev && prev.parentNode == mut.target ? domIndex(prev) + 1 : 0;
-      let from = desc.localPosFromDOM(mut.target, fromOffset, -1);
-      let toOffset = next && next.parentNode == mut.target ? domIndex(next) : mut.target.childNodes.length;
-      let to = desc.localPosFromDOM(mut.target, toOffset, 1);
-      return { from, to };
-    } else if (mut.type == "attributes") {
-      return { from: desc.posAtStart - desc.border, to: desc.posAtEnd + desc.border };
-    } else {
-      this.lastChangedTextNode = mut.target;
-      return {
-        from: desc.posAtStart,
-        to: desc.posAtEnd,
-        // An event was generated for a text change that didn't change
-        // any text. Mark the dom change to fall back to assuming the
-        // selection was typed over with an identical value if it can't
-        // find another change.
-        typeOver: mut.target.nodeValue == mut.oldValue
-      };
-    }
-  }
-};
-var cssChecked = /* @__PURE__ */ new WeakMap();
-var cssCheckWarned = false;
-function checkCSS(view) {
-  if (cssChecked.has(view))
-    return;
-  cssChecked.set(view, null);
-  if (["normal", "nowrap", "pre-line"].indexOf(getComputedStyle(view.dom).whiteSpace) !== -1) {
-    view.requiresGeckoHackNode = gecko;
-    if (cssCheckWarned)
-      return;
-    console["warn"]("ProseMirror expects the CSS white-space property to be set, preferably to 'pre-wrap'. It is recommended to load style/prosemirror.css from the prosemirror-view package.");
-    cssCheckWarned = true;
-  }
-}
-function rangeToSelectionRange(view, range) {
-  let anchorNode = range.startContainer, anchorOffset = range.startOffset;
-  let focusNode = range.endContainer, focusOffset = range.endOffset;
-  let currentAnchor = view.domAtPos(view.state.selection.anchor);
-  if (isEquivalentPosition(currentAnchor.node, currentAnchor.offset, focusNode, focusOffset))
-    [anchorNode, anchorOffset, focusNode, focusOffset] = [focusNode, focusOffset, anchorNode, anchorOffset];
-  return { anchorNode, anchorOffset, focusNode, focusOffset };
-}
-function safariShadowSelectionRange(view, selection) {
-  if (selection.getComposedRanges) {
-    let range = selection.getComposedRanges(view.root)[0];
-    if (range)
-      return rangeToSelectionRange(view, range);
-  }
-  let found2;
-  function read(event) {
-    event.preventDefault();
-    event.stopImmediatePropagation();
-    found2 = event.getTargetRanges()[0];
-  }
-  view.dom.addEventListener("beforeinput", read, true);
-  document.execCommand("indent");
-  view.dom.removeEventListener("beforeinput", read, true);
-  return found2 ? rangeToSelectionRange(view, found2) : null;
-}
-function blockParent(view, node) {
-  for (let p = node.parentNode; p && p != view.dom; p = p.parentNode) {
-    let desc = view.docView.nearestDesc(p, true);
-    if (desc && desc.node.isBlock)
-      return p;
-  }
-  return null;
-}
-function fixUpBadSafariComposition(view, addedNodes) {
-  var _a;
-  let { focusNode, focusOffset } = view.domSelectionRange();
-  for (let node of addedNodes) {
-    if (((_a = node.parentNode) === null || _a === void 0 ? void 0 : _a.nodeName) == "TR") {
-      let nextCell = node.nextSibling;
-      while (nextCell && (nextCell.nodeName != "TD" && nextCell.nodeName != "TH"))
-        nextCell = nextCell.nextSibling;
-      if (nextCell) {
-        let parent = nextCell;
-        for (; ; ) {
-          let first = parent.firstChild;
-          if (!first || !isElt(first) || first.contentEditable == "false" || /^(BR|IMG)$/.test(first.nodeName))
-            break;
-          parent = first;
-        }
-        parent.insertBefore(node, parent.firstChild);
-        if (focusNode == node)
-          view.domSelection().collapse(node, focusOffset);
-      } else {
-        node.parentNode.removeChild(node);
-      }
-    }
-  }
-}
 function parseBetween(view, from_, to_, addedNodes) {
   let { node: parent, fromOffset, toOffset, from, to } = view.docView.parseRange(from_, to_);
-  let domSel = view.domSelectionRange();
+  let domSel = view.domSel.range;
   let find;
   let anchor = domSel.anchorNode;
   if (anchor && contains(view.dom, anchor)) {
@@ -10643,13 +10540,13 @@ var ruleFromNode = (added) => (dom) => {
   return null;
 };
 var isInline = /^(a|abbr|acronym|b|bd[io]|big|br|button|cite|code|data(list)?|del|dfn|em|i|img|ins|kbd|label|map|mark|meter|output|q|ruby|s|samp|small|span|strong|su[bp]|time|u|tt|var)$/i;
-function readDOMChange(view, from, to, typeOver, addedNodes) {
+function readDOMChange(view, from, to, selChange, typeOver, addedNodes) {
   let compositionID = view.input.compositionPendingChanges || (view.composing ? view.input.compositionID : 0);
   view.input.compositionPendingChanges = 0;
   if (from < 0) {
     let origin = view.input.lastSelectionTime > Date.now() - 50 ? view.input.lastSelectionOrigin : null;
-    let newSel = selectionFromDOM(view, origin);
-    if (newSel && !view.state.selection.eq(newSel)) {
+    let newSel = selectionFromDOM(view, view.domSel.range, origin);
+    if (newSel && !view.state.selection.eq(newSel) && view.domSel.active) {
       if (chrome && android && view.input.lastKeyCode === 13 && Date.now() - 100 < view.input.lastKeyCodeTime && dispatchKey(view, "Enter"))
         return;
       let tr = view.state.tr.setSelection(newSel);
@@ -10710,11 +10607,6 @@ function readDOMChange(view, from, to, typeOver, addedNodes) {
       change.endA = view.state.selection.to;
     }
   }
-  if (ie && ie_version <= 11 && change.endB == change.start + 1 && change.endA == change.start && change.start > parse.from && parse.doc.textBetween(change.start - parse.from - 1, change.start - parse.from + 1) == " \xA0") {
-    change.start--;
-    change.endA--;
-    change.endB--;
-  }
   let $from = parse.doc.resolveNoCache(change.start - parse.from);
   let $to = parse.doc.resolveNoCache(change.endB - parse.from);
   let $fromA = doc3.resolve(change.start);
@@ -10725,7 +10617,7 @@ function readDOMChange(view, from, to, typeOver, addedNodes) {
   }
   if (view.state.selection.anchor > change.start && (inlineChange ? change.endA > change.start && change.endB == change.start : looksLikeBlockJoin(doc3, change.start, change.endA, $from, $to)) && dispatchKey(view, "Backspace")) {
     if (android && chrome)
-      view.domObserver.suppressSelectionUpdates();
+      view.domSel.suppressChanges();
     return;
   }
   if (chrome && change.endB == change.start)
@@ -10740,7 +10632,7 @@ function readDOMChange(view, from, to, typeOver, addedNodes) {
     let tr = base || view.state.tr.replace(chFrom, chTo, parse.doc.slice(change.start - parse.from, change.endB - parse.from));
     if (parse.sel) {
       let sel2 = resolveSelection(view, tr.doc, parse.sel);
-      if (sel2 && !(chrome && view.composing && sel2.empty && (change.start != change.endB || view.input.lastChromeDelete < Date.now() - 100) && (sel2.head == chFrom || sel2.head == tr.mapping.map(chTo) - 1) || ie && sel2.empty && sel2.head == chFrom))
+      if (sel2 && !(chrome && view.composing && sel2.empty && (change.start != change.endB || view.input.lastChromeDelete < Date.now() - 100) && (sel2.head == chFrom || sel2.head == tr.mapping.map(chTo) - 1)))
         tr.setSelection(sel2);
     }
     if (compositionID)
@@ -10750,10 +10642,6 @@ function readDOMChange(view, from, to, typeOver, addedNodes) {
   let markChange;
   if (inlineChange) {
     if ($from.pos == $to.pos) {
-      if (ie && ie_version <= 11 && $from.parentOffset == 0) {
-        view.domObserver.suppressSelectionUpdates();
-        setTimeout(() => selectionToDOM(view), 20);
-      }
       let tr = mkTr(view.state.tr.delete(chFrom, chTo));
       let marks2 = doc3.resolve(change.start).marksAcross(doc3.resolve(change.endA));
       if (marks2)
@@ -10877,6 +10765,278 @@ function findDiff(a, b, pos, preferredPos, preferredSide) {
   }
   return { start, endA, endB };
 }
+var observeOptions = {
+  childList: true,
+  characterData: true,
+  characterDataOldValue: true,
+  attributes: true,
+  attributeOldValue: true,
+  subtree: true
+};
+var DOMObserver = class {
+  constructor(view) {
+    this.view = view;
+    this.queue = [];
+    this.flushingSoon = -1;
+    this.suppressingSelectionUpdates = false;
+    this.lastChangedTextNode = null;
+    this.started = false;
+    this.observer = new window.MutationObserver((mutations) => {
+      for (let i = 0; i < mutations.length; i++)
+        this.queue.push(mutations[i]);
+      if (safari && view.composing && mutations.some((m) => m.type == "childList" && m.target.nodeName == "TR")) {
+        view.input.badSafariComposition = true;
+        this.flushSoon();
+      } else {
+        this.flush();
+      }
+    });
+  }
+  flushSoon() {
+    if (this.flushingSoon < 0)
+      this.flushingSoon = window.setTimeout(() => {
+        this.flushingSoon = -1;
+        this.flush();
+      }, 20);
+  }
+  forceFlush(always = false) {
+    if (this.flushingSoon > -1) {
+      window.clearTimeout(this.flushingSoon);
+      this.flushingSoon = -1;
+      this.flush(true);
+    } else if (always) {
+      this.flush(true);
+    }
+  }
+  start() {
+    this.observer.takeRecords();
+    this.observer.observe(this.view.dom, observeOptions);
+    this.started = true;
+  }
+  stop() {
+    let take = this.observer.takeRecords();
+    if (take.length) {
+      for (let i = 0; i < take.length; i++)
+        this.queue.push(take[i]);
+      window.setTimeout(() => this.flush(), 20);
+    }
+    this.observer.disconnect();
+    this.started = false;
+  }
+  stopped(f) {
+    if (!this.started)
+      return f();
+    this.stop();
+    try {
+      return f();
+    } finally {
+      this.start();
+    }
+  }
+  ignoreSelectionChange(sel) {
+    if (!sel.focusNode)
+      return true;
+    let ancestors = /* @__PURE__ */ new Set(), container;
+    for (let scan = sel.focusNode; scan; scan = parentNode(scan))
+      ancestors.add(scan);
+    for (let scan = sel.anchorNode; scan; scan = parentNode(scan))
+      if (ancestors.has(scan)) {
+        container = scan;
+        break;
+      }
+    let desc = container && this.view.docView.nearestDesc(container);
+    if (desc && desc.ignoreMutation({
+      type: "selection",
+      target: isText(container) ? container.parentNode : container
+    })) {
+      this.view.domSel.ignore(sel);
+      return true;
+    }
+  }
+  pendingRecords() {
+    for (let mut of this.observer.takeRecords())
+      this.queue.push(mut);
+    return this.queue;
+  }
+  flush(readSel = true) {
+    let { view } = this;
+    if (!view.docView || this.flushingSoon > -1)
+      return;
+    let mutations = this.pendingRecords();
+    if (mutations.length)
+      this.queue = [];
+    if (readSel)
+      view.domSel.read();
+    let selChange = !view.domSel.suppress && !view.domSel.synced && !!hasFocusAndSelection(view) && !this.ignoreSelectionChange(view.domSel.range);
+    let from = -1, to = -1, typeOver = false, added = [];
+    if (view.editable) {
+      for (let i = 0; i < mutations.length; i++) {
+        let result = this.registerMutation(mutations[i], added);
+        if (result) {
+          from = from < 0 ? result.from : Math.min(result.from, from);
+          to = to < 0 ? result.to : Math.max(result.to, to);
+          if (result.typeOver)
+            typeOver = true;
+        }
+      }
+    }
+    if (added.some((n) => n.nodeName == "BR") && (view.input.lastKeyCode == 8 || view.input.lastKeyCode == 46 || chrome && (view.composing || view.input.compositionEndedAt > Date.now() - 50) && mutations.some((m) => m.type == "childList" && m.removedNodes.length))) {
+      for (let node of added)
+        if (node.nodeName == "BR" && node.parentNode) {
+          let after = node.nextSibling;
+          while (after && isElt(after)) {
+            if (after.contentEditable == "false") {
+              node.parentNode.removeChild(node);
+              break;
+            }
+            after = after.firstChild;
+          }
+        }
+    } else if (gecko && added.length) {
+      let brs = added.filter((n) => n.nodeName == "BR");
+      if (brs.length == 2) {
+        let [a, b] = brs;
+        if (a.parentNode && a.parentNode.parentNode == b.parentNode)
+          b.remove();
+        else
+          a.remove();
+      } else {
+        let { focusNode } = view.domSel.range;
+        for (let br of brs) {
+          let parent = br.parentNode;
+          if (parent && parent.nodeName == "LI" && (!focusNode || blockParent(view, focusNode) != parent))
+            br.remove();
+        }
+      }
+    }
+    let newSel = null;
+    if (from < 0 && selChange && view.domSel.active && view.input.lastFocus > Date.now() - 200 && view.input.lastTouch < Date.now() - 300 && selectionCollapsed(view.domSel.range) && (newSel = selectionFromDOM(view, view.domSel.range)) && newSel.eq(Selection.near(view.state.doc.resolve(0), 1))) {
+      view.input.lastFocus = 0;
+      view.domSel.sync();
+      view.scrollToSelection();
+    } else if (from > -1 || selChange) {
+      if (from > -1)
+        checkCSS(view);
+      if (view.input.badSafariComposition) {
+        view.input.badSafariComposition = false;
+        fixUpBadSafariComposition(view, added);
+      }
+      readDOMChange(this.view, from, to, selChange, typeOver, added);
+      if (view.docView && view.docView.damage)
+        view.updateState(view.state);
+      else if (selChange)
+        view.domSel.sync();
+    }
+  }
+  registerMutation(mut, added) {
+    var _a;
+    if (added.indexOf(mut.target) > -1)
+      return null;
+    let desc;
+    for (let scan = mut.target; scan; scan = scan.parentNode) {
+      if (desc = this.view.docView.getDesc(scan))
+        break;
+    }
+    if (mut.type == "attributes" && (desc == this.view.docView || mut.attributeName == "contenteditable" || // Firefox sometimes fires spurious events for null/empty styles
+    mut.attributeName == "style" && !mut.oldValue && !mut.target.getAttribute("style")))
+      return null;
+    if (!desc || desc.ignoreMutation(mut))
+      return null;
+    if (mut.type == "childList") {
+      for (let i = 0; i < mut.addedNodes.length; i++) {
+        let node = mut.addedNodes[i];
+        added.push(node);
+        if (isText(node))
+          this.lastChangedTextNode = node;
+      }
+      if (desc.contentDOM && desc.contentDOM != desc.dom && !desc.contentDOM.contains(mut.target)) {
+        desc.markDamage(
+          4
+          /* Damage.Structure */
+        );
+        return { from: desc.posBefore, to: desc.posAfter };
+      }
+      let prev = mut.previousSibling, next = mut.nextSibling;
+      let fromOffset = prev && prev.parentNode == mut.target ? domIndex(prev) + 1 : 0;
+      let from = desc.localPosFromDOM(mut.target, fromOffset, -1);
+      let toOffset = next && next.parentNode == mut.target ? domIndex(next) : mut.target.childNodes.length;
+      let to = desc.localPosFromDOM(mut.target, toOffset, 1);
+      desc.markDamage(
+        ((_a = desc.contentDOM) === null || _a === void 0 ? void 0 : _a.contains(mut.target)) ? 2 : 4
+        /* Damage.Structure */
+      );
+      return { from, to };
+    } else if (mut.type == "attributes") {
+      desc.markDamage(
+        4
+        /* Damage.Structure */
+      );
+      return { from: desc.posAtStart - desc.border, to: desc.posAtEnd + desc.border };
+    } else {
+      this.lastChangedTextNode = mut.target;
+      desc.markDamage(
+        desc instanceof TextViewDesc && mut.target == desc.nodeDOM ? 8 : 4
+        /* Damage.Structure */
+      );
+      return {
+        from: desc.posAtStart,
+        to: desc.posAtEnd,
+        // An event was generated for a text change that didn't change
+        // any text. Mark the dom change to fall back to assuming the
+        // selection was typed over with an identical value if it can't
+        // find another change.
+        typeOver: mut.target.nodeValue == mut.oldValue
+      };
+    }
+  }
+};
+var cssChecked = /* @__PURE__ */ new WeakMap();
+var cssCheckWarned = false;
+function checkCSS(view) {
+  if (cssChecked.has(view))
+    return;
+  cssChecked.set(view, null);
+  if (["normal", "nowrap", "pre-line"].indexOf(getComputedStyle(view.dom).whiteSpace) !== -1) {
+    view.requiresGeckoHackNode = gecko;
+    if (cssCheckWarned)
+      return;
+    console["warn"]("ProseMirror expects the CSS white-space property to be set, preferably to 'pre-wrap'. It is recommended to load style/prosemirror.css from the prosemirror-view package.");
+    cssCheckWarned = true;
+  }
+}
+function blockParent(view, node) {
+  for (let p = node.parentNode; p && p != view.dom; p = p.parentNode) {
+    let desc = view.docView.nearestDesc(p, true);
+    if (desc && desc.node.isBlock)
+      return p;
+  }
+  return null;
+}
+function fixUpBadSafariComposition(view, addedNodes) {
+  var _a;
+  let { focusNode, focusOffset } = view.domSel.range;
+  for (let node of addedNodes) {
+    if (((_a = node.parentNode) === null || _a === void 0 ? void 0 : _a.nodeName) == "TR") {
+      let nextCell = node.nextSibling;
+      while (nextCell && (nextCell.nodeName != "TD" && nextCell.nodeName != "TH"))
+        nextCell = nextCell.nextSibling;
+      if (nextCell) {
+        let parent = nextCell;
+        for (; ; ) {
+          let first = parent.firstChild;
+          if (!first || !isElt(first) || first.contentEditable == "false" || /^(BR|IMG)$/.test(first.nodeName))
+            break;
+          parent = first;
+        }
+        parent.insertBefore(node, parent.firstChild);
+        if (focusNode == node)
+          view.domSelection().collapse(node, focusOffset);
+      } else {
+        node.parentNode.removeChild(node);
+      }
+    }
+  }
+}
 var EditorView = class {
   /**
   Create a view. `place` may be a DOM node that the editor should
@@ -10916,8 +11076,10 @@ var EditorView = class {
     updateCursorWrapper(this);
     this.nodeViews = buildNodeViews(this);
     this.docView = docViewDesc(this.state.doc, computeDocDeco(this), viewDecorations(this), this.dom, this);
-    this.domObserver = new DOMObserver(this, (from, to, typeOver, added) => readDOMChange(this, from, to, typeOver, added));
+    this.domObserver = new DOMObserver(this);
+    this.domSel = new DOMSelState(this);
     this.domObserver.start();
+    this.domSel.read();
     initInput(this);
     this.updatePluginViews();
   }
@@ -11002,33 +11164,26 @@ var EditorView = class {
     let innerDeco = viewDecorations(this), outerDeco = computeDocDeco(this);
     let scroll = prev.plugins != state.plugins && !prev.doc.eq(state.doc) ? "reset" : state.scrollToSelection > prev.scrollToSelection ? "to selection" : "preserve";
     let updateDoc = redraw || !this.docView.matchesNode(state.doc, outerDeco, innerDeco);
-    if (updateDoc || !state.selection.eq(prev.selection))
+    if (updateDoc || !state.selection.eq(prev.selection) || !this.domSel.synced && this.domSel.active)
       updateSel = true;
     let oldScrollPos = scroll == "preserve" && updateSel && this.dom.style.overflowAnchor == null && storeScrollPos(this);
-    if (updateSel) {
-      this.domObserver.stop();
-      let forceSelUpdate = updateDoc && (ie || chrome) && !this.composing && !prev.selection.empty && !state.selection.empty && selectionContextChanged(prev.selection, state.selection);
-      if (updateDoc) {
-        let chromeKludge = chrome ? this.trackWrites = this.domSelectionRange().focusNode : null;
-        if (this.composing)
-          this.input.compositionNode = findCompositionNode(this);
-        if (redraw || !this.docView.update(state.doc, outerDeco, innerDeco, this)) {
-          this.docView.updateOuterDeco(outerDeco);
-          this.docView.destroy();
-          this.docView = docViewDesc(state.doc, outerDeco, innerDeco, this.dom, this);
+    if (updateSel)
+      this.domObserver.stopped(() => {
+        let forceSelUpdate = updateDoc && chrome && !this.composing && !prev.selection.empty && !state.selection.empty && selectionContextChanged(prev.selection, state.selection);
+        if (updateDoc) {
+          let chromeKludge = chrome ? this.trackWrites = this.domSel.range.focusNode : null;
+          if (this.composing)
+            this.input.compositionNode = findCompositionNode(this);
+          if (redraw || !this.docView.update(state.doc, outerDeco, innerDeco, this, -1)) {
+            let prevOuter = this.docView.outerDeco;
+            this.docView.destroy();
+            this.docView = docViewDesc(state.doc, outerDeco, innerDeco, this.dom, this, prevOuter);
+          }
+          if (chromeKludge && (!this.trackWrites || !this.dom.contains(this.trackWrites)))
+            forceSelUpdate = true;
         }
-        if (chromeKludge && (!this.trackWrites || !this.dom.contains(this.trackWrites)))
-          forceSelUpdate = true;
-      }
-      let mouseDown = this.input.mouseDown;
-      if (forceSelUpdate || !(mouseDown && this.domObserver.currentSelection.eq(this.domSelectionRange()) && anchorInRightPlace(this) && mouseDown.delaySelUpdate())) {
-        selectionToDOM(this, forceSelUpdate);
-      } else {
-        syncNodeSelection(this, state.selection);
-        this.domObserver.setCurSelection();
-      }
-      this.domObserver.start();
-    }
+        this.domSel.sync(forceSelUpdate);
+      });
     this.updatePluginViews(prev);
     if (((_a = this.dragging) === null || _a === void 0 ? void 0 : _a.node) && !prev.doc.eq(state.doc))
       this.updateDraggedNode(this.dragging, prev);
@@ -11044,8 +11199,8 @@ var EditorView = class {
   @internal
   */
   scrollToSelection() {
-    let startDOM = this.domSelectionRange().focusNode;
-    if (!startDOM || !contains(this.dom, startDOM)) ;
+    let startDOM = this.domSel.range.focusNode;
+    if (!startDOM || !this.domSel.active) ;
     else if (this.someProp("handleScrollToSelection", (f) => f(this))) ;
     else if (this.state.selection instanceof NodeSelection) {
       let target = this.docView.domAfterPos(this.state.selection.from);
@@ -11116,30 +11271,15 @@ var EditorView = class {
   Query whether the view has focus.
   */
   hasFocus() {
-    if (ie) {
-      let node = this.root.activeElement;
-      if (node == this.dom)
-        return true;
-      if (!node || !this.dom.contains(node))
-        return false;
-      while (node && this.dom != node && this.dom.contains(node)) {
-        if (node.contentEditable == "false")
-          return false;
-        node = node.parentElement;
-      }
-      return true;
-    }
     return this.root.activeElement == this.dom;
   }
   /**
   Focus the editor.
   */
   focus() {
-    this.domObserver.stop();
     if (this.editable)
       focusPreventScroll(this.dom);
-    selectionToDOM(this);
-    this.domObserver.start();
+    this.domSel.sync();
   }
   /**
   Get the document root in which the editor exists. This will
@@ -11148,8 +11288,11 @@ var EditorView = class {
   root if the editor is inside one.
   */
   get root() {
+    let connected = this.dom.isConnected !== false;
+    if (!connected)
+      this._root = null;
     let cached = this._root;
-    if (cached == null)
+    if (cached == null && connected)
       for (let search = this.dom.parentNode; search; search = search.parentNode) {
         if (search.nodeType == 9 || search.nodeType == 11 && search.host) {
           if (!search.getSelection)
@@ -11276,9 +11419,10 @@ var EditorView = class {
     if (!this.docView)
       return;
     destroyInput(this);
+    this.domSel.destroy();
     this.destroyPluginViews();
     if (this.mounted) {
-      this.docView.update(this.state.doc, [], viewDecorations(this), this);
+      this.docView.update(this.state.doc, [], viewDecorations(this), this, -1);
       this.dom.textContent = "";
     } else if (this.dom.parentNode) {
       this.dom.parentNode.removeChild(this.dom);
@@ -11300,15 +11444,6 @@ var EditorView = class {
   */
   dispatchEvent(event) {
     return dispatchEvent(this, event);
-  }
-  /**
-  @internal
-  */
-  domSelectionRange() {
-    let sel = this.dom.isConnected !== false && this.domSelection();
-    if (!sel)
-      return { focusNode: null, focusOffset: 0, anchorNode: null, anchorOffset: 0 };
-    return safari && this.root.nodeType === 11 && deepActiveElement(this.dom.ownerDocument) == this.dom && safariShadowSelectionRange(this, sel) || sel;
   }
   /**
   @internal
@@ -11390,7 +11525,7 @@ function checkStateComponent(plugin) {
     throw new RangeError("Plugins passed directly to the view must not have a state component");
 }
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/prosemirror-schema-basic/dist/index.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/prosemirror-schema-basic/dist/index.js
 var pDOM = ["p", 0];
 var blockquoteDOM = ["blockquote", 0];
 var hrDOM = ["hr"];
@@ -11589,7 +11724,7 @@ var marks = {
 };
 var schema = new Schema({ nodes, marks });
 
-// ../../../../../tmp/tmp.1Vf2oYRWyY/node_modules/prosemirror-schema-list/dist/index.js
+// ../../../../../tmp/tmp.JoUVoOWWHu/node_modules/prosemirror-schema-list/dist/index.js
 var olDOM = ["ol", 0];
 var ulDOM = ["ul", 0];
 var liDOM = ["li", 0];

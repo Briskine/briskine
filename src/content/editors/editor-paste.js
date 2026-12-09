@@ -29,7 +29,7 @@ import { getActiveElement } from '../utils/active-element.js'
 import createDataTransferEvent from '../utils/data-transfer-event.js'
 import { isQuill1 } from './editor-quill1.js'
 
-function isPasteEditor (element) {
+export function isPasteEditor (element) {
   return (
     // prosemirror
     element?.classList?.contains?.('ProseMirror')

@@ -8,12 +8,21 @@
  */
 
 import { getActiveElement } from '../utils/active-element.js'
+import currentUrl from '../utils/current-url.js'
 import { insertExecCommandTemplate } from './editor-execcommand.js'
+import { isContentEditable } from './editor-contenteditable.js'
+import { isPasteEditor } from './editor-paste.js'
+import { isBeforeInputEditor } from './editor-beforeinput.js'
+import { isQuill1 } from './editor-quill1.js'
 
-function isLinkedInMessageEditor (element) {
+function isLinkedInEditor (element) {
   return (
-    window.location.host === 'www.linkedin.com'
-    && element?.classList?.contains?.('msg-form__contenteditable')
+    currentUrl().host === 'www.linkedin.com'
+    && isContentEditable(element)
+    // editors with their own editor keep it, eg. quill and prosemirror
+    && !isPasteEditor(element)
+    && !isBeforeInputEditor(element)
+    && !isQuill1(element)
   )
 }
 
@@ -26,7 +35,11 @@ function isJiraRichTextEditor (element) {
 
 export async function insertSiteTemplate ({ html, text }) {
   const element = getActiveElement()
-  if (isLinkedInMessageEditor(element)) {
+  if (isLinkedInEditor(element)) {
+    // some linkedin editors keep their own copy of the text,
+    // and undo changes that don't come with a trusted input event,
+    // like the ones from the contenteditable editor.
+    //
     // workaround for issues with inserting templates in the linkedin message editor.
     // we can use the paste editor later if they fix their paste handler.
     // currently, with the paste handler, after inserting the cursor is placed at the start,

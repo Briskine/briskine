@@ -117,12 +117,26 @@ function getToName (element, doc) {
     return profilePictureAlt.replace(', #OPEN_TO_WORK', '')
   }
 
+  // recruiter profile page
+  const recruiterProfileName = querySelectorDeep(
+    '[data-test-topcard-condensed-lockup] [data-test-row-lockup-full-name]',
+    doc.body
+  )?.textContent.trim()
+  if (recruiterProfileName) {
+    return recruiterProfileName
+  }
+
   // new profile page, with web components and #interop-outlet
   // to get it from the page title (e.g., "($NOTIFICATION_COUNT) First Name | LinkedIn"),
   // which is prefixed with the notification count when there are any.
   const title = (doc.title || '').replace(/^\(\d+\)\s*/, '')
   if (title.includes('|')) {
     return title.split('|')[0].trim()
+  }
+
+  // the recruiter profile page title is only the contact name
+  if (currentUrl().pathname.startsWith('/talent/profile/')) {
+    return title.trim()
   }
 
   return ''
