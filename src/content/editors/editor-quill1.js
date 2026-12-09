@@ -7,7 +7,7 @@ import { getActiveElement } from '../utils/active-element.js'
 import { insertExecCommandTemplate } from './editor-execcommand.js'
 
 // quill v2 doesn't create the clipboard container
-export function isQuill1 (element) {
+function isQuill1 (element) {
   return Boolean(element?.closest?.('.ql-container')?.querySelector?.(':scope > .ql-clipboard'))
 }
 

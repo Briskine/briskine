@@ -3,7 +3,7 @@
  *
  * ProseMirror
  * https://prosemirror.net/
- * Used by: JIRA, ChatGPT
+ * Used by: JIRA, ChatGPT, LinkedIn (TipTap)
  *
  * Draft.js rich text editor framework
  * https://draftjs.org/
@@ -13,6 +13,10 @@
  *
  * Quill v2
  * https://quilljs.com/
+ * Used by: LinkedIn Recruiter
+ *
+ * Squire
+ * https://github.com/fastmail/Squire
  *
  * Google Sheets
  * https://docs.google.com/spreadsheets/
