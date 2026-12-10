@@ -27,10 +27,21 @@
  * Google Slides
  * https://docs.google.com/presentation/
  *
+ * Trix
+ * https://trix-editor.org/
+ *
+ * wangEditor
+ * https://www.wangeditor.com/
+ *
  * Tried on any contenteditable, the list is only for reference.
  * Synthetic paste events don't change the document,
  * so if the page doesn't cancel the event, nothing was inserted.
  * https://w3c.github.io/clipboard-apis/#clipboard-event-paste
+ *
+ * Like the browser, we follow a paste the page didn't cancel
+ * with a beforeinput insertFromPaste event.
+ * Some editors (eg. trix, wangeditor) only insert html from that one.
+ * https://w3c.github.io/input-events/#event-type-beforeinput
  */
 
 import { getActiveElement } from '../utils/active-element.js'
@@ -50,6 +61,38 @@ function getPasteTarget (element) {
   }
 
   return element
+}
+
+function dispatchPasteInput (element, { html, text }) {
+  const props = {
+    bubbles: true,
+    cancelable: true,
+    composed: true,
+    inputType: 'insertFromPaste',
+  }
+  const range = getSelectionRange(element)
+  if (range) {
+    props.targetRanges = [new StaticRange(range)]
+  }
+
+  let e
+  try {
+    e = createDataTransferEvent({
+      constructor: 'InputEvent',
+      type: 'beforeinput',
+      dataKey: 'dataTransfer',
+      props,
+      text,
+      html,
+    })
+  } catch (err) {
+    // safari does not support DataTransfer on synthetic beforeinput events
+    debug(['dispatchPasteInput', err])
+    return false
+  }
+
+  element.dispatchEvent(e)
+  return e.defaultPrevented
 }
 
 export async function insertPasteTemplate ({ html, text }) {
@@ -76,8 +119,13 @@ export async function insertPasteTemplate ({ html, text }) {
   getPasteTarget(element).dispatchEvent(e)
 
   if (!e.defaultPrevented) {
-    mutation.stop()
-    return false
+    // editors can read the selection a frame after selectionchange (eg. wordgard),
+    // and we just selected the shortcut.
+    await new Promise((resolve) => requestAnimationFrame(resolve))
+    if (!dispatchPasteInput(element, { html, text })) {
+      mutation.stop()
+      return false
+    }
   }
 
   // the editor took the paste, even when it changed the dom outside the element.

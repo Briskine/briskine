@@ -183,6 +183,28 @@ describe('editor Paste', function () {
       sibling.remove()
     })
 
+    // webkit doesn't support DataTransfer on synthetic beforeinput events
+    it.skipIf(isWebkit)('should follow an unhandled paste with beforeinput, like the browser does', async () => {
+      const events = []
+      editor.addEventListener('paste', (e) => {
+        events.push(e.type)
+      })
+      editor.addEventListener('beforeinput', (e) => {
+        events.push(e.inputType)
+        e.preventDefault()
+        editor.innerHTML = e.dataTransfer.getData('text/html')
+      })
+
+      const result = await insertPasteTemplate({
+        html: '<div>Hello</div>',
+        text: 'Hello',
+      })
+
+      expect(result).to.equal(true)
+      expect(events).to.deep.equal(['paste', 'insertFromPaste'])
+      expect(editor.innerHTML).to.equal('<div>Hello</div>')
+    })
+
     it('should dispatch a paste event like the browser does', async () => {
       let event
       const target = editor.querySelector('b')
