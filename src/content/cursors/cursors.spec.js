@@ -1,6 +1,7 @@
 import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest'
 import { server, userEvent } from 'vitest/browser'
 import { setup, destroy, selectFirstCursor, cursorMarker } from './cursors.js'
+import { insertBeforeInputTemplate } from '../editors/editor-beforeinput.js'
 
 function cursor (placeholder = '') {
   return cursorMarker + placeholder + cursorMarker
@@ -329,6 +330,33 @@ describe('Cursors', () => {
       await vi.waitFor(() => expect(editor.textContent).to.equal('abcd'))
 
       // slate brings the cursor back when typing, if only the dom changed
+      await userEvent.keyboard('X')
+      await vi.waitFor(() => expect(editor.textContent).to.equal('abXcd'))
+    })
+
+    // wordgard needs target ranges, which webkit doesn't support
+    it.skipIf(server.browser === 'webkit')('should delete empty cursors in wordgard', async () => {
+      script = loadEditor(`
+        import { Wordgard, basicSchema } from '/vendor/wordgard.js'
+        window._cursorsEditor = Wordgard.create({
+          config: [basicSchema()],
+          parent: document.getElementById('cursors-editor'),
+        })
+      `)
+      await vi.waitFor(() => expect(container.querySelector('[contenteditable=true]')).to.be.ok, { timeout: 10000 })
+      const editor = container.querySelector('[contenteditable=true]')
+
+      editor.focus()
+      expect(await insertBeforeInputTemplate({
+        html: template,
+        text: template,
+      })).to.equal(true)
+
+      await placeCaretAtEnd(editor)
+      await selectFirstCursor({ text: template })
+      await vi.waitFor(() => expect(editor.textContent).to.equal('abcd'))
+
+      // wordgard brings the cursor back when typing, if only the dom changed
       await userEvent.keyboard('X')
       await vi.waitFor(() => expect(editor.textContent).to.equal('abXcd'))
     })
