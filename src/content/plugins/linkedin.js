@@ -51,12 +51,12 @@ function getToName (element, doc) {
     '[role=dialog]',
     // organization inbox thread
     '.org-inbox-thread__container',
-    // message thread in Messaging interface
-    '.msg-thread',
-    // post in feed
-    '.feed-shared-update-v2',
     // recruiter message composer
     '.messaging-composer__content',
+    // message thread in the Messaging page
+    '[data-sdui-screen$="ConversationDetailScreenData"]',
+    // post in the feed
+    '[role=listitem][componentkey^="update-card"]',
   ]
 
   const contactNameSelectors = [
@@ -64,20 +64,16 @@ function getToName (element, doc) {
     '.recipient-pill__recipient-name',
     // contact name in organization inbox message threads
     '.org-inbox-thread__link-to-profile',
-    // contact name in message threads
-    '.msg-s-event-listitem--other .msg-s-message-group__name',
     // 1. inMail message header
     // 2. Message header in messaging popup (at the top, when complete thread is loaded)
     '.artdeco-entity-lockup__title > *:first-child',
-    // Contact name from full-page Messaging view title, when contact hasn't replied yet
-    // (or first message is above fold and lazy loaded).
-    '.msg-entity-lockup__entity-title',
     // contact name in new message
     '.artdeco-pill',
-    // contact name in feed post
-    '.feed-shared-actor__name',
     // contact name in message popup title
     '.msg-overlay-bubble-header__title',
+    // 1. contact name in the Messaging page header
+    // 2. author name in a feed post
+    'a[href*="/in/"] p, a[href*="/company/"] p',
   ]
 
   const $thread = element && closestDeep(messageThreadSelectors.join(','), element)
@@ -106,17 +102,6 @@ function getToName (element, doc) {
   // get the to field from the currently viewed profile
   // eg. for the connect > add note field.
 
-  // legacy profile page, with no web components
-  const $currentProfilePicture = querySelectorDeep(
-    'img[width="200"][height="200"], img[class*="pv-top-card-profile-picture"]',
-    doc.body
-  )
-  if ($currentProfilePicture && $currentProfilePicture.hasAttribute('alt')) {
-    const profilePictureAlt = $currentProfilePicture.getAttribute('alt') || ''
-    // remove open to work badge
-    return profilePictureAlt.replace(', #OPEN_TO_WORK', '')
-  }
-
   // recruiter profile page
   const recruiterProfileName = querySelectorDeep(
     '[data-test-topcard-condensed-lockup] [data-test-row-lockup-full-name]',
@@ -126,16 +111,18 @@ function getToName (element, doc) {
     return recruiterProfileName
   }
 
-  // new profile page, with web components and #interop-outlet
-  // to get it from the page title (e.g., "($NOTIFICATION_COUNT) First Name | LinkedIn"),
-  // which is prefixed with the notification count when there are any.
+  // the profile page title has the contact name
+  // (e.g., "($NOTIFICATION_COUNT) First Name | LinkedIn"),
+  // prefixed with the notification count when there are any.
+  // other pages have titles like "Messaging | LinkedIn".
   const title = (doc.title || '').replace(/^\(\d+\)\s*/, '')
-  if (title.includes('|')) {
+  const pathname = currentUrl().pathname
+  if (pathname.startsWith('/in/') && title.includes('|')) {
     return title.split('|')[0].trim()
   }
 
   // the recruiter profile page title is only the contact name
-  if (currentUrl().pathname.startsWith('/talent/profile/')) {
+  if (pathname.startsWith('/talent/profile/')) {
     return title.trim()
   }
 
@@ -143,13 +130,8 @@ function getToName (element, doc) {
 }
 
 // message boxes and the connect invite note, either can be in a shadow root
-const editorSelectors = [
-  '[contenteditable=true][role=textbox]',
-  'textarea#custom-message',
-]
-
 function getLinkedInEditor ({ document: doc }) {
-  return querySelectorDeep(editorSelectors.join(','), doc.body)
+  return querySelectorDeep('[contenteditable=true][role=textbox]', doc.body)
 }
 
 // get all required data from the dom
@@ -175,17 +157,8 @@ function getLinkedInData ({ element, document: doc = element?.ownerDocument }) {
   }
 
   let fromName = ''
-  const $profilePictureSelectors = [
-    // global menu
-    '.global-nav__me-photo',
-    // messaging list popup title
-    '.presence-entity__image',
-  ]
-
-  const $fromContainer = querySelectorDeep(
-    $profilePictureSelectors.join(','),
-    doc.body
-  )
+  // our photo in the messaging list popup title
+  const $fromContainer = querySelectorDeep('.presence-entity__image', doc.body)
   if ($fromContainer && $fromContainer.getAttribute('alt')) {
     fromName = $fromContainer.getAttribute('alt')
   }

@@ -15,6 +15,7 @@ describe('linkedin', () => {
   })
 
   it('should get data in connect note dialog', async () => {
+    currentUrl.mockReturnValue(new URL('https://www.linkedin.com/in/michael-briskine/'))
     const iframe = await loadIframe('/pages/linkedin/linkedin-connect.html')
     const data = await getPluginData({document: iframe.contentDocument})
 
@@ -52,9 +53,9 @@ describe('linkedin', () => {
       },
       to: [
         {
-          name: 'Michael J Briskine',
+          name: 'Michael Briskine',
           first_name: 'Michael',
-          last_name: 'J Briskine',
+          last_name: 'Briskine',
           email: ''
         }
       ],
@@ -64,8 +65,8 @@ describe('linkedin', () => {
     iframe.remove()
   })
 
-  it('should get data in message popup fully loaded', async () => {
-    const iframe = await loadIframe('/pages/linkedin/linkedin-message-popup-full.html')
+  it('should get data in message popup', async () => {
+    const iframe = await loadIframe('/pages/linkedin/linkedin-message-popup.html')
     const data = await getPluginData({document: iframe.contentDocument})
 
     expect(data).to.deep.equal({
@@ -77,109 +78,62 @@ describe('linkedin', () => {
       },
       to: [
         {
-          name: 'Jennifer Briskine',
-          first_name: 'Jennifer',
-          last_name: 'Briskine',
-          email: ''
-        }
-      ],
-      subject: ''
-    })
-
-    iframe.remove()
-  })
-
-  it('should get data in message popup lazy loaded', async () => {
-    const iframe = await loadIframe('/pages/linkedin/linkedin-message-popup-lazy.html')
-    const data = await getPluginData({document: iframe.contentDocument})
-
-    expect(data).to.deep.equal({
-      from: {
-        name: 'Jane Briskine',
-        first_name: 'Jane',
-        last_name: 'Briskine',
-        email: ''
-      },
-      to: [
-        {
-          name: 'Jennifer Briskine',
-          first_name: 'Jennifer',
-          last_name: 'Briskine',
-          email: ''
-        }
-      ],
-      subject: ''
-    })
-
-    iframe.remove()
-  })
-
-  it('should get data in messaging thread fully loaded', async () => {
-    const iframe = await loadIframe('/pages/linkedin/linkedin-messaging-full.html')
-    const data = await getPluginData({document: iframe.contentDocument})
-
-    expect(data).to.deep.equal({
-      from: {
-        name: 'Jane Briskine',
-        first_name: 'Jane',
-        last_name: 'Briskine',
-        email: ''
-      },
-      to: [
-        {
-          name: 'Jennifer Briskine',
-          first_name: 'Jennifer',
-          last_name: 'Briskine',
-          email: ''
-        }
-      ],
-      subject: ''
-    })
-
-    iframe.remove()
-  })
-
-  it('should get data in messaging thread lazy loaded', async () => {
-    const iframe = await loadIframe('/pages/linkedin/linkedin-messaging-lazy.html')
-    const data = await getPluginData({document: iframe.contentDocument})
-
-    expect(data).to.deep.equal({
-      from: {
-        name: 'Jane Briskine',
-        first_name: 'Jane',
-        last_name: 'Briskine',
-        email: ''
-      },
-      to: [
-        {
-          name: 'Jennifer Briskine',
-          first_name: 'Jennifer',
-          last_name: 'Briskine',
-          email: ''
-        }
-      ],
-      subject: ''
-    })
-
-    iframe.remove()
-  })
-
-  it('should get data in inmail new message thread', async () => {
-    const iframe = await loadIframe('/pages/linkedin/linkedin-messaging-inmail.html')
-    const data = await getPluginData({document: iframe.contentDocument})
-
-    expect(data).to.deep.equal({
-      from: {
-        name: 'Jennifer Briskine',
-        first_name: 'Jennifer',
-        last_name: 'Briskine',
-        email: ''
-      },
-      to: [
-        {
-          name: 'Michael J Briskine',
+          name: 'Michael Briskine',
           first_name: 'Michael',
-          last_name: 'J Briskine',
+          last_name: 'Briskine',
+          email: ''
+        }
+      ],
+      subject: ''
+    })
+
+    iframe.remove()
+  })
+
+  it('should get data in messaging thread', async () => {
+    const iframe = await loadIframe('/pages/linkedin/linkedin-messaging.html')
+    const data = await getPluginData({document: iframe.contentDocument})
+
+    expect(data).to.deep.equal({
+      from: {
+        name: 'Jane Briskine',
+        first_name: 'Jane',
+        last_name: 'Briskine',
+        email: ''
+      },
+      to: [
+        {
+          name: 'Michael Briskine',
+          first_name: 'Michael',
+          last_name: 'Briskine',
+          email: ''
+        }
+      ],
+      subject: ''
+    })
+
+    iframe.remove()
+  })
+
+  it('should get data in feed post comment', async () => {
+    currentUrl.mockReturnValue(new URL('https://www.linkedin.com/feed/'))
+    const iframe = await loadIframe('/pages/linkedin/linkedin-feed-comment.html')
+    const doc = iframe.contentDocument
+    const element = doc.querySelector('[componentkey="update-card"] [contenteditable=true]')
+    const data = await getPluginData({element, document: doc})
+
+    expect(data).to.deep.equal({
+      from: {
+        name: 'Jane Briskine',
+        first_name: 'Jane',
+        last_name: 'Briskine',
+        email: ''
+      },
+      to: [
+        {
+          name: 'Michael Briskine',
+          first_name: 'Michael',
+          last_name: 'Briskine',
           email: ''
         }
       ],
@@ -307,6 +261,7 @@ describe('linkedin', () => {
 
 
   it('should ignore the notification count in the page title', async () => {
+    currentUrl.mockReturnValue(new URL('https://www.linkedin.com/in/michael-briskine/'))
     const iframe = await loadIframe('/pages/linkedin/linkedin-connect.html')
     const doc = iframe.contentDocument
     doc.querySelector('dialog [contenteditable=true]').remove()
@@ -319,7 +274,22 @@ describe('linkedin', () => {
     iframe.remove()
   })
 
+  it('should not get the contact from the title outside profile pages', async () => {
+    currentUrl.mockReturnValue(new URL('https://www.linkedin.com/feed/'))
+    const iframe = await loadIframe('/pages/linkedin/linkedin-connect.html')
+    const doc = iframe.contentDocument
+    doc.querySelector('dialog [contenteditable=true]').remove()
+    doc.title = 'Feed | LinkedIn'
+
+    const data = await getPluginData({document: doc})
+
+    expect(data.to).to.deep.equal([])
+
+    iframe.remove()
+  })
+
   it('should get the contact from a profile page with no editor', async () => {
+    currentUrl.mockReturnValue(new URL('https://www.linkedin.com/in/michael-briskine/'))
     const iframe = await loadIframe('/pages/linkedin/linkedin-connect.html')
     const doc = iframe.contentDocument
     doc.querySelector('dialog [contenteditable=true]').remove()
