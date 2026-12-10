@@ -55,6 +55,8 @@ function getToName (element, doc) {
     '.messaging-composer__content',
     // message thread in the Messaging page
     '[data-sdui-screen$="ConversationDetailScreenData"]',
+    // message thread in the legacy Messaging page
+    '.msg-thread',
     // post in the feed
     '[role=listitem][componentkey^="update-card"]',
   ]
@@ -67,6 +69,9 @@ function getToName (element, doc) {
     // 1. inMail message header
     // 2. Message header in messaging popup (at the top, when complete thread is loaded)
     '.artdeco-entity-lockup__title > *:first-child',
+    // contact name in the legacy Messaging page header,
+    // when the thread is lazy loaded
+    '.msg-entity-lockup__entity-title',
     // contact name in new message
     '.artdeco-pill',
     // contact name in message popup title
@@ -157,8 +162,12 @@ function getLinkedInData ({ element, document: doc = element?.ownerDocument }) {
   }
 
   let fromName = ''
-  // our photo in the messaging list popup title
-  const $fromContainer = querySelectorDeep('.presence-entity__image', doc.body)
+  const $fromContainer = querySelectorDeep([
+    // our photo in the legacy global menu
+    '.global-nav__me-photo',
+    // our photo in the messaging list popup title
+    '.presence-entity__image',
+  ].join(','), doc.body)
   if ($fromContainer && $fromContainer.getAttribute('alt')) {
     fromName = $fromContainer.getAttribute('alt')
   }

@@ -115,6 +115,56 @@ describe('linkedin', () => {
     iframe.remove()
   })
 
+  it('should get data in legacy messaging thread fully loaded', async () => {
+    const iframe = await loadIframe('/pages/linkedin/linkedin-messaging-full.html')
+    const data = await getPluginData({document: iframe.contentDocument})
+
+    expect(data).to.deep.equal({
+      from: {
+        name: 'Jane Briskine',
+        first_name: 'Jane',
+        last_name: 'Briskine',
+        email: ''
+      },
+      to: [
+        {
+          name: 'Jennifer Briskine',
+          first_name: 'Jennifer',
+          last_name: 'Briskine',
+          email: ''
+        }
+      ],
+      subject: ''
+    })
+
+    iframe.remove()
+  })
+
+  it('should get data in legacy messaging thread lazy loaded', async () => {
+    const iframe = await loadIframe('/pages/linkedin/linkedin-messaging-lazy.html')
+    const data = await getPluginData({document: iframe.contentDocument})
+
+    expect(data).to.deep.equal({
+      from: {
+        name: 'Jane Briskine',
+        first_name: 'Jane',
+        last_name: 'Briskine',
+        email: ''
+      },
+      to: [
+        {
+          name: 'Jennifer Briskine',
+          first_name: 'Jennifer',
+          last_name: 'Briskine',
+          email: ''
+        }
+      ],
+      subject: ''
+    })
+
+    iframe.remove()
+  })
+
   it('should get data in feed post comment', async () => {
     currentUrl.mockReturnValue(new URL('https://www.linkedin.com/feed/'))
     const iframe = await loadIframe('/pages/linkedin/linkedin-feed-comment.html')
