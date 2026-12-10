@@ -14,7 +14,7 @@ describe('linkedin', () => {
     currentUrl.mockRestore()
   })
 
-  it('should get data in connect popup', async () => {
+  it('should get data in connect note dialog', async () => {
     const iframe = await loadIframe('/pages/linkedin/linkedin-connect.html')
     const data = await getPluginData({document: iframe.contentDocument})
 
@@ -309,8 +309,8 @@ describe('linkedin', () => {
   it('should ignore the notification count in the page title', async () => {
     const iframe = await loadIframe('/pages/linkedin/linkedin-connect.html')
     const doc = iframe.contentDocument
-    doc.querySelector('#interop-outlet').shadowRoot.querySelector('textarea').remove()
-    doc.title = `(14) ${doc.title}`
+    doc.querySelector('dialog [contenteditable=true]').remove()
+    doc.title = '(14) Michael Briskine | LinkedIn'
 
     const data = await getPluginData({document: doc})
 
@@ -322,7 +322,7 @@ describe('linkedin', () => {
   it('should get the contact from a profile page with no editor', async () => {
     const iframe = await loadIframe('/pages/linkedin/linkedin-connect.html')
     const doc = iframe.contentDocument
-    doc.querySelector('#interop-outlet').shadowRoot.querySelector('textarea').remove()
+    doc.querySelector('dialog [contenteditable=true]').remove()
 
     const data = await getPluginData({document: doc})
 
