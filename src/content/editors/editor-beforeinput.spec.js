@@ -64,6 +64,24 @@ describe('insertBeforeInputTemplate', () => {
     expect(targetRanges[0].endOffset).to.equal(8)
   })
 
+  it('should not insert again when the editor changes the dom outside the element', async () => {
+    const sibling = document.createElement('div')
+    editor.after(sibling)
+    editor.addEventListener('beforeinput', (e) => {
+      e.preventDefault()
+      sibling.textContent = e.dataTransfer?.getData('text/plain') || e.data
+    })
+
+    const result = await insertBeforeInputTemplate({
+      html: '<div>Hello</div>',
+      text: 'Hello',
+    })
+    expect(result).to.equal(true)
+    expect(sibling.textContent).to.equal('Hello')
+    expect(editor.textContent).to.equal('')
+    sibling.remove()
+  })
+
   it('should skip editors that do not handle beforeinput', async () => {
     const start = performance.now()
     const result = await insertBeforeInputTemplate({

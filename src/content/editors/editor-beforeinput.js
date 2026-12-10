@@ -72,7 +72,12 @@ export async function insertBeforeInputTemplate ({ html, text }) {
     return false
   }
 
-  await mutation.done
+  // the editor took the input, even when it changed the dom outside the element.
+  try {
+    await mutation.done
+  } catch (err) {
+    debug(['insertBeforeInputTemplate', err])
+  }
 
   return true
 }
