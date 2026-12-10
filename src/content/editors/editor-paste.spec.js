@@ -164,6 +164,25 @@ describe('editor Paste', function () {
       expect(editor.textContent).to.equal('Hello')
     })
 
+    it('should not insert again when the editor changes the dom outside the element', async () => {
+      const sibling = document.createElement('div')
+      editor.after(sibling)
+      editor.addEventListener('paste', (e) => {
+        e.preventDefault()
+        sibling.textContent = e.clipboardData.getData('text/plain')
+      })
+
+      const result = await insertPasteTemplate({
+        html: '<div>Hello</div>',
+        text: 'Hello',
+      })
+
+      expect(result).to.equal(true)
+      expect(sibling.textContent).to.equal('Hello')
+      expect(editor.innerHTML).to.equal('<p>hello <b>kr</b></p>')
+      sibling.remove()
+    })
+
     it('should dispatch a paste event like the browser does', async () => {
       let event
       const target = editor.querySelector('b')

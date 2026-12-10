@@ -38,6 +38,7 @@ import createDataTransferEvent from '../utils/data-transfer-event.js'
 import observeMutation from '../utils/observe-mutation.js'
 import { getSelectionRange } from '../utils/selection.js'
 import { isContentEditable } from './editor-contenteditable.js'
+import debug from '../../debug.js'
 
 // the paste event target is the element containing the start of the selection.
 // https://w3c.github.io/clipboard-apis/#fire-a-clipboard-event
@@ -79,7 +80,13 @@ export async function insertPasteTemplate ({ html, text }) {
     return false
   }
 
-  await mutation.done
+  // the editor took the paste, even when it changed the dom outside the element.
+  // eg. editor.js adds new blocks next to the focused one.
+  try {
+    await mutation.done
+  } catch (err) {
+    debug(['insertPasteTemplate', err])
+  }
 
   return true
 }
