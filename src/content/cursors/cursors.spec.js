@@ -1,8 +1,28 @@
-import { describe, it, expect, beforeEach, afterEach } from 'vitest'
+import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest'
+import { server, userEvent } from 'vitest/browser'
 import { setup, destroy, selectFirstCursor, cursorMarker } from './cursors.js'
 
 function cursor (placeholder = '') {
   return cursorMarker + placeholder + cursorMarker
+}
+
+function loadEditor (source) {
+  const script = document.createElement('script')
+  script.type = 'module'
+  script.textContent = source
+  document.body.appendChild(script)
+  return script
+}
+
+async function placeCaretAtEnd (editor) {
+  editor.focus()
+  const walker = document.createTreeWalker(editor, NodeFilter.SHOW_TEXT)
+  let last = null
+  while (walker.nextNode()) {
+    last = walker.currentNode
+  }
+  window.getSelection().setBaseAndExtent(last, last.length, last, last.length)
+  await new Promise((resolve) => setTimeout(resolve, 100))
 }
 
 describe('Cursors', () => {
@@ -135,7 +155,7 @@ describe('Cursors', () => {
       expect(range.endOffset).to.equal(15)
     })
 
-    it('should navigate backwards when Shift+Tab is pressed', () => {
+    it('should navigate backwards when Shift+Tab is pressed', async () => {
       const html = `<div>cursor1=${cursor('cursor1')} <div>cursor2=${cursor()}</div> <div>cursor3=${cursor('cursor3')}</div></div>`
       editable.innerHTML = html
 
@@ -145,6 +165,10 @@ describe('Cursors', () => {
 
       const event = new KeyboardEvent('keydown', { key: 'Tab', shiftKey: true, bubbles: true })
       editable.dispatchEvent(event)
+
+      await vi.waitFor(() => {
+        expect(editable.textContent).not.to.include(cursor())
+      })
 
       const range = window.getSelection().getRangeAt(0)
 
@@ -194,6 +218,119 @@ describe('Cursors', () => {
       // simulate typing
       document.execCommand('insertText', false, 'x')
       expect(range.startContainer.textContent).to.equal('pre-text x post-text')
+    })
+
+    it('should let the editor delete empty cursors', async () => {
+      editable.innerHTML = `<p>ab${cursor()}cd</p>`
+      const textNode = editable.firstChild.firstChild
+      window.getSelection().setBaseAndExtent(textNode, 6, textNode, 6)
+
+      const events = []
+      editable.addEventListener('beforeinput', (e) => {
+        events.push({
+          inputType: e.inputType,
+          cancelable: e.cancelable,
+          targetRanges: e.getTargetRanges(),
+        })
+        e.preventDefault()
+        window.getSelection().getRangeAt(0).deleteContents()
+      })
+
+      await selectFirstCursor({ text: `ab${cursor()}cd` })
+
+      expect(events.length).to.equal(1)
+      expect(events[0].inputType).to.equal('deleteContentBackward')
+      expect(events[0].cancelable).to.equal(true)
+      // webkit doesn't support target ranges on synthetic events
+      if (server.browser !== 'webkit') {
+        expect(events[0].targetRanges[0].startOffset).to.equal(2)
+        expect(events[0].targetRanges[0].endOffset).to.equal(4)
+      }
+      expect(editable.textContent).to.equal('abcd')
+    })
+
+    it('should delete empty cursors when the editor does not', async () => {
+      editable.innerHTML = `<p>ab${cursor()}cd</p>`
+      const textNode = editable.firstChild.firstChild
+      window.getSelection().setBaseAndExtent(textNode, 6, textNode, 6)
+
+      let inputType = ''
+      editable.addEventListener('beforeinput', (e) => {
+        inputType = e.inputType
+      })
+
+      await selectFirstCursor({ text: `ab${cursor()}cd` })
+
+      expect(inputType).to.equal('deleteContentBackward')
+      expect(editable.textContent).to.equal('abcd')
+      const range = window.getSelection().getRangeAt(0)
+      expect(range.collapsed).to.equal(true)
+      expect(range.startOffset).to.equal(2)
+    })
+  })
+  describe('third-party editors', () => {
+    const template = `ab${cursor()}cd`
+    let container
+    let script
+
+    beforeEach(() => {
+      container = document.createElement('div')
+      container.id = 'cursors-editor'
+      document.body.appendChild(container)
+    })
+
+    afterEach(() => {
+      window._cursorsEditor?.destroy?.()
+      window._cursorsEditor = null
+      script?.remove()
+      container.remove()
+    })
+
+    // ckeditor5 doesn't run on playwright's webkit, see editor-paste.spec.js
+    it.skipIf(server.browser === 'webkit')('should delete empty cursors in ckeditor5', async () => {
+      script = loadEditor(`
+        import { ClassicEditor, Essentials, Paragraph } from '/vendor/ckeditor5.js'
+        window._cursorsEditor = await ClassicEditor.create(document.getElementById('cursors-editor'), {
+          plugins: [Essentials, Paragraph],
+          licenseKey: 'GPL',
+          initialData: '<p>${template}</p>',
+        })
+      `)
+      await vi.waitFor(() => expect(window._cursorsEditor).to.be.ok, { timeout: 10000 })
+      const editor = document.querySelector('.ck-editor__editable')
+
+      await placeCaretAtEnd(editor)
+      await selectFirstCursor({ text: template })
+      await vi.waitFor(() => expect(editor.textContent).to.equal('abcd'))
+
+      await userEvent.keyboard('X')
+      expect(window._cursorsEditor.getData()).to.equal('<p>abXcd</p>')
+    })
+
+    it('should delete empty cursors in slate', async () => {
+      script = loadEditor(`
+        import { useMemo, createElement, createRoot, createEditor, Slate, Editable, withReact } from '/vendor/slate.js'
+        function Editor () {
+          const editor = useMemo(() => withReact(createEditor()), [])
+          return createElement(Slate, {
+            editor,
+            initialValue: [{type: 'paragraph', children: [{text: '${template}'}]}],
+          }, createElement(Editable))
+        }
+        const root = createRoot(document.getElementById('cursors-editor'))
+        root.render(createElement(Editor))
+        window._cursorsEditor = {destroy: () => root.unmount()}
+      `)
+      await vi.waitFor(() => expect(container.querySelector('[contenteditable=true]')).to.be.ok, { timeout: 10000 })
+      const editor = container.querySelector('[contenteditable=true]')
+
+      await placeCaretAtEnd(editor)
+      await selectFirstCursor({ text: template })
+      await vi.waitFor(() => expect(editor.textContent).to.equal('abcd'))
+
+      // slate brings the cursor back when typing, if only the dom changed
+      await userEvent.keyboard('X')
+      await vi.waitFor(() => expect(editor.textContent).to.equal('abXcd'))
     })
   })
 })

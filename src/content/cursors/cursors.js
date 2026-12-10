@@ -152,7 +152,21 @@ function safeDeleteContents (range) {
   return range
 }
 
-function setSelectionState (el, start, end) {
+// editors that keep their own copy of the text (e.g., ckeditor5, slate)
+// undo our dom changes, so we ask them to delete the cursor first.
+function deleteWithEditor (el, range) {
+  const e = new InputEvent('beforeinput', {
+    bubbles: true,
+    cancelable: true,
+    composed: true,
+    inputType: 'deleteContentBackward',
+    targetRanges: [new StaticRange(range)],
+  })
+  el.dispatchEvent(e)
+  return e.defaultPrevented
+}
+
+async function setSelectionState (el, start, end) {
   // empty cursors (marker+marker) will be removed on first selection/focus
   const isEmpty = (end - start === 2)
 
@@ -168,24 +182,20 @@ function setSelectionState (el, start, end) {
 
   const range = createRangeFromOffsets(el, start, end)
 
-  if (range) {
-    if (
-      isEmpty
-      // BUG WORKAROUND
-      // don't delete empty cursors on ckeditor5.
-      // ckeditor5 prevents direct dom manipulation, even from the range api.
-      // when using range.deleteContents, empty cursors are not removed,
-      // and the caret doesn't move.
-      // not using range.deleteContents keeps the correct range selected,
-      // so we can start typing to remove the cursor, **but the caret is invisible**.
-      // the alternative would be to not support empty cursors on ckeditor5.
-      && !el?.matches?.('.ck-editor__editable')
-    ) {
-      safeDeleteContents(range)
+  if (!range) {
+    return
+  }
+
+  if (isEmpty) {
+    await setSelectionRange(el, range)
+    if (deleteWithEditor(el, range)) {
+      return
     }
 
-    return setSelectionRange(el, range)
+    safeDeleteContents(range)
   }
+
+  return setSelectionRange(el, range)
 }
 
 function getNextCursor (cursors, currentStart, currentEnd, isShiftKey) {
