@@ -1,7 +1,7 @@
 import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest'
 import { server, userEvent } from 'vitest/browser'
 import { setup, destroy, selectFirstCursor, cursorMarker } from './cursors.js'
-import { insertBeforeInputTemplate } from '../editors/editor-beforeinput.js'
+import { insertPasteTemplate } from '../editors/editor-paste.js'
 
 function cursor (placeholder = '') {
   return cursorMarker + placeholder + cursorMarker
@@ -347,7 +347,7 @@ describe('Cursors', () => {
       const editor = container.querySelector('[contenteditable=true]')
 
       editor.focus()
-      expect(await insertBeforeInputTemplate({
+      expect(await insertPasteTemplate({
         html: template,
         text: template,
       })).to.equal(true)

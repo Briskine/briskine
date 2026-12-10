@@ -18,7 +18,6 @@ import { selectFirstCursor } from './cursors/cursors.js'
 
 import { insertPasteTemplate } from './editors/editor-paste.js'
 import { insertContentEditableTemplate, isContentEditable } from './editors/editor-contenteditable.js'
-import { insertBeforeInputTemplate } from './editors/editor-beforeinput.js'
 import { insertQuill1Template } from './editors/editor-quill1.js'
 import { insertTextfieldTemplate } from './editors/editor-textfield.js'
 import { insertExecCommandTemplate } from './editors/editor-execcommand.js'
@@ -30,7 +29,6 @@ const editors = [
   // quill1 starts its own paste on our synthetic paste event
   insertQuill1Template,
   insertPasteTemplate,
-  insertBeforeInputTemplate,
   insertContentEditableTemplate,
   insertTextfieldTemplate,
 ]

@@ -137,7 +137,8 @@ describe('editor Paste', function () {
       editor.remove()
     })
 
-    it('should skip editors that do not handle paste', async () => {
+    it('should skip editors that do not handle paste or beforeinput', async () => {
+      const start = performance.now()
       const result = await insertPasteTemplate({
         html: '<div>Hello</div>',
         text: 'Hello',
@@ -145,6 +146,7 @@ describe('editor Paste', function () {
 
       expect(result).to.equal(false)
       expect(editor.innerHTML).to.equal('<p>hello <b>kr</b></p>')
+      expect(performance.now() - start).to.be.below(100)
     })
 
     it('should wait for editors that insert asynchronously', async () => {
@@ -226,6 +228,92 @@ describe('editor Paste', function () {
       expect(event.composed).to.equal(true)
       expect(event.clipboardData.getData('text/html')).to.equal('<div>Hello</div>')
       expect(event.clipboardData.getData('text/plain')).to.equal('Hello')
+    })
+  })
+
+  describe('beforeinput', function () {
+    let editor
+
+    beforeEach(() => {
+      editor = document.createElement('div')
+      editor.contentEditable = 'true'
+      document.body.appendChild(editor)
+      editor.focus()
+    })
+
+    afterEach(() => {
+      editor.remove()
+    })
+
+    it('should insert in editors that handle beforeinput', async () => {
+      editor.addEventListener('beforeinput', (e) => {
+        e.preventDefault()
+        editor.textContent = e.dataTransfer?.getData('text/plain') || e.data
+      })
+
+      const result = await insertPasteTemplate({
+        html: '<div>Hello</div>',
+        text: 'Hello',
+      })
+      expect(result).to.equal(true)
+      expect(editor.textContent).to.equal('Hello')
+    })
+
+    it('should fall back to insertReplacementText', async () => {
+      const inputTypes = []
+      editor.addEventListener('beforeinput', (e) => {
+        inputTypes.push(e.inputType)
+        if (e.inputType === 'insertReplacementText') {
+          e.preventDefault()
+          editor.textContent = e.dataTransfer?.getData('text/plain') || e.data
+        }
+      })
+
+      const result = await insertPasteTemplate({
+        html: '<div>Hello</div>',
+        text: 'Hello',
+      })
+      expect(result).to.equal(true)
+      expect(editor.textContent).to.equal('Hello')
+      // webkit can't create the insertFromPaste event
+      expect(inputTypes).to.deep.equal(isWebkit ? ['insertReplacementText'] : ['insertFromPaste', 'insertReplacementText'])
+    })
+
+    it('should send the selection as the target range', async () => {
+      editor.textContent = 'hello kr'
+      const textNode = editor.firstChild
+      window.getSelection().setBaseAndExtent(textNode, 6, textNode, 8)
+
+      let targetRanges = []
+      editor.addEventListener('beforeinput', (e) => {
+        e.preventDefault()
+        targetRanges = e.getTargetRanges()
+        editor.textContent = 'hello Hello'
+      })
+
+      await insertPasteTemplate({
+        html: '<div>Hello</div>',
+        text: 'Hello',
+      })
+      // webkit doesn't support targetRanges on synthetic events
+      if (isWebkit) {
+        expect(targetRanges).to.have.length(0)
+        return
+      }
+
+      expect(targetRanges).to.have.length(1)
+      expect(targetRanges[0].startContainer).to.equal(textNode)
+      expect(targetRanges[0].startOffset).to.equal(6)
+      expect(targetRanges[0].endOffset).to.equal(8)
+    })
+
+    it('should skip elements that are not editable', async () => {
+      editor.contentEditable = 'false'
+      const result = await insertPasteTemplate({
+        html: '<div>Hello</div>',
+        text: 'Hello',
+      })
+      expect(result).to.equal(false)
     })
   })
 
