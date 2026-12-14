@@ -26,7 +26,8 @@ npm install \
   'react-dom@19.3.1' \
   '@lexical/react@0.54.0' \
   'slate@0.147.7' \
-  'slate-react@0.147.7'
+  'slate-react@0.147.7' \
+  'wordgard@0.7.0'
 
 # --- Entry files ---
 
@@ -75,6 +76,11 @@ export { createEditor } from 'slate'
 export { Slate, Editable, withReact } from 'slate-react'
 EOF
 
+cat > "$TMPDIR_DEPS/wordgard-entry.js" << 'EOF'
+export { Wordgard } from 'wordgard/editor'
+export { basicSchema } from 'wordgard/schema'
+EOF
+
 # --- Bundle ---
 
 BUNDLE="npx --yes esbuild --bundle --format=esm --loader:.svg=dataurl --loader:.css=empty"
@@ -102,6 +108,9 @@ $BUNDLE "$TMPDIR_DEPS/lexical-entry.js" --outfile="$VENDOR_DIR/lexical.js"
 
 echo "Bundling Slate..."
 $BUNDLE "$TMPDIR_DEPS/slate-entry.js" --outfile="$VENDOR_DIR/slate.js"
+
+echo "Bundling Wordgard..."
+$BUNDLE "$TMPDIR_DEPS/wordgard-entry.js" --outfile="$VENDOR_DIR/wordgard.js"
 
 # --- CSS ---
 

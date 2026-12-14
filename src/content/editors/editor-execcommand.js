@@ -35,7 +35,7 @@ function minifyHtml (html) {
 // firefox-compatible execCommand('insertText')
 // in contrast with other browser, when using insertText, firefox turns newlines
 // into br tags. other browsers turn each line into a separate paragraph (p or div).
-// this causes issues with some editors (e.g., linkedin message editor).
+// this causes issues with editors that expect each line in its own paragraph.
 // this method makes sure firefox has the same behavior as others.
 function insertText (text) {
   // only true in firefox

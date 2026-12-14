@@ -79,6 +79,32 @@ export function getWord (element) {
   }
 }
 
+// getWord reads the text of an element with textContent,
+// find the text node at the same character offset.
+// the start goes in the next text node, when the offset is between two of them.
+function getTextPosition (node, offset, isStart = false) {
+  if (node.nodeType !== document.ELEMENT_NODE) {
+    return [node, offset]
+  }
+
+  const walker = document.createTreeWalker(node, NodeFilter.SHOW_TEXT)
+  let remaining = offset
+  let last = null
+  while (walker.nextNode()) {
+    last = walker.currentNode
+    if (remaining < last.length || (!isStart && remaining === last.length)) {
+      return [last, remaining]
+    }
+    remaining -= last.length
+  }
+
+  if (last) {
+    return [last, last.length]
+  }
+
+  return [node, offset]
+}
+
 export function selectWord (element, word) {
   if (isTextfieldEditor(element)) {
     if (element.selectionStart !== null) {
@@ -96,10 +122,15 @@ export function selectWord (element, word) {
 
   const range = getSelectionRange(element)
   try {
-    const [focusNode] = getSelectionFocus(element, range)
+    const [focusNode, focusOffset] = getSelectionFocus(element, range)
+    // getWord reads the word from the node before the caret,
+    // when the caret is placed between child nodes.
+    const wordNode = focusNode.nodeType === document.ELEMENT_NODE
+      ? focusNode.childNodes[focusOffset - 1]
+      : focusNode
 
-    range.setStart(focusNode, word.start)
-    range.setEnd(focusNode, word.end)
+    range.setStart(...getTextPosition(wordNode, word.start, true))
+    range.setEnd(...getTextPosition(wordNode, word.end))
 
     return setSelectionRange(element, range)
   } catch (err) {
